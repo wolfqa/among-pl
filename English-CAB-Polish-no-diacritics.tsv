@@ -1,0 +1,3016 @@
+KEY ID	English
+LocalButton	Lokalnie
+OnlineButton	Online
+HowToPlayButton	Jak grac
+FreePlayButton	Trening
+PublicHeader	Publiczna
+PrivateHeader	Prywatna
+HostHeader	Host
+ExitButton	Wyjdz
+BackButton	Wróc
+AvailableGamesLabel	Dostepne Gry
+CreateGameButton	Stwórz Gre
+FindGameButton	Znajdz gre
+EnterCode	Wpisz kod
+GhostIgnoreTasks	Nie zyjesz. Ciesz sie chaosem.
+GhostDoTasks	Nie zyjesz. Ukoncz swoje zadania, aby wygrac.
+TotalTasksCompleted	Wszystkie zadania zostaly wykonane.
+GhostImpostor	Nie zyjesz. Nadal mozesz sabotowac.
+ImpostorTask	Sabotuj i zabij wszystkich.
+FakeTasks	Falszywe zadania:
+TaskComplete	Zadanie wykonane!
+ExileTextSP	{0} byl Oszustem.
+ExileTextSN	{0} nie byl Oszustem.
+ExileTextPP	{0} byl jednym z Oszustów.
+ExileTextPN	{0} nie byl Oszustem.
+NoExileSkip	Nikt nie zostal wyrzucony. (Pominieto)
+NoExileTie	Nikt nie zostal wyrzucony. (Remis)
+ExileTextNonConfirm	{0} zostal wyrzucony.
+ImpostorsRemainS	Pozostal {0} Oszust.
+ImpostorsRemainP	Pozostalo {0} Oszustów.
+Hallway	Korytarz
+Engines	Silniki
+UpperEngine	Górny Silnik
+Cafeteria	Kafeteria
+Weapons	Zbrojownia
+Reactor	Reaktor
+Security	Kamery
+MedBay	Izba
+LifeSupp	O2
+Nav	Nawigacja
+LowerEngine	Dolny Silnik
+Electrical	Elektryka
+Admin	Administracja
+Storage	Magazyn
+Shields	Oslony
+Comms	Lacznosc
+Decontamination	Dekontaminacja
+Launchpad	Platforma startowa
+LockerRoom	Szatnia
+Laboratory	Laboratorium
+Balcony	Balkon
+Office	Biuro
+Greenhouse	Szklarnia
+DivertPowerTo	Przekieruj zasilanie do {0}
+DivertPower	Przekieruj zasilanie
+AcceptDivertedPower	Odbierz przekierowane zasilanie
+SubmitScan	Wykonaj skan
+PrimeShields	Uruchom oslony
+FuelEngines	Zatankuj silniki
+ChartCourse	Wyznacz kurs
+StartReactor	Uruchom reaktor
+SwipeCard	Przeciagnij karte
+ClearAsteroids	Zniszcz asteroidy
+DownloadData	Pobierz dane
+UploadData	Wyslij dane
+InspectSample	Zbadaj próbke
+EmptyChute	Opróznij zsyp
+EmptyGarbage	Opróznij smieci
+AlignEngineOutput	Wyrównaj wylot silnika
+FixWiring	Napraw okablowanie
+FixWiringName	Okablowanie
+DoorsName	Drzwi
+CalibrateDistributor	Skalibruj rozdzielacz
+UnlockManifolds	Odblokuj kolektory
+ResetReactor	Stopienie reaktora za
+ResetReactorName	Stopienie reaktora
+FixLights	Napraw swiatla
+FixLightsName	Swiatla
+CleanO2Filter	Wyczysc filtr O2
+FixComms	Lacznosc uszkodzona
+RestoreOxy	Tlen wyczerpie sie za
+RestoreOxyName	Brak tlenu
+StabilizeSteering	Ustabilizuj uklad kierowniczy
+AssembleArtifact	Zloz artefakt
+SortSamples	Sortuj probki
+MeasureWeather	Zmierz pogode
+EnterIdCode	Wprowadz kod identyfikacyjny
+BuyBeverage	Kup napoj
+ProcessData	Dane procesowe
+NumImpostorsS	Wsrod nas jest <color=#FF1919FF>1 Oszust</color>
+NumImpostorsP	Wsrod nas jest <color=#FF1919FF>{0} Oszustów</color>
+Crewmate	Zalogant
+Impostor	Oszust
+Victory	Zwyciestwo
+Defeat	Porazka
+CrewmatesDisconnected	Wiekszosc Zalogantów \n zostala rozlaczona
+ImpostorDisconnected	Oszust sie rozlaczyl.
+PickAnomaly	Wybierz Anomalie
+WaterPlantsGetCan	Podlewanie mozna uzyskac!
+AuthOfficeOkay	Biuro OK
+AuthCommsOkay	Komunikacja OK
+AuthOfficeActive	Biuro AKTYWNE
+AuthCommsActive	Komunikacja AKTYWNA
+AuthOfficeNotActive	Biuro NIEAKTYWNE
+AuthCommsNotActive	Komunikacja NIEAKTYWNA
+SecLogEntry	{0} przeszedl przez czujnik {1}
+SecLogEntryColorblind	{0} ({1}) przeszedl przez czujnik {2}
+LogNorth	Polnoc
+LogSouthEast	Poludniowy wschod
+LogSouthWest	Poludniowy zachod
+EnterName	Wprowadz nazwe
+SwipeCardPleaseInsert	Prosze wlozyc karte
+SwipeCardPleaseSwipe	Prosze przesunac karte
+SwipeCardBadRead	Zly odczyt. Sprobuj ponownie.
+SwipeCardTooFast	Za szybko. Sprobuj ponownie.
+SwipeCardTooSlow	Za wolno. Sprobuj ponownie.
+SwipeCardAccepted	Przyjeto. Dziekuje.
+ReactorHoldToStop	Przytrzymaj, aby zatrzymac topnienie reaktora
+ReactorWaiting	Czekam na drugiego uzytkownika
+ReactorNominal	Nominalna wartosc reaktor
+MeetingWhoIsTitle	Kto jest Oszustem?
+MeetingVotingBegins	Glosowanie rozpoczyna sie za: {0} s
+MeetingVotingEnds	Glosowanie konczy sie za: {0} s
+MeetingVotingResults	Wyniki glosowania
+MeetingProceeds	Postepowanie za: {0} s
+MeetingHasVoted	{0} oddal glos.  Pozostalo {1}.
+HowToPlayText1	Among Us to gra oparta na pracy zespolowej i zdradzie. \n \n Gracze sa Zalogantami lub Oszustem.
+HowToPlayText2	Graj z 4 do 15 graczami online lub poprzez tryb lokalny!
+HowToPlayText41	Jesli masz juz konto Among Us na innej platformie, byc moze uda Ci sie polaczyc z tym kontem! Alternatywnie mozesz utworzyc zupelnie nowe konto.
+HowToPlayText42	"Po pierwsze ustal z kim chcesz grac! \n \n Jesli chcesz grac ze znajomymi online, ustaw tryb ""prywatny"" i udostepnij kod do pokoju. \n \n Jesli chcesz grac z innymi osobami z calego swiata, ustaw opcje ""publiczny""."
+HowToPlayText43	Chcesz pobawic sie wieksza liczba zadan? A co powiesz na wieksza predkosc chodzenia? Wiecej Oszustów? Jako gospodarz mozesz zmienic te ustawienia. Pamietaj, aby potwierdzic zmiany z innymi graczami.
+HowToPlayText44	Jesli ktos zachowuje sie niegrzecznie i/lub spamuje, gospodarze moga tymczasowo wyrzucic graczy w ramach ostrzezenia lub zablokowac im dostep do okreslonego pokoju online.
+HowToPlayTextMap	Gracze maja dostep do osobistej mapy, ktora pomaga im poruszac sie po statku.
+HowToPlayTextCrew1	Cel: Wypelnij pasek zadan grupy lub odkryj Oszusta.
+HowToPlayTextCrew2	Wykonuj zadania, aby wypelnic wskaznik.
+HowToPlayTextCrew3	Reaguj na sabotaz Oszusta.
+HowToPlayTextCrew4	Zadzwon na spotkanie alarmowe, gdy znajdziesz Oszusta.
+HowToPlayTextCrew5	Zglaszaj zwloki.
+HowToPlayTextCrew6	Sprawdz mape administracyjna i kamery pod katem podejrzanej aktywnosci.
+HowToPlayTextImp1	Cel: Zabic zaloge.
+HowToPlayTextImp2	Zintegruj sie z zaloga.
+HowToPlayTextImp3	Przekradnij sie przez otwory wentylacyjne.
+HowToPlayTextImp4	Udawaj, ze wykonujesz zadania.
+HowToPlayTextImp5	Sabotuj statek i zdezorientuj zaloge.
+HowToPlayTextImp6	Zamknij drzwi i uwiezij ofiary.
+HowToPlayTextImp7	Zabij zaloge pomiedzy odnowieniami.
+HowToPlayText5	Podczas rozgrywki osobistej nie wolno rozmawiac, aby zachowac uczciwosc w grze pomiedzy The Crew a The Oszust. \n \n Jesli gracz zostanie zabity przez Oszusta, nie bedzie mogl rozmawiac az do zakonczenia gry. \n \n Duchy nadal wykonuja przydzielone im zadania, pracujac nad mozliwym zwyciestwem Zalogantów.
+HowToPlayText6	Kiedy ktos zglasza zwloki lub zwoluje nadzwyczajne spotkanie, Zaloga zbiera sie, aby omówic wszystko, co wie na temat Oszusta. \n \n Gracze moga teraz otwarcie rozmawiac o tym, kim wedlug nich jest Oszust i jakie informacje posiadaja. Grajac osobiscie, Duchy nie moga rozmawiac, poniewaz wiedza juz, kim jest Oszust. \n \n Oszusci beda probowali udowodnic swoja niewinnosc lub oskarzyc innego Zaloganta.
+HowToPlayText7	Po dyskusji zaglosuj na tego, kogo uwazasz za Oszusta. \n \n Ktokolwiek zdobedzie wiekszosc glosow, zostanie wyrzucony ze statku, wiec glosujcie madrze! \n \n Jesli nie masz wystarczajacych informacji i zdecydowales sie zostac Zaloga, mozesz takze pominac glosowanie, aby uniknac wyrzucenia kogos niewinnego i zebrac wiecej informacji.
+HowToPlayText81	Trenuj w trybie cwiczen!
+HowToPlayText82	Ustawiaj wlasne zadania jako Zalogant lub cwicz strategie zabijania Oszustów!
+SettingsGeneral	Ogólne
+SettingsControls	Sterowanie
+SettingsSound	Dzwiek
+SettingsGraphics	Grafika
+SettingsData	Dane
+SettingsCensorChat	Cenzuruj czat
+SettingsMusic	Muzyka
+SettingsSFX	SFX
+SettingsOn	WL
+SettingsOff	WYL
+SettingsSendTelemetry	Wyslij telemetrie
+SettingsControlMode	Tryb sterowania
+SettingsTouchMode	Dotyk
+SettingsJoystickMode	Joystick
+SettingsKeyboardMode	Mysz+klawiatura
+SettingsFullscreen	Pelny ekran
+SettingsVSync	VSync
+SettingsResolution	Rozdzielczosc
+SettingsApply	Zastosuj
+SettingsPersonalizeAds	Personalizuj Reklamy
+SettingsLanguage	Jezyk (English to Polski)
+SettingsJoystickSize	Rozmiar
+SettingsMouseMode	Mysz
+SettingsStreamerMode	Tryb streamera
+MatchMapName	Mapa
+MatchLanguage	Jezyk czatu
+MatchImpostors	Oszusci
+MatchMaxPlayers	Maks. graczy
+Cancel	Anuluj
+Confirm	Potwierdz
+PlayerColor	Kolor
+PlayerHat	Czapka 
+PlayerSkin	Stroj
+PlayerPet	Pupil
+GameSettings	Gra
+GameRecommendedSettings	Zalecane ustawienia
+GameCustomSettings	Wlasne ustawienia
+GameMapName	Mapa
+GameNumImpostors	# Oszustów
+GameNumMeetings	# Spotkan awaryjnych
+GameDiscussTime	Czas dyskusji
+GameVotingTime	Czas glosowania
+GamePlayerSpeed	Szybkosc gracza
+GameCrewLight	Wizja Zalogantów
+GameImpostorLight	Wizja Oszusta
+GameKillCooldown	Czas odnowienia zabicia
+GameKillDistance	Zasieg zabijania
+GameCommonTasks	# Zwyczajnych zadan
+GameLongTasks	# Dlugich zadan
+GameShortTasks	# Krotkich zadan
+GameEmergencyCooldown	Czas odnowienia Alarmu
+GameSecondsAbbrev	{0}s
+GameConfirmImpostor	Potwierdzaj wyrzucenia
+GameVisualTasks	Zadania Wizualne
+GameAnonymousVotes	Anonimowe glosy
+GameTaskBarMode	Aktualizacja paska Zadan
+SettingNormalTaskMode	Zawsze
+SettingMeetingTaskMode	Po Spotkaniu
+SettingInvisibleTaskMode	Nigdy
+Limit	Limit
+RoomCode	Kod
+RoomCodeInfo	Kliknij, aby skopiowac
+LeaveGame	Opusc gre
+ReturnToGame	Wroc do gry
+LocalHelp	Problem z polaczeniem? \n \n ● Upewnij sie, ze wszyscy sa polaczeni z ta sama nazwa WiFi \n ● Upewnij sie, ze wszyscy maja te sama wersje (w prawym dolnym rogu) \n ● Upewnij sie, ze sygnal Twojego WiFi jest silny \n ● Czasami pomaga inna osoba hostujaca \n ● Czasami ponowne uruchomienie aplikacji pomaga... \n ● Czasami pomaga ponowne uruchomienie telefonu... \n ● Nadal masz problemy? Daj nam znac, piszac na adres support@innersloth.com!
+OnlineHelp	"Jak to dziala? \n \n ● Hostowanie gry daje ci kod do gry w panelu lobby. \n ● Udostepnij kod gry znajomym, aby stworzyc prywatny Pokój. \n ● Lub dotknij ""Prywatny"", aby udostepnic Pokój jako publiczny dla funkcji ""Znajdz gre"". \n ● Gospodarz moze blokowac lub wyrzucac graczy, gdy tylko dostepny jest czat. \n ● Nadal masz problemy? Daj nam znac, piszac na adres support@innersloth.com!"
+EmergencyCount	DLA CZLONKA ZALOGI {0} POZOSTALO \n \n \n \n AWARYJNYCH SPOTKAN
+EmergencyNotReady	CZLONKOWIE MUSZA CZEKAC \n \n \n \n PRZED WEZWANIEM KOLEJNEGO SPOTKANIA AWARYJNEGO
+EmergencyDuringCrisis	W CZASIE KRYZYSOW NIE MOZNA ZWOLAC SPOTKANIA AWARYJNEGO \n
+EmergencyRequested	WNIOSKOWANO O SPOTKANIE AWARYJNE \n OCZEKIWANIE NA GOSPODARZA
+AdPolicyTitle	Polityka reklamowa
+AdPolicyText	"Czy mozemy wykorzystac Twoje dane osobowe, aby dostosowac reklamy do Twoich potrzeb? Jesli klikniesz tak, nasi partnerzy reklamowi, tacy jak Google AdMob i Unity Ads, beda automatycznie zbierac dane i wykorzystywac identyfikatory urzadzen oraz pliki cookie do personalizacji reklam. Jesli klikniesz Nie, nadal mozesz zobaczyc reklamy niespersonalizowane. Aby usunac wszystkie reklamy, kup pakiet bez reklam [httpstore]tutaj[], a Ty i Twoi znajomi nie bedziecie otrzymywac reklam za kazdym razem, gdy bedziesz gospodarzem! Aby dowiedziec sie wiecej na temat praktyk dotyczacych prywatnosci naszych i naszych partnerow reklamowych, zapoznaj sie z nasza [https://www.innersloth.com/privacy-policy/]Polityka prywatnosci[]. Mozesz zmienic swoja decyzje w dowolnym momencie w menu ustawien w zakladce ""Dane""."
+Accept	Przyjmij
+RemoveAds	Usun reklamy
+PlainYes	TAK
+PlainNo	NIE
+PrivacyPolicyTitle	Polityka prywatnosci
+PrivacyPolicyText	"Innersloth przetwarza dane osobowe na rzecz Among Us. Przeczytaj nasza Polityke prywatnosci <link=""https://www.innersloth.com/privacy-policy/""></link>, aby dowiedziec sie wiecej o naszych praktykach w zakresie prywatnosci. Mozesz zarzadzac ustawieniami swoich danych osobowych dla Among Us w zakladce ""Dane"". \n \n Przed rozpoczeciem gry w Among Us prosimy o zapoznanie sie z naszymi Warunkami uzytkowania <link=""https://www.innersloth.com/terms-of-use-for-the-games/""></link>."
+ManageDataButton	Zarzadzaj gromadzeniem danych
+UnderstandButton	Rozumiem
+WaterPlants	Podlej Rosliny
+WeatherEta	ETA: {0} s
+WeatherComplete	Ukonczono
+RunDiagnostics	Uruchom diagnostyke
+SettingShort	Krotki
+SettingMedium	Sredni
+SettingLong	Dlugi
+SamplesPress	Nacisnij, aby rozpoczac
+SamplesAdding	Dodawanie odczynnika
+SamplesSelect	Wybierz Anomalie
+SamplesThanks	Dziekujemy!
+SamplesComplete	Test zakonczony
+AstDestroyed	Zniszczono: {0}
+TaskTestTitle	Tester zadan 2000
+BeginDiagnostics	Rozpocznij diagnostyke
+UserLeftGame	{0} opuscil gre.
+GameStarting	Zaczynajac za {0}
+ChatRateLimit	Za szybko. Poczekaj {0} sekund(y)
+Tasks	Zadania
+MedscanRequested	Zazadano skanowania
+MedscanWaitingFor	Czekam na {0}
+MedscanCompleted	Skanowanie zakonczone!
+MedscanCompleteIn	Skanowanie zakonczone w {0}
+StatsTitle	Statystyki
+StatsBodiesReported	Zgloszone ciala:\t
+StatsEmergenciesCalled	Wezwanie Awaryjnych Spotkan:\t
+StatsTasksCompleted	Wykonane Zadania:\t
+StatsAllTasksCompleted	Wszystkich zadan wykonanych:\t
+StatsSabotagesFixed	Naprawione sabotaze:\t
+StatsImpostorKills	Zabójstwa jako Oszust:\t\t
+StatsTimesMurdered	Liczba zamordowanych:\t
+StatsTimesEjected	Liczba wyrzuconych:\t\t
+StatsCrewmateStreak	Seria Zalogantów:\t
+StatsGamesImpostor	Ilosc bycia Oszustem:\t
+StatsGamesCrewmate	Ilosc bycia Zalogantem:\t
+StatsGamesStarted	Rozpoczete gry:\t
+StatsGamesFinished	Ukonczone gry:\t
+StatsImpostorVoteWins	Wygrane glosowania na Oszusta:\t
+StatsImpostorKillsWins	Wygrane Oszustem przez morderstwo:\t
+StatsImpostorSabotageWins	Ilosc wygranych przez Oszustów przez Sabotaz:\t
+StatsCrewmateVoteWins	Wygrane glosy Zalogantów:\t
+StatsCrewmateTaskWins	Wygrane przez zadania Zalogantów:\t
+MonitorOxygen	Drzewo monitorowania
+StoreArtifacts	Przechowuj artefakty
+FillCanisters	Napelnij kanistry
+InsertKeys	Wloz klucze
+ResetSeismic	Zresetuj stabilizatory sejsmiczne
+SeismicHoldToStop	Przytrzymaj, aby aktywowac stabilizator sejsmiczny
+SeismicNominal	Nominalna aktywnosc sejsmiczna
+ScanBoardingPass	Zeskanuj karte pokladowa
+FixWeatherNode	Napraw wezel pogodowy
+OpenWaterways	Otwarto drogi wodne
+ReplaceWaterJug	Wymien dzbanek na wode
+RepairDrill	Napraw wiertlo
+AlignTelescope	Wyrownaj teleskop
+RecordTemperature	Rekordowa temperatura
+RebootWifi	Uruchom ponownie Wi-Fi
+WifiRebootRequired	Wymagane ponowne uruchomienie
+WifiPleaseWait	Prosze czekac
+WifiPleaseReturnIn	Prosze zwrócic w {0}
+WifiPleasePowerOn	Prosze wlaczyc
+WifiRebootComplete	Ponowne uruchomienie zakonczone
+Outside	Poza
+Dropship	Dropship
+Decontamination2	Górna dekontaminacja
+Specimens	Lab. Próbek
+BoilerRoom	Kotlownia
+GameOverImpostorDead	Normalnie The Crew po prostu by wygralo, bo Oszust nie zyje. W przypadku cwiczen zamiast tego ozywiamy wszystkich.
+GameOverImpostorKills	Normalnie Oszust by po prostu wygral, bo The Crew nie moze juz wygrywac. W przypadku cwiczen zamiast tego ozywiamy wszystkich.
+GameOverTaskWin	Normalnie The Crew po prostu by wygralo, bo pasek zadan jest pelny. W przypadku Praktyki zamiast tego stawiamy nowe zadania.
+GameOverSabotage	Normalnie Oszust po prostu wygralby z powodu krytycznego sabotazu. Zamiast tego po prostu go wylaczylismy.
+HowToPlayText2Switch	Graj z 4 do 15 graczami online dzieki czlonkostwu \n \n Nintendo Switch Online lub poprzez lokalne Wi-Fi!!
+VentDirection	Kierunek wentylacji
+VentMove	Przejdz przez Vent
+MenuNavigate	Nawigowac
+NsoError	Nie mozna polaczyc sie z siecia.
+ErrorServerOverload	Serwery Among Us sa przeciazone.\r \n \r \n Przepraszamy! Sprobuj ponownie pozniej!
+ErrorIntentionalLeaving	Po celowym rozlaczeniu nie mozesz dolaczyc do innej gry przez kolejne minuty {0}.
+ErrorFocusLost	Nastapilo rozlaczenie, poniewaz Among Us zostalo zawieszone przez inna aplikacje.
+ErrorBanned	Zostales zablokowany w {0}.\r \n \r \n Nie mozesz ponownie dolaczyc do tego pokoju.
+ErrorKicked	Zostales wyrzucony z {0}.\r \n \r \n Mozesz dolaczyc ponownie, jesli Pokój nie zostal jeszcze uruchomiony.
+ErrorBannedNoCode	Wyrzucono Cie z pokoju.\r \n \r \n Nie mozesz ponownie dolaczyc do tego pokoju.
+ErrorKickedNoCode	Zostales wyrzucony z pokoju.\r \n \r \n Mozesz dolaczyc ponownie, jesli Pokój sie jeszcze nie rozpoczal.
+ErrorHacking	Zostales zbanowany za hackowanie.\r \n \r \n Prosze przestan.
+ErrorFullGame	Gra, do ktorej probowales dolaczyc, jest pelna.\r \n \r \n Sprawdz u gospodarza, czy mozesz dolaczyc w nastepnej rundzie.
+ErrorStartedGame	Gra, do ktorej probowales dolaczyc, juz sie rozpoczela.\r \n \r \n Sprawdz u gospodarza, czy mozesz dolaczyc w nastepnej rundzie.
+ErrorNotFoundGame	Nie udalo sie znalezc gry, ktorej szukasz.
+ErrorInactivity	Serwer gry zatrzymal te gre. Prawdopodobnie z powodu braku aktywnosci.
+ErrorGenericOnlineDisconnect	Rozlaczono sie z serwerem.\r \n Jesli zdarza sie to czesto, sprawdz sile swojej sieci.\r \n Moze to byc rowniez problem z serwerem.
+ErrorGenericLocalDisconnect	Rozlaczono sie z hostem.\r \n \r \n Jesli zdarza sie to czesto, sprawdz sile swojego WiFi.
+ErrorInvalidName	Serwer gry odrzucil nazwe uzytkownika: {0}
+ErrorUnknown	Nieznany blad spowodowal rozlaczenie z serwerem.
+ErrorIncorrectVersion	Uzywasz starszej wersji gry.\r \n \r \n Zaktualizuj gre, aby grac z innymi.
+	
+ServerNA	Ameryka Polnocna
+ServerEU	Europa
+ServerAS	Azja
+ServerSA	Ameryka Poludniowa
+LangEnglish	Polski
+LangFrench	francuski
+LangItalian	wloski
+LangGerman	niemiecki
+LangSpanish	hiszpanski
+LangSpanishLATAM	Hiszpanski (latam)
+LangBrazPort	Portugalski (BR)
+LangPort	portugalski
+LangRussian	Rosyjski
+LangJapanese	
+LangKorean	
+LangDutch	Holenderski
+LangFilipino	Bisaya
+PlayerName	Gracz
+MyTablet	Moj tablet
+Headquarters	Siedziba
+DownloadTestEstTimeS	Szacowany czas: {0} s
+DownloadTestEstTimeMS	Szacowany czas: {0} m {1} s
+DownloadTestEstTimeHMS	Szacowany czas: {0} hr {1} m {2} s
+DownloadTestEstTimeDHMS	Szacowany czas: {0} d {1} hr {2} m {3} s
+DownloadComplete	Kompletny
+GrabCoffee	Idz napic sie kawy
+TakeBreak	ZROB SOBIE PRZERWE
+DontNeedWait	NIE MUSISZ CZEKAC
+DoSomethingElse	ZROB COS INNEGO
+NodeTB	Wezel_TB
+NodeIRO	Wezel_IRO
+NodeGI	Wezel_GI
+NodePD	Wezel_PD
+NodeCA	Wezel_CA
+NodeMLG	Wezel_MLG
+Vending	VENDING
+OtherLanguage	Inny
+ImposterAmtAny	Kazdy
+	
+VitalsORGN	ORNG
+VitalsBLUE	BLUE
+VitalsRED	RED
+VitalsBRWN	BRWN
+VitalsGRN	GRN
+VitalsPINK	PINK
+VitalsWHTE	WHTE
+VitalsYLOW	YLOW
+VitalsBLAK	BLAK
+VitalsPURP	PURP
+VitalsCYAN	CYAN
+VitalsLIME	LIME
+ColorOrange	POMARANCZOWY
+ColorBlue	NIEBIESKI
+ColorRed	CZERWONY
+ColorBrown	BRAZOWY
+ColorGreen	ZIELONY
+ColorPink	RÓZOWY
+ColorWhite	BIALY
+ColorYellow	ZOLTY
+ColorBlack	CZARNY
+ColorPurple	FIOLETOWY
+ColorCyan	CYJAN
+ColorLime	LIMONKOWY
+ColorMaroon	KASZTANOWATY
+ColorRose	RÓZA
+ColorBanana	BANANOWY
+ColorGray	SZARY
+ColorTan	OPALONY
+ColorCoral	KORALOWY
+MedID	ID:
+MedC	C:
+MedHT	HT:
+MedBT	BT:
+MedWT	WT:
+MedETA	ETA {0}
+MedHello	CZESC!
+LobbySizeWarning	W Among Us mozna grac w 4 graczy, ale zaleca sie gre w 5 lub wiecej. \n \n Gry dla 4 graczy koncza sie bardzo szybko, a Oszust czesto wygrywa.
+Okay	Okej
+OkayDontShow	OK, nie pokazuj tego
+Nevermind	Niewazne
+CamEast	Wschod
+CamCentral	Central
+CamNortheast	Polnocny wschod
+CamSouth	Poludnie
+CamSouthwest	Poludniowy zachod
+CamNorthwest	Polnocny zachod
+LoadingFailed	Ladowanie nie powiodlo sie:
+PetFailFetchData	Nie udalo sie pobrac danych zwierzecia
+BadResult	ZLY WYNIK
+More	{0} WIECEJ
+Processing	Przetwarzanie
+ExitGame	Wyjdz z gry
+WaitingForHost	Oczekiwanie na gospodarza
+LeftGameError	{0} opuscil gre z powodu bledu.
+PlayerWasBannedBy	{0} zostal zbanowany przez {1}
+PlayerWasKickedBy	{0} zostal wyrzucony przez {1}
+Dummy	Atrapa
+Bad	Zle
+Status	Status:
+Fine	Dobrze
+OK	OK
+SecondsAbbv	{0}s
+PetTryOn	Wyprobuj cos!
+DataPolicyWhat	Co jest zbierane?
+	
+VaultRoom	Krypta
+Cockpit	Kabina pilota
+Armory	Zbrojownia
+Kitchen	Kuchnia
+ViewingDeck	Taras widokowy
+HallOfPortraits	Sala Portretowa
+Medical	Dzial Medyczny
+CargoBay	Zatoka ladunkowa
+Ventilation	Wentylacja
+Showers	Prysznice
+Engine	Maszynownia
+Brig	Bryg
+MeetingRoom	Pokój konferencyjny
+Records	Dokumentownia
+Lounge	Salonik
+GapRoom	Przepasc
+MainHall	Sala Glówna
+	
+PolishRuby	Wypoleruj Rubin
+ResetBreakers	Zresetuj wylaczniki
+Decontaminate	Odkarz
+MakeBurger	Zrob burgera
+UnlockSafe	Odblokuj sejf
+SortRecords	Sortuj dokumenty
+PutAwayPistols	Odlóz pistolety
+PutAwayRifles	Odlóz karabiny
+FixShower	Napraw prysznic
+CleanToilet	Wyczysc toalety
+DressMannequin	Ubierz manekina
+PickUpTowels	Podnies reczniki
+RewindTapes	Przewin tasmy
+StartFans	Uruchom wiatraki
+DevelopPhotos	Wywolaj zdjecia
+GetBiggolSword	Zdobadz miecz Biggola
+StopCharles	Zapobiegnij zderzeniu
+	
+RevealCode	Odkryj kod
+DirtyHeader	BRUDNY
+AuthLeftOkay	Lewa strona OK
+AuthRightOkay	Prawa strona OK
+AuthLeftActive	Lewa strona AKTYWNA
+AuthRightActive	Prawa strona AKTYWNA
+AuthLeftNotActive	Lewa strona NIEAKTYWNA
+AuthRightNotActive	Prawa strona NIEAKTYWNA
+PSXBEngagementScreen	Aby rozpoczac, nacisnij dowolny przycisk.
+DeleteButton	Usun
+QuickChat	Szybki czat
+QCBuilderHeader	Szybki kreator czatow
+QCLocationLaptop	Laptop
+MapNameSkeld	Skeld
+MapNameMira	Mira
+MapNamePolus	Polus
+MapNameAirship	Sterowiec
+MapNameFungle	Fungle
+QCSystemsStart	Start
+QCSystemsKick	Wyrzuc
+QCCrewI	Ja
+QCCrewMe	Ja
+QCBuildingPlaceholder	Budowanie frazy...
+QCCrewDead	Martwy
+QCTagSelf	Ja
+QCInputSelf	Ja
+QCTagFavorites	Ulubione
+QCInputFavorite	Ulubiony
+QCTagRoles	Role
+QCInputRole	Rola
+QCTagTasks	Zadania
+QCInputTask	Zadanie
+QCTagSabotages	Sabotaze
+QCInputSabotages	Sabotaz
+QCTagQuickRemarks	Szybkie uwagi
+QCTagRemarks	Uwagi
+QCInputRemark	Uwaga
+QCTagAccuse	Oskarz!
+QCInputAccusation	Oskarzenie
+QCTagDefend	Bronic!
+QCInputDefense	Obrona
+QCTagQuestionSingular	Pytanie
+QCTagQuestion	Pytanie?
+QCTagLobby	Lobby
+QCTagImpostor	Oszust
+QCTagMeeting	Spotkanie
+QCTagHiding	Chowanie
+QCTagFlashlight	Latarka
+QCSelfVoted	Glosowalem na {0}
+QCSelfReportedBody	Zglosilem cialo
+QCSelfCams	Bylem na Camach
+QCCrewCams	{0} byl w kamerach
+QCSelfWasProtected	Bylem chroniony
+QCCrewWasProtected	{0} byl chroniony
+QCSelfWasntMe	To nie bylem ja
+QCWhoWasAt	Kto byl na {0}?
+QCSelfDoingTask	Robilem {0}
+QCWhoIsRole	Kim jest {0}?
+QCSelfFixedSystem	Naprawilem {0}
+QCCrewFixedSystem	{0} naprawil {1}
+QCSelfAccAtLocation	Widzialem, jak {0} zabija {1} w {2}
+QCSelfDidTaskAtLocation	Zrobilem {0} w {1}
+QCCrewDidTaskAtLocation	{0} zrobil {1} w {2}
+QCSelfSawCrewVentAtLocation	Widzialem jak {0} wentowal w {1}
+QCSelfDidntVent	Nie wentowalem
+QCFollowMe	Podazaj za mna
+QCItsNotMe	To nie ja
+QCSelfDoneWithTasks	Skonczylem moje zadania
+QCGhostsDoYourTasks	Duchy wykonajcie Swoje zadania
+QCSelfNotTheImpostor	Nie jestem Oszustem
+QCHello	Czesc
+QCThanks	Dzieki
+QCSorry	Przepraszam
+QCGG	GG
+QCBye	Pa
+QCWhereWasTheBody	Gdzie bylo cialo?
+QCSelfReady	Jestem gotów
+QCSelfWasRole	Bylem {0}
+QCWhoWasRole	Kim byl {0}?
+QCCoolOutfitCrew	Fajny stroj, {0}!
+QCCrewReportedBody	{0} zglosil cialo
+QCCrewNoOne	Nikt
+QCResYes	Tak
+QCResNo	Nie
+QCResDontKnow	Nie wiem
+QCResDontKnowNeg	Moze
+QCResVote	Glosuj
+QCResVoteNeg	Pomin glosowanie
+QCResRip	Spoczywaj w pokoju
+QCResRipNeg	yeet
+QCResLies	klamstwa
+QCResLiesNeg	okej
+QCQstWhere	Gdzie?
+QCQstWho	Kto?
+QCQstWhoDidTask	Kto zrobil {0}?
+QCQstBodyOrMeeting	Czy to byly zwloki, czy nadzwyczajne spotkanie?
+QCStaDoubleKill	To bylo podwojne zabojstwo
+QCStaWasSelfReport	To bylo zgloszenie samego siebie
+QCStaPleaseDoTasks	Prosze o wykonanie swoich zadan
+QCStaBodyWasInA	Cialo bylo w {0}
+QCLocation	Lokalizacja
+QCSystems	Systemy
+QCCrew	Zaloga
+QCAccusation	Oskarzenie
+QCResponse	Odpowiedz
+QCQuestion	Pytanie
+QCStatements	Oswiadczenia
+QCSelfWasUsingBinoculars	Uzywalem lornetki
+QCSelfSawThroughBinoculars	Widzialem przez lornetke
+QCInTheSporeCloud	W chmurze zarodnikow
+QCHiddenBySporeCloud	Ukryty przez Chmure Zarodnikow
+CQCrewKilledDeadInSporeCloud	{0} zabil {1} w chmurze zarodnikow
+QCSelfUsingZipline	Korzystalem z Zipline
+QCSelfSawWhileUsingZipline	Widzialem podczas korzystania z Zipline
+QCCrewWasUsingZipline	{0} korzystal z tyrolki
+QCDuringMushroomMixup	Podczas mieszania grzybow
+	
+ChatType	Typ czatu
+QuickChatOnly	Tylko szybki czat
+FreeChatOnly	Tylko wolny czat
+FreeOrQuickChat	Wolny czat
+DateOfBirth	Data urodzenia
+DateOfBirthEnter	Podaj swoja date urodzenia:
+Month	Miesiac
+Day	Dzien
+Year	Rok
+January	Styczen
+February	Luty
+March	Marzec
+April	Kwiecien
+May	Maj
+June	Czerwiec
+July	Lipiec
+August	Sierpien
+September	Wrzesien
+October	Pazdziernik
+November	Listopad
+December	Grudzien
+Submit	Potwierdz
+	
+QCAccAKilledB_QCCrewMe_ANY	Zabilem {1}
+QCAccAKilledB_QCCrewMe_QCCrewNoOne	Nikogo nie zabilem
+QCAccAKilledB_QCCrewMe_QCCrewMe	
+QCAccAKilledB_ANY_QCCrewMe	{0} mnie zabil
+QCAccAKilledB	{0} zabil {1}
+QCAccAKilledB_ANY_QCCrewNoOne	{0} nikogo nie zabil
+QCAccAKilledB_QCCrewNoOne_QCCrewMe	Nikt mnie nie zabil
+QCAccAKilledB_QCCrewNoOne_ANY	Nikt nie zabil {1}
+QCAccAKilledB_QCCrewNoOne_QCCrewNoOne	Nikt nikogo nie zabil
+QCAccAKilledBNeg_QCCrewMe_ANY	Nie zabilem {0}
+QCAccAKilledBNeg_QCCrewMe_QCCrewNoOne	Nikogo nie zabilem
+QCAccAKilledBNeg_QCCrewMe_QCCrewMe	Nie zabilem sie
+QCAccAKilledBNeg_ANY_QCCrewMe	{0} mnie nie zabil
+QCAccAKilledBNeg	{0} nie zabil {1}
+QCAccAKilledBNeg_ANY_QCCrewNoOne	{0} nikogo nie zabil
+QCAccAKilledBNeg_QCCrewNoOne_QCCrewMe	Nikt mnie nie zabil
+QCAccAKilledBNeg_QCCrewNoOne_ANY	Nikt nie zabil {1}
+QCAccAKilledBNeg_QCCrewNoOne_QCCrewNoOne	Nikt nikogo nie zabil
+QCAccAIsSuspicious_QCCrewMe	Jestem podejrzliwy
+QCAccAIsSuspicious	{0} jest podejrzany
+QCAccAIsSuspicious_QCCrewNoOne	Nikt nie jest podejrzliwy
+QCAccAIsSuspiciousNeg_QCCrewMe	jestem dobry
+QCAccAIsSuspiciousNeg	{0} jest dobry
+QCAccAIsSuspiciousNeg_QCCrewNoOne	Wszyscy sa zli
+QCAccASawBVent_QCCrewMe_ANY	Widzialem odpowietrznik {0}
+QCAccASawBVent_QCCrewMe_QCCrewNoOne	Widzialem, ze nikt nie dal upustu
+QCAccASawBVent_QCCrewMe_QCCrewMe	Widzialem jak sie odpowietrzam
+QCAccASawBVent_ANY_QCCrewMe	{0} widzial, jak sie wyladowalem
+QCAccASawBVent	{0} pila {1} odpowietrznik
+QCAccASawBVent_ANY_QCCrewNoOne	{0} nie widzial, zeby ktos dal upust
+QCAccASawBVent_QCCrewNoOne_QCCrewMe	Nikt nie widzial, jak sie wyluzowalem
+QCAccASawBVent_QCCrewNoOne_ANY	Nikt nie widzial otworu wentylacyjnego {1}
+QCAccASawBVent_QCCrewNoOne_QCCrewNoOne	Nikt nie widzial, zeby ktos sie wypuscil
+QCAccASawBVentNeg_QCCrewMe_ANY	Nigdy nie widzialem otworu wentylacyjnego {0}
+QCAccASawBVentNeg_QCCrewMe_QCCrewNoOne	Nigdy nie widzialem, zeby ktos sie wypuscil
+QCAccASawBVentNeg_QCCrewMe_QCCrewMe	Nigdy nie widzialem, zeby sie odpowietrzyl
+QCAccASawBVentNeg_ANY_QCCrewMe	{0} nigdy nie widzial, jak sie wyladowuje
+QCAccASawBVentNeg	{0} nigdy nie widzial otworu wentylacyjnego {1}
+QCAccASawBVentNeg_ANY_QCCrewNoOne	{0} nigdy nie widzial, zeby ktos sie wypuscil
+QCAccASawBVentNeg_QCCrewNoOne_QCCrewMe	Nikt nigdy nie widzial, jak sie wyladowuje
+QCAccASawBVentNeg_QCCrewNoOne_ANY	Nikt nigdy nie widzial otworu wentylacyjnego {1}
+QCAccASawBVentNeg_QCCrewNoOne_QCCrewNoOne	Nikt nigdy nie widzial, zeby ktos sie wypuscil
+QCAccAWasChasingB_QCCrewMe_ANY	Gonilem za {0}
+QCAccAWasChasingB_QCCrewMe_QCCrewNoOne	Nikogo nie gonilem
+QCAccAWasChasingB_QCCrewMe_QCCrewMe	Gonilem siebie
+QCAccAWasChasingB_ANY_QCCrewMe	Gonil mnie {0}
+QCAccAWasChasingB	{0} gonil {1}
+QCAccAWasChasingB_ANY_QCCrewNoOne	{0} nikogo nie gonil
+QCAccAWasChasingB_QCCrewNoOne_QCCrewMe	Nikt mnie nie gonil
+QCAccAWasChasingB_QCCrewNoOne_ANY	Nikt nie gonil {1}
+QCAccAWasChasingB_QCCrewNoOne_QCCrewNoOne	Nikt nikogo nie gonil
+QCAccAWasChasingBNeg_QCCrewMe_ANY	Nie gonilem za {0}
+QCAccAWasChasingBNeg_QCCrewMe_QCCrewNoOne	Nie gonilem nikogo
+QCAccAWasChasingBNeg_QCCrewMe_QCCrewMe	Nie gonilem za soba
+QCAccAWasChasingBNeg_ANY_QCCrewMe	{0} mnie nie gonil
+QCAccAWasChasingBNeg	{0} nie gonil {1}
+QCAccAWasChasingBNeg_ANY_QCCrewNoOne	{0} nikogo nie gonil
+QCAccAWasChasingBNeg_QCCrewNoOne_QCCrewMe	Nikt mnie nie gonil
+QCAccAWasChasingBNeg_QCCrewNoOne_ANY	Nikt nie gonil za {1}
+QCAccAWasChasingBNeg_QCCrewNoOne_QCCrewNoOne	Nikt nikogo nie gonil
+QCAccAIsLying_QCCrewMe	klamie
+QCAccAIsLying	{0} klamie
+QCAccAIsLying_QCCrewNoOne	Nikt nie klamie
+QCAccAIsLyingNeg_QCCrewMe	Mowie prawde
+QCAccAIsLyingNeg	{0} mowi prawde
+QCAccAIsLyingNeg_QCCrewNoOne	Nikt nie mowi prawdy
+QCAccVoteA_QCCrewMe	zaglosuj na mnie
+QCAccVoteA	glosuj na {0}
+QCAccVoteA_QCCrewNoOne	nie glosuj na nikogo
+QCAccVoteANeg_QCCrewMe	nie glosuj na mnie
+QCAccVoteANeg	nie glosuj na {0}
+QCAccVoteANeg_QCCrewNoOne	nie glosuj na nikogo
+QCAccADidntReport_QCCrewMe	Nie zglosilem ciala
+QCAccADidntReport	{0} nie zglosil ciala
+QCAccADidntReport_QCCrewNoOne	Nikt nie zglosil ciala
+QCResAWas_QCCrewMe	bylem
+QCResAWas	{0} byl
+QCResAWas_QCCrewNoOne	Nikt nie byl
+QCResAWasNeg_QCCrewMe	nie bylem
+QCResAWasNeg	{0} nie byl
+QCResAWasNeg_QCCrewNoOne	Nikt nie byl
+QCResADid_QCCrewMe	zrobilem
+QCResADid	{0} tak
+QCResADid_QCCrewNoOne	Nikt tego nie zrobil
+QCResADidNeg_QCCrewMe	Nie zrobilem tego
+QCResADidNeg	{0} nie
+QCResADidNeg_QCCrewNoOne	Nikt tego nie zrobil
+QCResAWasAtB_QCCrewMe_ANY	Bylem w {0}
+QCResAWasAtB	{0} byl w: {1}
+QCResAWasAtB_QCCrewNoOne_ANY	Nikogo nie bylo na {0}
+QCResAWasAtBNeg_QCCrewMe_ANY	Nie bylem na {0}
+QCResAWasAtBNeg	{0} nie bylo w {1}
+QCResAWasAtBNeg_QCCrewNoOne_ANY	Na {1} nikogo nie bylo
+QCQstWhoWasWith_QCCrewMe	kto byl ze mna?
+QCQstWhoWasWith	kto byl z {0}?
+QCQstWhoWasWith_QCCrewNoOne	kto byl sam?
+QCQstWhatWasADoing_QCCrewMe	co ja robilem?
+QCQstWhatWasADoing	co robil {0}?
+QCQstWhatWasADoing_QCCrewNoOne	czego nikt nie robil?
+QCQstWhereWasA_QCCrewMe	gdzie bylem?
+QCQstWhereWasA	gdzie byl {0}?
+QCQstWhereWasA_QCCrewNoOne	gdzie nikogo nie bylo?
+QCStaASawB_QCCrewMe_ANY	Widzialem {0}
+QCStaASawB_QCCrewMe_QCCrewNoOne	Nie widzialem nikogo
+QCStaASawB_QCCrewMe_QCCrewMe	Widzialem siebie
+QCStaASawB_ANY_QCCrewMe	{0} mnie widzial
+QCStaASawB	Pila {0} {1}
+QCStaASawB_ANY_QCCrewNoOne	{0} nikogo nie widzial
+QCStaASawB_QCCrewNoOne_QCCrewMe	Nikt mnie nie widzial
+QCStaASawB_QCCrewNoOne_ANY	Nikt nie widzial {0}
+QCStaASawB_QCCrewNoOne_QCCrewNoOne	Nikt nikogo nie widzial
+QCStaAWasWithB_QCCrewMe_ANY	Bylem z {0}
+QCStaAWasWithB_QCCrewMe_QCCrewNoOne	Nie bylem z nikim
+QCStaAWasWithB_QCCrewMe_QCCrewMe	Bylem ze soba
+QCStaAWasWithB_ANY_QCCrewMe	{0} byl ze mna
+QCStaAWasWithB	{0} byl z {1}
+QCStaAWasWithB_ANY_QCCrewNoOne	{0} nie bylo z nikim
+QCStaAWasWithB_QCCrewNoOne_QCCrewMe	Nikogo ze mna nie bylo
+QCStaAWasWithB_QCCrewNoOne_ANY	Nikt nie byl z {1}
+QCStaAWasWithB_QCCrewNoOne_QCCrewNoOne	Nikt z nikim nie byl
+QCStaADidB_QCCrewMe_ANY	Zrobilem {0}
+QCStaADidB	{0} zrobil {1}
+QCStaADidB_QCCrewNoOne_ANY	Nikt nie zrobil {1}
+QCStaASelfReported_QCCrewMe	Zglosilem sie sam
+QCStaASelfReported	{0} zglosil sie sam
+QCStaASelfReported_QCCrewNoOne	Nikt sie nie zglosil
+QCStaACalledMeeting_QCCrewMe	Zwolalem spotkanie
+QCStaACalledMeeting	{0} zwolal spotkanie
+QCStaACalledMeeting_QCCrewNoOne	Nikt nie zwolal spotkania
+QCMore	WIECEJ
+QCQstWhy	Dlaczego?
+QCCrewSomeone	Ktos
+QCResUrWelcome	witaj
+QCResNp	np
+QCResYikes	tak
+QCResRipCrew	zgrac {0}
+QCResYeetCrew	ale {0}
+QCSelfWasOnVitals	Bylem na tablecie z parametrami
+QCSawDeadCrewOnVitals	Widzialem, ze {0} nie zyje na tablecie z parametrami
+QCSelfSawTwoCrew	Widzialem dwa {0}
+QCCrewShapeshifted	{0} zmienil sie
+QCSelfSawCrewDoVisualTask	Widzialem, jak {0} wykonuje zadanie wizualne
+QCSelfWasOnDoorlogs	Bylem na panelu Doorlogs
+QCSelfWasOnAdmin	Bylem na panelu w Adminie
+QCSelfAmVotingCrew	Glosuje na {0}
+QCCrewWasPretendingTasks	{0} udawal, ze wykonuje zadania
+QCCrewWasPretendingSabotage	{0} udawal, ze naprawia {1}
+QCLobbyMoreImpostors	Wiecej Oszustów?
+QCLobbyLessImpostors	Mniej Oszustów?
+QCLobbyConfirmEjects	Potwierdzic wyrzucenie?
+QCLobbyMoreEmergencyMeetings	Wiecej spotkan awaryjnych?
+QCLobbyLessEmergencyMeetings	Mniej spotkan awaryjnych?
+QCLobbyAnonymousVotes	Anonimowe glosy?
+QCLobbyMoreEmergencyCooldownTime	Dluzszy czas odnowienia spotkan awaryjnych?
+QCLobbyLessEmergencyCooldownTime	Krótszy czas odnowienia spotkan awaryjnych?
+QCLobbyMoreDiscussionTime	Wiecej czasu na dyskusje?
+QCLobbyLessDiscussionTime	Mniej czasu na dyskusje?
+QCLobbyMoreVotingTime	Wiecej czasu na glosowanie?
+QCLobbyLessVotingTime	Mniej czasu na glosowanie?
+QCLobbyFasterPlayerSpeed	Wieksza predkosc gracza?
+QCLobbySlowerPlayerSpeed	Mniejsza predkosc gracza?
+QCLobbyTaskBarUpdates	Aktualizacje paska zadan?
+QCLobbyVisualTasks	Zadania wizualne?
+QCLobbyMoreCrewmateVision	Wiecej wizji dla Zaloganta?
+QCLobbyLessCrewmateVision	Mniej wizji dla Zaloganta?
+QCLobbyMoreImpostorVision	Wiecej wizji dla Oszusta?
+QCLobbyLessImpostorVision	Mniej wizji dla Oszusta?
+QCLobbyMoreKillCooldownTime	Wiecej czasu odnowienia zabojstwa?
+QCLobbyLessKillCooldownTime	Krotszy czas odnowienia zabojstwa?
+QCLobbyLongerKillDistance	Dluzszy dystans zabijania?
+QCLobbyShorderKillDistance	Krótszy dystans zabijania?
+QCLobbyMoreCommonTasks	Wiecej typowych zadan?
+QCLobbyLessCommonTasks	Mniej typowe zadania?
+QCLobbyMoreLongTasks	Wiecej dlugich zadan?
+QCLobbyLessLongTasks	Mniej dlugie zadania?
+QCLobbyMoreShortTasks	Wiecej krotkich zadan?
+QCLobbyLessShortTasks	Mniej krotkich zadan?
+QCLobbyRoleScientists	Naukowcy?
+QCLobbyRoleGuardianAngels	Aniolowie Stróze?
+QCLobbyRoleEngineers	Inzynierowie?
+QCLobbyRoleShapeshifters	Zmiennoksztaltni?
+QCLobbyRoleNone	Zadnych rol
+QCResLess	Mniej
+QCResMore	Wiecej
+QCResNone	Nic
+QCLobbyHNSMoreHideTime	Wiecej czasu na ukrycie?
+QCLobbyHNSLessHideTime	Krotszy czas ukrywania sie?
+QCLobbyHNSMoreFinalHideTime	Wiecej Ostateczny czas ukrycia?
+QCLobbyHNSLessFinalHideTime	Krotszy czas ostatecznego ukrycia?
+QCLobbyHNSFlashlightMode	Uzyc Trybu Latarki?
+QCLobbyHNSMoreCrewmateFlashlightSize	Wiekszy rozmiar latarki Zalogantów?
+QCLobbyHNSLessCrewmateFlashlightSize	Mniejszy rozmiar latarki Zalogantów?
+QCLobbyHNSMoreImpostorFlashlightSize	Wiekszy rozmiar latarki Oszustów?
+QCLobbyHNSLessImpostorFlashlightSize	Mniejszy rozmiar latarki Oszustów?
+QCLobbyHNSShowNames	Pokaz nazwy?
+QCLobbyHNSMoreVents	Wiecej uzyc wentów?
+QCLobbyHNSLessVents	Mniej uzyc wentów?
+QCLobbyHNSMoreTimeInVent	Wiecej czasu w Vent?
+QCLobbyHNSLessTimeInVent	Mniej czasu w Vent?
+QCLobbyHNSMoreFinalHideImpostorSpeed	Wiecej Ostateczna predkosc Oszusta w ukryciu?
+QCLobbyHNSLessFinalHideImpostorSpeed	Mniejsza predkosc ostatecznego ukrycia Oszusta?
+QCLobbyHNSFinalHideSeekMap	Wyswietlac na mapie ostatniego ukrytego?
+QCLobbyHNSFinalHidePings	Ostateczne sygnaly ukrywania?
+QCLobbyHNSMorePingInterval	Wiecej interwalu pingow?
+QCLobbyHNSLessPingInterval	Mniejszy interwal pingowania?
+QCResAgree	Zgadzac sie
+QCResDisagree	Nie zgadzac sie
+QCResNice	Ladny
+QCResUhOh	Uch, och
+QCResOops	Ups
+QCResExclamationMarks	!!!
+QCResQuestionMarks	???
+SecurityLogsSystem	Dziennik bezpieczenstwa
+SecurityCamsSystem	Kamery bezpieczenstwa
+AdminMapSystem	Mapa administratora
+VitalsSystem	Monitor funkcji zyciowych
+EngagementScreenSignIn	Logowanie...
+EngagementScreen	Aby rozpoczac, nacisnij dowolny przycisk.
+SaveGameOutOfSpaceMessage	Czy chcesz kontynuowac bez zapisywania?
+SaveGameOutOfSpaceConfirm	Kontynuowac
+SaveGameOutOfSpaceCancel	Sprobowac ponownie
+Success	Sukces!
+Failed	Przegrany!
+ErrorCreate	Cos poszlo nie tak podczas tworzenia Twojego konta. Sprobuj ponownie pozniej.
+SuccessCreate	Pomyslnie utworzyles konto!
+Close	Zamknac
+ErrorLogIn	Nie mozna polaczyc sie z kontem Among Us.
+SuccessLogIn	Pomyslnie zalogowales sie na swoje konto!
+AccountInfo	INFORMACJE O KONCIE
+Account	KONTO
+UserName	NAZWA UZYTKOWNIKA
+Height	Wysokosc
+Weight	Waga
+SignIn	Zalogowac sie
+CreateAccount	Utworz konto
+RequestPermission	Popros o pozwolenie
+RandomizeName	Losuj nazwe
+AccountLinking	Laczenie kont
+ChangeName	Zmien nazwe
+LogOut	Wyloguj sie
+GuardianWait	Musisz poczekac, az Twoj Opiekun wyrazi zgode na korzystanie z Darmowego Czatu i zmieni Twoja nazwe uzytkownika.
+EmailEdit	Edytuj e-mail
+EmailResend	Wyslij ponownie e-mail
+GuestContinue	Kontynuuj jako gosc
+GuardianEmailSent	E-mail opiekuna zostal wyslany
+GuardianCheckEmail	Nie zapomnij poprosic swojego Opiekuna o sprawdzenie jego poczty e-mail, aby odblokowac wszystkie funkcje gry
+EditName	Edytuj nazwe
+Name	Nazwa
+CreateAccountQuestion	Utworzyc konto?
+DoYouWantCreate	Czy chcesz zalozyc konto?
+PermissionRequired	Wymagane pozwolenie
+NeedPermissionText	Bedziemy musieli poprosic Twojego opiekuna (e-mailem) o pozwolenie na kontynuacje. Jesli powiedza tak, bedziesz mogl skorzystac z bezplatnego czatu online i zmienic swoja nazwe uzytkownika. Popros osobe dorosla, aby Ci w tym pomogla!
+GuardianEmailTitle	E-mail Straznika
+Send	Wyslij
+Undo	Anuluj
+Clear	Wyczysc
+NewEmail	Nowy e-mail
+ConfirmEmail	Potwierdz adres e-mail
+EditEmail	Edytuj e-mail
+Loading	Ladowanie... Mod stworzony przez wlfqa!
+Welcome	POWITANIE
+GuardianEmail	[e-mail Twojego opiekuna]
+	
+BanButton	Zakaz
+KickButton	Rzut
+ReportButton	Zglos
+ReportConfirmation	Pomyslnie zglosiles nastepujacego uzytkownika.
+ReportBadName	Niewlasciwe imie
+ReportBadChat	Niewlasciwy czat
+ReportHacking	Hakowanie/oszukiwanie
+ReportHarassment	Nekanie/niewlasciwe postepowanie
+ReportWhy	Dlaczego zglaszasz tego uzytkownika?
+DLLNotFoundAccountError	Cos poszlo nie tak z mozliwoscia laczenia sie z uslugami online. Dopoki problem nie zostanie naprawiony, mozesz grac wylacznie w trybie lokalnym lub treningowym. Sprobuj ponownie pozniej.
+ContinueOffline	Graj w trybie offline
+WantToLogIn	Aktualnie nie jestes zalogowany na koncie.
+GoOffline	Przejdz do trybu offline
+PlayAsGuest	Graj jako gosc
+LogInTitle	Zaloguj sie na konto
+LogInInfoText	Zaloguj sie lub utworz konto Among Us, aby uzyskac dostep do funkcji gry, takich jak: \n \n - Zapisywanie postepow na wybranych urzadzeniach \n - Dostep do darmowego czatu \n - Laczenie kosmetykow \n - I wiele wiecej! \n \n Niektore funkcje moga wymagac zgody rodzica lub opiekuna, w zaleznosci od typu konta.
+LogInInfoTextSwitch	Jesli zalogujesz sie na pelne konto, zawsze mozesz zalogowac sie ponownie pozniej. Jezeli nie posiadasz konta, zostanie ono utworzone automatycznie.
+ControllerDisconnectedMessage	Kontroler odlaczony
+FollowUs	Sledz nas!
+	
+QuickChatInstructionsStart	Twoje ustawienia czatu w grze sa ustawione na Tylko szybki czat.
+QuickChatInstructionsChild	Aby uzyskac dostep do Pelnego Czatu, musisz poprosic rodzica lub opiekuna o pozwolenie.
+QuickChatInstructionsGuest	Aby to zmienic, musisz sie zalogowac.
+QuickChatInstructionsFull	Bedziesz mogl korzystac z Szybkiego Czatu tylko podczas gry i bedziesz grac tylko z innymi uzytkownikami Szybkiego Czatu.
+	
+SwitchEShopBrowseAll	Przegladaj wszystkie produkty w sklepie Nintendo eShop
+	
+Download	Pobierz
+Upload	Przesylaj
+pk05_davehat	Kapelusz Dave'a
+pk05_Ellie	Ellie
+pk05_Svenhat	Kapelusz Svena
+pk05_Burthat	Kapelusz Burta
+pk05_Ellryhat	Irokez Ellry'ego
+pk05_monocles	Podwojne monokle
+pk05_cheesetoppat	Serowy cylinder
+pk05_Macbethhat	Cylinder pana Makbeta
+pk05_HenryToppat	Cylinder Henry'ego
+pk05_EllieToppat	Cylinder Ellie
+pk05_GeoffreyToppat	Cylinder Geoffreya
+	
+InsufficientStorageError	Za malo miejsca na dysku, aby pobrac pakiet zasobow. Prosze zwolnic miejsce na urzadzeniu i sprobowac ponownie.
+NetworkError	A network error occurred. Sprawdz ustawienia polaczenia i sprobuj ponownie.
+OtherDownloadError	Wystapil blad: {0}
+DownloadingLabel	Pobieranie {0}
+DownloadSizeLabel	Rozmiar pobierania: {0} MB
+	
+TimeRemaining	Pozostaly czas: {0}
+DeadLabel	MARTWY
+	
+InviteFriends	Zapros znajomych
+	
+NutriLabel	NUTR
+CO2Label	C O2
+RADLabel	RAD
+WaterLabel	WODA
+	
+DoorlogLabel	LOGI
+VitalsLabel	PARAMETRY
+OptionsLabel	DOSTOSUJ
+ProceedLabel	KONTYNUUJ
+StartLabel	START
+UseLabel	UZYJ
+PlayAgain	ZAGRAJ PONOWNIE
+QuitLabel	WYJDZ
+ReportLabel	ZGLOS
+SabotageLabel	SABOTUJ
+VentLabel	WENTYLACJA
+KillLabel	ZABIJ
+DiscussLabel	OMÓWIC!
+SkippedVoting	GLOSOWANIE POMINIETE
+SkipVoteLabel	POMIN GLOSOWANIE
+EmergencyMeeting	SPOTKANIE AWARYJNE
+BodyReported	ZGLOSZONO TRUPA
+SkinLabel	SKINY
+HatLabel	CZAPKI
+PetLabel	ZWIERZETA
+AnnouncementLabel	OGLOSZENIA
+	
+UploadingLabel	PRZESYLANIE
+ConnectionLabel	Polaczenie:
+NoneLabel	NIC
+PoorLabel	SLABY
+GoodLabel	DOBRY
+LogLabel	DZIENNIK
+ReadingLabel	CZYTANIE
+WeatherDataDownload	POBIERZ DANYCH POGODOWYCH
+MiraBundle	Pakiet MIRA HQ
+MiraSkinBundle	Pakiet skorek MIRA HQ
+PolusBundle	Pakiet Polusa
+PolusSkinBundle	Pakiet skorek mapy Polus
+AirshipBundle	Pakiet sterowca
+PetAlien1	Zestaw zwierzat Brainslug
+PetCrewmate	Minipakiet Zaloganta
+PetAnimal	Zestaw dla chomika
+PetAlien2	Pakiet zwierzat Bedcrab
+PetStickmin	Pakiet zwierzat Stickmin
+PrisonerSkin	Wiezien
+Cyborg_RHM	Cyborg RHM
+CCC_Officer	CCC
+BeginLabel	ZACZYNAC
+QuietLabel	SHHHHHH!
+VentCleaning	Wyczysc wentylacje
+CleanUp	Posprzataj
+ProgressLabel	Postep:
+TermsOfUseTitle	Warunki uzytkowania
+PPAndToUTitle	Polityka prywatnosci i Warunki uzytkowania
+	
+ErrorNotAuthenticated	Serwery Among Us nie mogly Cie uwierzytelnic.\r \n \n Aby grac online, musisz miec konto Among Us.
+ComePlayDiscord	Dawaj, zagraj ze mna w Among Us!
+	
+ShowAccountSupportID5	Pokaz identyfikator pomocy technicznej konta
+ShowAccountSupportID4	Nacisnij jeszcze 4 razy, aby wyswietlic
+ShowAccountSupportID3	Nie udostepniaj tego identyfikatora (3)
+ShowAccountSupportID2	Nie pokazuj podczas przesylania strumieniowego (2)
+ShowAccountSupportID1	Zdecydowanie pokaz mi ten identyfikator (1)
+SupportIDLabel	Identyfikator wsparcia: {0}
+YouAreNotOnline	Nie jestes online.
+NoDeadBodiesFound	Nie znaleziono zadnych trupow
+SupportEmail	W przypadku jakichkolwiek pytan dotyczacych pomocy technicznej prosimy o kontakt pod adresem support@innersloth.com.
+PerfectLabel	DOSKONALY
+PSNErrorSessionFailed	Cos poszlo nie tak z biezaca sesja gry
+PSNErrorSessionJoinFailed	Nie udalo sie dolaczyc do sesji gry
+PSNErrorSessionGetInfoFailed	Nie udalo sie uzyskac informacji o sesji gry
+PSNErrorPSNConnectionLost	Utracono polaczenie z PlayStation TM
+PSNErrorUserSignedOut	Uzytkownik sie wylogowal
+	
+CrossPlayTitle	Gra Miedzyplatformowa
+CrossPlayAllPlatforms	Wszystkie platformy
+CrossPlaySamePlatform	Ta sama platforma
+CrossPlayEnabledWarning	Wlaczono gre miedzyplatformowa: mozesz napotkac graczy miedzysieciowych.
+	
+TimeOutText	Logowanie zajmuje troche czasu. Chcesz kontynuowac w trybie offline?
+RetryText	Poczekaj troche dluzej
+Continue	Kontynuuj
+GameComplete	Gra ukonczona
+LevelShorthand	Poziom {0}
+MaxLevel	Maksymalny poziom
+Cosmetic.hat_AbominalHat	Obrzydliwa Glowa
+Cosmetic.hat_Antenna_Black	Slaby odbior - czarny
+Cosmetic.hat_Astronaut-Blue	Spacer kosmiczny - niebieski
+Cosmetic.hat_Astronaut-Cyan	Spacer kosmiczny - jasnoniebieski
+Cosmetic.hat_Astronaut-Orange	Spacer kosmiczny - pomaranczowy
+Cosmetic.hat_Bandana_Blue	Greh - niebieski
+Cosmetic.hat_Bandana_Green	Greh - zielony
+Cosmetic.hat_Bandana_Pink	Greh - rozowy
+Cosmetic.hat_Bandana_Red	Greh - czerwony
+Cosmetic.hat_Bandana_White	Greh - bialy
+Cosmetic.hat_Bandana_Yellow	Greh - zolty
+Cosmetic.hat_baseball_Black	Gra w pilke Ol' - czarna
+Cosmetic.hat_baseball_Green	Gra w pilke Ol' - kolor zielony
+Cosmetic.hat_baseball_Lightblue	Gra w pilke Ol' - Jasnoniebieski
+Cosmetic.hat_baseball_LightGreen	Gra w pilke Ol' - jasnozielona
+Cosmetic.hat_baseball_Lilac	Gra w pilke Ol' - Liliowa
+Cosmetic.hat_baseball_Orange	Gra w pilke Ol' - Pomaranczowa
+Cosmetic.hat_baseball_Pink	Gra w pilke Ol' - rozowa
+Cosmetic.hat_baseball_Purple	Gra w pilke Ol' - fioletowa
+Cosmetic.hat_baseball_Red	Gra w pilke Ol' - czerwona
+Cosmetic.hat_baseball_White	Gra w pilke Ol' - biala
+Cosmetic.hat_baseball_Yellow	Gra w pilke Ol' - zolta
+Cosmetic.hat_Basketball	Dziura w jednym
+Cosmetic.hat_Beanie_Black	Czapka - Czarna
+Cosmetic.hat_Beanie_Blue	Czapka - niebieska
+Cosmetic.hat_Beanie_Green	Czapka - zielona
+Cosmetic.hat_Beanie_Lightblue	Czapka - Baby Blue
+Cosmetic.hat_Beanie_LightGreen	Czapka - Baby Green
+Cosmetic.hat_Beanie_LightPurple	Czapka - Baby Pink
+Cosmetic.hat_Beanie_Pink	Czapka - Rozowa
+Cosmetic.hat_Beanie_Purple	Czapka - Fioletowa
+Cosmetic.hat_Beanie_White	Czapka - Biala
+Cosmetic.hat_Beanie_Yellow	Czapka - Zolta
+Cosmetic.hat_Bowlingball	Strajk
+Cosmetic.hat_Chocolate	Lyzka czekoladowa
+Cosmetic.hat_CuppaJoe	Joe z nadzoru
+Cosmetic.hat_Deitied	Sanktuarium Bostw
+Cosmetic.hat_Doc_black	Co sie dzieje, doktorze? - Czarny
+Cosmetic.hat_Doc_Orange	Co sie dzieje, doktorze? - Pomaranczowy
+Cosmetic.hat_Doc_Purple	Co sie dzieje, doktorze? - Fioletowy
+Cosmetic.hat_Doc_Red	Co sie dzieje, doktorze? - Czerwony
+Cosmetic.hat_Doc_White	Co sie dzieje, doktorze? - Bialy
+Cosmetic.hat_Dodgeball	Wypadles!
+Cosmetic.hat_Dorag_Black	Swarshburgalor - wegiel
+Cosmetic.hat_Dorag_Desert	Swarshburgalor - Pustynia
+Cosmetic.hat_Dorag_Jungle	Swarshburgalor - las
+Cosmetic.hat_Dorag_Purple	Swarshburgalor - fioletowy
+Cosmetic.hat_Dorag_Sky	Swarshburgalor - Niebo
+Cosmetic.hat_Dorag_Snow	Swarshburgalor - Snieg
+Cosmetic.hat_Dorag_Yellow	Swarshburgalor - cytrusy
+Cosmetic.hat_DrillMetal	Wiertarka
+Cosmetic.hat_DrillStone	Wiertlo - Kamien
+Cosmetic.hat_DrillWood	Wiertlo - Drewno
+Cosmetic.hat_EarmuffGreen	Nauszniki na uszy - Zielone
+Cosmetic.hat_EarmuffsPink	Nauszniki na uszy - Rozowe
+Cosmetic.hat_EarmuffsYellow	Nauszniki na uszy - Zolte
+Cosmetic.hat_EarnmuffBlue	Nauszniki na uszy
+Cosmetic.hat_Goggles_Black	Nic nie robia - Czarny
+Cosmetic.hat_Goggles_Chrome	Nic nie robia - Chrome
+Cosmetic.hat_GovtDesert	Wojownik - Pustynia
+Cosmetic.hat_GovtHeadset	Najlepszy zestaw sluchawkowy
+Cosmetic.hat_Hardhat_black	Zgodny z OHSA - czarny
+Cosmetic.hat_Hardhat_Blue	Zgodny z OHSA - niebieski
+Cosmetic.hat_Hardhat_Green	Zgodny z OHSA - zielony
+Cosmetic.hat_Hardhat_Orange	Zgodny z OHSA - pomaranczowy
+Cosmetic.hat_Hardhat_Pink	Zgodny z OHSA - rozowy
+Cosmetic.hat_Hardhat_Purple	Zgodny z OHSA - fioletowy
+Cosmetic.hat_Hardhat_Red	Zgodny z OHSA - czerwony
+Cosmetic.hat_Hardhat_White	Zgodny z OHSA - bialy
+Cosmetic.hat_HardtopHat	Operator dzwigu
+Cosmetic.hat_headslug_Purple	Headslug - Fioletowy
+Cosmetic.hat_headslug_Red	Nakladka na glowe - czerwona
+Cosmetic.hat_headslug_White	Nakladka na glowe - biala
+Cosmetic.hat_headslug_Yellow	Nakladka na glowe - zolta
+Cosmetic.hat_Heart	Kocham cie
+Cosmetic.hat_Helmet	Rycerski
+Cosmetic.hat_Herohood_Black	Lesny wojownik - czarny
+Cosmetic.hat_Herohood_Blue	Lesny wojownik - niebieski
+Cosmetic.hat_Herohood_Pink	Lesny wojownik - rozowy
+Cosmetic.hat_Herohood_Purple	Lesny Wojownik - Fioletowy
+Cosmetic.hat_Herohood_Red	Lesny wojownik - czerwony
+Cosmetic.hat_Herohood_White	Lesny wojownik - bialy
+Cosmetic.hat_Herohood_Yellow	Lesny wojownik - zolty
+Cosmetic.hat_Janitor	Kapelusz Nawiedzonego Hotelu
+Cosmetic.hat_MilitaryWinter	Wojownik - Zima
+Cosmetic.hat_MinerBlack	Wpadka górnika - czarna
+Cosmetic.hat_MinerYellow	Wpadka Górnika - Zolty
+Cosmetic.hat_mira_bush	Jeden w dloni
+Cosmetic.hat_mira_case	Wazne dokumenty
+Cosmetic.hat_mira_cloud	Glowa w chmurach
+Cosmetic.hat_mira_flower	Egzotyczny kwiat
+Cosmetic.hat_mira_flower_red	Aromatyczny Kwiat
+Cosmetic.hat_mira_gem	Unikalny okaz
+Cosmetic.hat_mira_headset_blue	Najlepszy zestaw sluchawkowy - niebieski
+Cosmetic.hat_mira_headset_pink	Najlepszy zestaw sluchawkowy - rozowy
+Cosmetic.hat_mira_headset_yellow	Najlepszy zestaw sluchawkowy - zolty
+Cosmetic.hat_mira_leaf	Wino, po prostu wino
+Cosmetic.hat_mira_milk	Napoj brzoskwiniowy
+Cosmetic.hat_mira_sign_blue	Sliskie, gdy mokre - niebieskie
+Cosmetic.hat_NewYears2018	Nowy Rok 2019
+Cosmetic.hat_NoHat	Nic
+Cosmetic.hat_Paperhat_Black	Skladany - czarny
+Cosmetic.hat_Paperhat_Blue	Zlozony - niebieski
+Cosmetic.hat_Paperhat_Cyan	Zlozony - pianka morska
+Cosmetic.hat_Paperhat_Lightblue	Zlozony - Niebo
+Cosmetic.hat_Paperhat_Pink	Skladany - rozowy
+Cosmetic.hat_Paperhat_Yellow	Zlozony - zolty
+Cosmetic.hat_astronaut	Spacer kosmiczny
+Cosmetic.hat_pk01_BaseballCap	Ol'gra w pilke
+Cosmetic.hat_brainslug	Glowka
+Cosmetic.hat_bushhat	Gotowe D
+Cosmetic.hat_captain	Kapitan
+Cosmetic.hat_doubletophat	Szef Toppatow
+Cosmetic.hat_flowerpot	Posadzone
+Cosmetic.hat_goggles	Gogle w góre
+Cosmetic.hat_hardhat	Zgodny z OHSA
+Cosmetic.hat_military	Wojowniczy
+Cosmetic.hat_paperhat	Faldowy
+Cosmetic.hat_partyhat	Czapka P
+Cosmetic.hat_police	Policjant-oficer
+Cosmetic.hat_stethescope	Co sie dzieje, doktorze?
+Cosmetic.hat_tophat	Toppat Grunt
+Cosmetic.hat_towelwizard	Swiezo po prysznicu
+Cosmetic.hat_russian	Uszanka scienna
+Cosmetic.hat_viking	Vi Krol
+Cosmetic.hat_wallcap	Czapka scienna
+Cosmetic.hat_whitetophat	Toppat, wydanie biale
+Cosmetic.hat_pk02_Crown	Koronowany
+Cosmetic.hat_pk02_Eyebrows	Stickmin brwi
+Cosmetic.hat_pk02_HaloHat	Niewinnosc
+Cosmetic.hat_pk02_HeroCap	Lesny wojownik
+Cosmetic.hat_pk02_PipCap	Maly Jim
+Cosmetic.hat_pk02_PlungerHat	Zatkany
+Cosmetic.hat_pk02_ScubaHat	Aparatura wodna
+Cosmetic.hat_pk02_StickminHat	Stickmin Jezdziec
+Cosmetic.hat_pk02_StrawHat	Serengetti, stad
+Cosmetic.hat_pk02_TenGallonHat	Dziesiec galonow
+Cosmetic.hat_pk02_ThirdEyeHat	Trzecie oko
+Cosmetic.hat_pk02_ToiletPaperHat	Ostatnie wycieranie
+Cosmetic.hat_pk02_Toppat	Nowy szef
+Cosmetic.hat_pk03_Fedora	Uroczy
+Cosmetic.hat_pk03_Goggles	Bezpieczenstwo po drugie
+Cosmetic.hat_pk03_Headphones	Najlepszy zestaw sluchawkowy
+Cosmetic.hat_pk03_Security1	Zwiekszone bezpieczenstwo
+Cosmetic.hat_pk03_StrapHat	Gartnera
+Cosmetic.hat_pk03_Traffic	Korek drogowy
+Cosmetic.hat_traffic_purple	Korek uliczny - fioletowy
+Cosmetic.hat_pk04_Antenna	Slaby odbior
+Cosmetic.hat_pk04_Archae	Syberia Jakuba
+Cosmetic.hat_pk04_Balloon	Wszyscy tutaj plywamy
+Cosmetic.hat_pk04_Banana	Luszczony
+Cosmetic.hat_pk04_Bandana	Greh
+Cosmetic.hat_pk04_Beanie	Czapka bez daszka
+Cosmetic.hat_pk04_Bear	Nie do zniesienia
+Cosmetic.hat_pk04_BirdNest	Dwa jajka w gniezdzie
+Cosmetic.hat_pk04_CCC	Chaos opanowany
+Cosmetic.hat_pk04_Chef	Moje imie to Szef kuchni
+Cosmetic.hat_pk04_DoRag	Swarshburgalor
+Cosmetic.hat_pk04_Fez	Fez w góre
+Cosmetic.hat_pk04_GeneralHat	Mowiac ogólnie
+Cosmetic.hat_pk04_HunterCap	Nimroda
+Cosmetic.hat_pk04_JungleHat	Kryc sie
+Cosmetic.hat_pk04_MinerCap	Wpadka górnika
+Cosmetic.hat_pk04_MiniCrewmate	Maly Zalogant
+Cosmetic.hat_pk04_Pompadour	Pompatyczny Pompadour
+Cosmetic.hat_pk04_RamHorns	Staranowany
+Cosmetic.hat_pk04_Slippery	Sliskie, gdy mokre
+Cosmetic.hat_pk04_Snowman	Snowmate
+Cosmetic.hat_pk04_Vagabond	Tajemniczy Wloczega
+Cosmetic.hat_pk04_WinterHat	Zimny
+Cosmetic.hat_pk05_Burthat	Jestem Burt
+Cosmetic.hat_pk05_Cheese	Badz tandetny
+Cosmetic.hat_pk05_cheesetoppat	ser Muenster
+Cosmetic.hat_pk05_Cherry	Wisnia na górze
+Cosmetic.hat_pk05_davehat	Bezpieczenstwo Muzeum
+Cosmetic.hat_pk05_Egg	Jajko doskonale
+Cosmetic.hat_pk05_Ellie	Rudowlosy bandyta
+Cosmetic.hat_pk05_EllieToppat	Zrekrutowano Ellie
+Cosmetic.hat_pk05_Ellryhat	Funkcjonalna Fuzja
+Cosmetic.hat_pk05_Fedora	Noirowy wieczor
+Cosmetic.hat_pk05_Flamingo	Plywajacy flaming
+Cosmetic.hat_pk05_FlowerPin	Daisy Me Rolling
+Cosmetic.hat_pk05_GeoffreyToppat	Zarozumialec
+Cosmetic.hat_pk05_Helmet	Rycerski
+Cosmetic.hat_pk05_HenryToppat	Zrekrutowano Henry'ego
+Cosmetic.hat_pk05_Macbethhat	Panie Makbet
+Cosmetic.hat_pk05_Plant	Mloda Sprout
+Cosmetic.hat_pk05_Svenhat	Svena Svenssona
+Cosmetic.hat_pk05_Wizardhat	Prawdziwy czarodziej
+Cosmetic.hat_pk06_Candycanes	Nie moge Cane'a
+Cosmetic.hat_pk06_ElfHat	Zabawkowy koles
+Cosmetic.hat_pk06_Lights	Rozswietlony
+Cosmetic.hats_newyears2018	Nowy Rok 2019
+Cosmetic.hat_pk06_Present	Prezent zapakowany
+Cosmetic.hat_pk06_Reindeer	Och, kochany deszcz
+Cosmetic.hat_pk06_Santa	Prezentuje Koles
+Cosmetic.hat_pk06_Snowman	Oszroniony
+Cosmetic.hat_pk06_tree	Zimozielony
+Cosmetic.hat_pkHW01_BatWings	Zwariowany
+Cosmetic.hat_pkHW01_CatEyes	Batbean
+Cosmetic.hat_pkHW01_Horns	Imponujacy
+Cosmetic.hat_pkHW01_Machete	Ciach, ciach
+Cosmetic.hat_pkHW01_Mohawk	MoRawk
+Cosmetic.hat_pkHW01_Pirate	Przejdz sie po desce
+Cosmetic.hat_pkHW01_Pumpkin	Punkin
+Cosmetic.hat_pkHW01_ScaryBag	Maska, maska potwora
+Cosmetic.hat_pkHW01_Witch	Czarownica Pierwsza
+Cosmetic.hat_pkHW01_Wolf	Wearwolf
+Cosmetic.hat_Plunger_Blue	Zatkany - niebieski
+Cosmetic.hat_Plunger_Yellow	Zatkany - czarny i zolty
+Cosmetic.hat_Ponytail	Blondyna
+Cosmetic.hat_Pot	Helm kopania
+Cosmetic.hat_Prototype	Prototypowy helm
+Cosmetic.hat_Ramhorn_Black	Staranowany - Czarny
+Cosmetic.hat_Ramhorn_Red	Staranowany - czerwony
+Cosmetic.hat_Ramhorn_White	Staranowany - bialy
+Cosmetic.hat_Records	Rejestrator rekordow
+Cosmetic.hat_RockIce	Rock Out - czapa lodowa
+Cosmetic.hat_RockLava	Rock Out - wybuchowy
+Cosmetic.hat_Rubberglove	Chcesz to zobaczyc
+Cosmetic.hat_Rupert	Ruperta
+Cosmetic.hat_SnowbeanieGreen	Nadchodzi zima - zielona
+Cosmetic.hat_SnowbeanieOrange	Nadchodzi zima - pomaranczowy
+Cosmetic.hat_SnowBeaniePurple	Nadchodzi zima - fiolet
+Cosmetic.hat_SnowbeanieRed	Nadchodzi zima
+Cosmetic.hat_Soccer	Chodnikowiec
+Cosmetic.hat_TenGallon_Black	Dziesiec galonow - czarny
+Cosmetic.hat_TenGallon_White	Dziesiec galonow - bialy
+Cosmetic.hat_ThomasC	Tomasz Top
+Cosmetic.hat_ToppatHair	Fajna Katie
+Cosmetic.hat_Traffic_Blue	Korek uliczny - niebieski
+Cosmetic.hat_Traffic_Red	Korek drogowy - czerwony
+Cosmetic.hat_Traffic_Yellow	Korek uliczny - zolty
+Cosmetic.hat_Unicorn	"Magiczna ""kukurydza""."
+Cosmetic.hat_Visor	Czapka z daszkiem
+Cosmetic.hat_Voleyball	Kolczasty
+Cosmetic.hat_WilfordIV	Sir Wilforda IV
+Cosmetic.hat_Winston	Skorumpowany urzednik
+Cosmetic.hat_WinterGreen	Zimny - Zielony
+Cosmetic.hat_WinterHelmet	Schowaj sie - Zima
+Cosmetic.hat_WinterRed	Zimny - Czerwony
+Cosmetic.hat_WinterYellow	Zimny - zolty
+Cosmetic.hat_Zipper	Kostium Zaloganta
+Cosmetic.nameplate_airship_CCC	Centrum Powstrzymywania Chaosu
+Cosmetic.nameplate_airship_Diamond	Diamenty!
+Cosmetic.nameplate_airship_Emerald	Szmaragdy!
+Cosmetic.nameplate_airship_Gems	Krypta powyzej
+Cosmetic.nameplate_airship_government	Najwspanialsza tabliczka znamionowa
+Cosmetic.nameplate_Airship_Hull	Kadlub sterowca
+Cosmetic.nameplate_airship_Ruby	Rubiny!
+Cosmetic.nameplate_airship_Sky	Ponad chmurami
+Cosmetic.nameplate_airship_Toppat	Sterowiec Toppat
+Cosmetic.nameplate_is_dig	Dig2Chiny
+Cosmetic.nameplate_is_game	LEKKOATLETYKA
+Cosmetic.nameplate_is_ghost	Upiorna Wieza
+Cosmetic.nameplate_is_green	Trawnik Bostwa
+Cosmetic.nameplate_is_sand	Blogoslawienstwo od Bogow
+Cosmetic.nameplate_is_trees	Drzewa
+Cosmetic.nameplate_is_yard	Miejsce kopania
+Cosmetic.nameplate_Mira_Cafeteria	Dzisiejsze menu: Sok do pizzy
+Cosmetic.nameplate_Mira_Glass	Niebo ponizej
+Cosmetic.nameplate_Mira_Tiles	Hive musi zajac sie bronia
+Cosmetic.nameplate_Mira_Vines	Czyja to w ogole winorosl?
+Cosmetic.nameplate_Mira_Wood	Wood, spojrz na to
+	
+Cosmetic.nameplate_NoPlate	Nic
+Cosmetic.nameplate_Polus_Colors	Paleta Polus
+Cosmetic.nameplate_Polus_DVD	Stan SimSong
+Cosmetic.nameplate_Polus_Ground	Purpurowa planeta
+Cosmetic.nameplate_Polus_Lava	Lavaly
+Cosmetic.nameplate_Polus_Planet	Planeta Polus
+Cosmetic.nameplate_Polus_Snow	Sniezne Krainy
+Cosmetic.nameplate_Polus_SpecimenBlue	Probka - niebieska
+Cosmetic.nameplate_Polus_SpecimenGreen	Egzemplarz - zielony
+Cosmetic.nameplate_Polus_SpecimenPurple	Okaz - fioletowy
+Cosmetic.nameplate_Polus-Skyline	Horyzont Polusa
+Cosmetic.nameplate_Polus-Snowmates	Snowmates z Polusa
+Cosmetic.pet_Alien	Glowka
+Cosmetic.pet_Bedcrab	Krab nocny
+Cosmetic.pet_Bush	Przyjaciel Busha
+Cosmetic.pet_Charles	Karola Choppera
+Cosmetic.pet_Charles_Red	Rozdrabniacz Toppat
+Cosmetic.pet_Crewmate	Mini Zalogant
+Cosmetic.pet_Cube	Deitowany facet
+Cosmetic.pet_Doggy	Psi
+Cosmetic.pet_Ellie	E.Roza
+Cosmetic.pet_EmptyPet	Nic
+Cosmetic.pet_test	Usterka
+Cosmetic.pet_Hamster	Hamptona
+Cosmetic.pet_Lava	Magmat
+Cosmetic.pet_Robot	Robot
+Cosmetic.pet_Snow	Sniezna kula
+Cosmetic.pet_Squig	Squir
+Cosmetic.pet_Stickmin	H. Stickmin
+Cosmetic.pet_UFO	UFO
+Cosmetic.skin_Abominalskin	Obrzydliwy Snowmate
+Cosmetic.skin_Archae	Odkryte cuda
+Cosmetic.skin_Astro	Astronauta
+Cosmetic.skin_Astro_blue	Niebieski astronauta
+Cosmetic.skin_Astro_cyan	Astronauta Cyjan
+Cosmetic.skin_Astro_orange	Astronauta Pomaranczowy
+Cosmetic.skin_Bling	Bling Bling
+Cosmetic.skin_Bushskin	Podstepny
+Cosmetic.skin_BusinessFem-Aquaskin	Spodnica biznesowa - Aqua
+Cosmetic.skin_BusinessFemskin	Spodnica biznesowa
+Cosmetic.skin_BusinessFem-Tanskin	Spodnica biznesowa - brazowa
+Cosmetic.skin_Capt	Licencja pilota
+Cosmetic.skin_CCC	Zalogant powstrzymujacej chaos
+Cosmetic.skin_D2Cskin	Kopajacy dzieciak
+Cosmetic.skin_General	General Galeforce
+Cosmetic.skin_Hazmat	Hazmate
+Cosmetic.skin_Hazmat-Blackskin	Hazmate - czarny
+Cosmetic.skin_Hazmat-Blueskin	Hazmate - niebieski
+Cosmetic.skin_Hazmat-Greenskin	Hazmate - zielony
+Cosmetic.skin_Hazmat-Pinkskin	Hazmate - rozowy
+Cosmetic.skin_Hazmat-Redskin	Hazmate - czerwony
+Cosmetic.skin_Hazmat-Whiteskin	Hazmate - bialy
+Cosmetic.skin_JacketGreenskin	Kurtka do góry - zielona
+Cosmetic.skin_JacketPurpleskin	Kurtka do góry - fioletowa
+Cosmetic.skin_JacketYellowskin	Kurtka do góry - zolta
+Cosmetic.skin_Janitorskin	Obowiazki porzadkowe
+Cosmetic.skin_Mech	Naprawie to
+Cosmetic.skin_MechanicRed	Mechanik sterowca
+Cosmetic.skin_Military	Stroj oficerski
+Cosmetic.skin_MilitaryDesert	Oficer - Pustynia
+Cosmetic.skin_MilitarySnowskin	Oficer - Snieg
+Cosmetic.skin_Miner	Underminer
+Cosmetic.skin_MinerBlackskin	Underminer - Czarny
+Cosmetic.skin_None	Nic
+Cosmetic.skin_Police	Oficer Policji
+Cosmetic.skin_prisoner	Wiezien 2112
+Cosmetic.skin_PrisonerBlue	Wiezien 2112 - Niebieski
+Cosmetic.skin_PrisonerTanskin	Wiezien 2112 - Opalony
+Cosmetic.skin_rhm	Prawa reka: Odrodzony
+Cosmetic.skin_RockIceskin	Lod, aby cie poznac
+Cosmetic.skin_RockLavaskin	Solidny jak skala
+Cosmetic.skin_Science	Teoria naukowa
+Cosmetic.skin_Scientist-Blueskin	Lekarz
+Cosmetic.skin_Scientist-Darkskin	Mroczny naukowiec
+Cosmetic.skin_Security	Dbaj o bezpieczenstwo
+Cosmetic.skin_Skin_SuitRedskin	Mundur Toppata
+Cosmetic.skin_SportsBlueskin	Zespol sportowy NIEBIESKI
+Cosmetic.skin_SportsRedskin	Zespol Sportowy RED
+Cosmetic.skin_SuitB	Dopasowany
+Cosmetic.skin_SuitW	Jaskrawy
+Cosmetic.skin_SweaterBlueskin	Przytulny sweterek - niebieski
+Cosmetic.skin_SweaterPinkskin	Przytulny sweterek - rozowy
+Cosmetic.skin_Sweaterskin	Przytulny sweter
+Cosmetic.skin_SweaterYellowskin	Przytulny sweterek - zolty
+Cosmetic.skin_Tarmac	Wyladuj tutaj
+Cosmetic.skin_ToppatSuitFem	Topowa spodnica
+Cosmetic.skin_ToppatVest	Nabyty interes
+Cosmetic.skin_Wall	Strzeze Muru
+Cosmetic.skin_Winter	Kurtka w góre
+Cosmetic.visor_BillyG	Pan G
+Cosmetic.visor_Blush	Och, Ty
+Cosmetic.visor_Bomba	Pompatyczny
+Cosmetic.visor_Carrot	Happeh
+Cosmetic.visor_Crack	Among Us Pekniety 2021
+Cosmetic.visor_D2CGoggles	Kop w dol
+Cosmetic.visor_Dirty	Umyj mnie
+Cosmetic.visor_Dotdot	kropka kropka kropka
+Cosmetic.visor_EmptyVisor	Nic
+Cosmetic.visor_EyepatchL	Zalatane oko
+Cosmetic.visor_EyepatchR	Zalatane oko
+Cosmetic.visor_Galeforce	Wasy Galeforce
+Cosmetic.visor_is_beard	Broda
+Cosmetic.visor_JanitorStache	Upiorne wasy
+Cosmetic.visor_Krieghaus	Krieghausa
+Cosmetic.visor_Lava	W helmie
+Cosmetic.visor_LolliBlue	Lollipop - niebieski
+Cosmetic.visor_LolliBrown	Lollipop - brazowy
+Cosmetic.visor_LolliOrange	Lollipop - Pomaranczowy
+Cosmetic.visor_LolliRed	Lizak
+Cosmetic.visor_mira_card_blue	Przepustka - niebieska
+Cosmetic.visor_mira_card_red	Przepustka - czerwona
+Cosmetic.visor_mira_glasses	Okulary
+Cosmetic.visor_mira_mask_black	Bloki Toksyczne - Czarne
+Cosmetic.visor_mira_mask_blue	Bloki Toksyczne - Niebieski
+Cosmetic.visor_mira_mask_green	Bloki Toksyczne - Zielony
+Cosmetic.visor_mira_mask_purple	Bloki Toksyczne - Rozowy
+Cosmetic.visor_mira_mask_red	Bloki Toksyczne - Czerwony
+Cosmetic.visor_mira_mask_white	Bloki Toksyczne - Biale
+Cosmetic.visor_Mouth	Wurm
+Cosmetic.visor_PiercingL	Przeklute
+Cosmetic.visor_PiercingR	Przeklute
+Cosmetic.visor_pk01_AngeryVisor	an g e r y
+Cosmetic.visor_pk01_DumStickerVisor	Uwaga 2 Self
+Cosmetic.visor_pk01_FredVisor	Swietny bramkarz
+Cosmetic.hat_geoff	Nazywam sie Geoff
+Cosmetic.visor_pk01_HazmatVisor	Blokuje substancje toksyczne
+Cosmetic.visor_pk01_MonoclesVisor	Podwojne monokle
+Cosmetic.visor_pk01_PaperMaskVisor	Bezpieczne Nie przepraszam
+Cosmetic.visor_pk01_PlagueVisor	Dreczony
+Cosmetic.visor_pk01_RHMVisor	Stache prawej reki
+Cosmetic.visor_pk01_Security1Visor	Odcienie
+Cosmetic.visor_polus_ice	Sople Lzy
+Cosmetic.visor_Reginald	Reginalda Stacha
+Cosmetic.visor_Scar	Pokryty bliznami
+Cosmetic.visor_SciGoggles	Bezpieczenstwo przede wszystkim
+Cosmetic.visor_shopglasses	Kup tutaj
+Cosmetic.visor_SkiGoggleBlack	Ruszaj na stoki - czarny
+Cosmetic.visor_SKiGogglesOrange	Ruszaj na stoki - pomaranczowy
+Cosmetic.visor_SkiGogglesWhite	Uderz w stoki
+Cosmetic.visor_SmallGlasses	Drobne specyfikacje
+Cosmetic.visor_SmallGlassesBlue	Male specyfikacje - niebieski
+Cosmetic.visor_SmallGlassesRed	Male specyfikacje - czerwone
+Cosmetic.visor_Stickynote_Cyan	Uwaga 2 Jasno-cyjan
+Cosmetic.visor_Stickynote_Green	Uwaga 2 Self - Zielony
+Cosmetic.visor_Stickynote_Orange	Uwaga 2 Self - Pomaranczowy
+Cosmetic.visor_Stickynote_Pink	Uwaga 2 Self - Rozowy
+Cosmetic.visor_Stickynote_Purple	Uwaga 2 Self - Fioletowy
+Cosmetic.visor_Straw	Dadgum
+Cosmetic.visor_WinstonStache	Strzelba do jazdy konnej
+Visor	Przylbica
+EquipLabel	Wyposaz
+NamePlate	Tabliczka imienna
+Visors	Daszki
+NamePlates	Tabliczki imienne
+Cosmicube	Kosmikostka
+Cosmicubes	Kosmikostki
+Activate	Aktywuj
+Deactivate	Dezaktywuj
+Owned	Posiadany
+Purchase	Zakup
+CosmicubeProgression	{0} % Ukonczono
+ViewCube	Zobacz kostke
+ConfirmPurchaseHeader	Potwierdz zakup
+ConfirmPurchaseText	Czy chcesz kupic nastepujaca galaz na {0}?
+DeactivateCube	Dezaktywowac
+ActivateCube	Aktywowac
+Bundles	Pakiety
+Stars	Gwiazdy
+Wardrobe	Szafa
+PlayerLevel	Poziom
+PlayerXp	PD
+PlayerLevelExtremeShorthand	poz
+Max	Maks
+Colors	Kolor
+CopiedText	Tekst skopiowany!
+LinkAccount	Polacz konto
+CreateNewAccount	Utworz nowe konto
+LinkExistingAccount	Polacz istniejace konto
+LinkAccountExplanation	Jesli masz juz konto Among Us na innej platformie, byc moze uda Ci sie polaczyc z tym kontem! \n Alternatywnie mozesz utworzyc zupelnie nowe konto.
+LinkAccountCode	"Wpisz nastepujacy kod w <link=""{0}"">{1}</link>\n <size=+2>{2}</size>"
+ErrorLink	Cos poszlo nie tak podczas laczenia Twojego konta. Sprobuj ponownie pozniej.
+UnlinkAccount	Odlacz konto
+ConfirmUnlinkAccount	Potwierdz odlaczenie konta
+UnlinkAccountExplain	Odlaczenie konta {0} spowoduje wyczyszczenie danych i utworzenie nowego konta {0}. \n - Stracisz wszystkie przedmioty, ktore otrzymales lub odblokowales na swoim koncie {0}. \n - Uruchomisz ponownie na poziomie 1 i 0 XP.
+UnlinkAccountExplainConfirm	Zapisz ten identyfikator w celach informacyjnych: \n \n {0} \n \n Jesli odlaczysz swoje konto i nie bedziesz miec tego identyfikatora, nie bedziemy mogli odzyskac Twoich postepow i nie bedziemy mogli Ci pomoc, jesli wystapil blad.
+UnlinkError	Cos poszlo nie tak podczas odlaczania Twojego konta. Sprobuj ponownie pozniej.
+UnlinkSuccess	Pomyslnie odlaczyles {0} od swojego glownego konta Among Us!
+ConfirmLinkExistingAccount	Potwierdz polaczenie z istniejacym kontem
+LinkExistingAccountExplain	Polaczenie z innym kontem spowoduje nadpisanie wszystkich danych na tej platformie. Oznacza to, ze Twoje konto {0} Among Us zostanie zastapione innym kontem. \n - Wszystkie elementy odblokowane na Twoim koncie {0} zostana nadpisane. \n - Wszystkie XP zarobione na Twoim koncie {0} zostana nadpisane. \n - Wszystkie fasole, straki i gwiazdy zostana nadpisane.
+LinkExistingAccountExplainConfirm	Gdy tylko potwierdzisz, zresetujemy Twoje konto {0} Among Us, aby przygotowac sie do importu danych z innego konta. \n \n <color=#{1}>UPEWNIJ SIE, ZE MASZ INNE ISTNIEJACE KONTO, Z KTORYM CHCESZ POLACZYC TO KONTO PRZED PRZETWARZANIEM.</color>\n \n Zresetowanie konta {0} spowoduje wyczyszczenie wszystkich XP, fasoli, strakow i przedmiotow do wartosci 0. NIE bedziemy mogli cofnac tej akcji.
+ResetAccount	Zresetuj konto
+	
+PurchasingLabel	Przedmiot zakupu
+	
+ErrorInternalServer	Wewnetrzny blad serwera (kod {0})
+ErrorPlatformLock	Tworca tego pokoju zablokowal go na swojej platformie
+ErrorLobbyInactivity	Serwer zamknal Pokój z powodu braku aktywnosci
+ErrorMatchmakerInactivity	Serwer rozlaczyl Cie z powodu braku aktywnosci
+ErrorInvalidGameOptions	Otrzymane opcje gry byly nieprawidlowe. Moze byc konieczne wyczyszczenie wszystkich zapisanych danych i ponowne uruchomienie gry.
+ErrorNoServersAvailable	Brak dostepnych serwerow. Przepraszam! Sprobuj ponownie pozniej.
+ErrorQuickmatchDisabled	Funkcja QuickMatch jest obecnie niedostepna. Zamiast tego sprobuj dolaczyc do gry.
+ErrorTooManyGames	Jest zbyt wiele gier. Zamiast tego sprobuj dolaczyc do gry.
+Bundle.hat_holiday2018	Pakiet czapek swiatecznych 2018
+Bundle.hats_bundle2	1M Pobierz pakiet kapeluszy
+Bundle.hats_halloween2019	Pakiet kapeluszy Halloween 2019
+Bundle.hats_newyears2018	Pakiet czapek noworocznych 2018
+Bundle.map_airship	Pakiet sterowca
+Bundle.map_mira	Pakiet MIRA
+Bundle.map_polus	Pakiet Polusa
+Bundle.pet_alien1	Zestaw zwierzat Brainslug
+Bundle.pet_alien2	Pakiet zwierzat Bedcrab
+Bundle.pet_animal	Pakiet zwierzat domowych
+Bundle.pet_crewmate	Pakiet zwierzakow Zalogantów
+Bundle.pet_stickmin	Pakiet zwierzat Stickmin
+StoreComingSoon	Juz wkrotce...
+	
+StartCosmicubeLabel	START
+Bundle.star_bundle	Pakiet gwiazd
+ErrorPlatformParentalControlsBlock	Twoja kontrola rodzicielska lub kontrola rodzicielska graczy, do ktorych probujesz dolaczyc, nie pozwalaja na wspolna gre.
+ErrorPlatformParentalControlsBlockPS	Twoja kontrola rodzicielska lub kontrola rodzicielska graczy, do ktorych probujesz dolaczyc, nie pozwalaja na wspolna gre.
+FailPurchase	Ups! Cos poszlo nie tak podczas przetwarzania tej transakcji. Uruchom ponownie gre. Jesli problem bedzie sie powtarzal, sprobuj ponownie pozniej.
+FailPurchaseUnknown	Kod bledu {0}
+FailPurchaseAlreadyOwn	Masz juz ten przedmiot.
+FailPurchaseCurrency	Nie masz wystarczajacej ilosci wymaganej waluty, aby kupic ten przedmiot.
+FailPurchaseCubeOwn	Nie jestes wlascicielem tego Cosmicube.
+Locked	ZAMKNIETY
+	
+Active	AKTYWNY
+Crewmates	Zaloganci
+XpGainedValue	{0} XP
+	
+XboxShopBrowseAll	Przegladaj wszystkie produkty w sklepie Microsoft Store
+PSShopBrowseAll	Przegladaj wszystkie produkty w sklepie PlayStation TM
+Equipped	Wyposazony
+	
+MouseMovement	Ruch myszy
+KeyboardOptions	Opcje klawiatury
+RemapBindings	Zmien powiazania klawiszy...
+KeyboardBindingsHeader	Wiazania klawiatury
+HowToPlayText_Consoles	Graj z 4 do 15 graczami online!
+	
+StarDisclaimer	Kup Among Us Stars, aby odblokowac zupelnie nowa galaktyke personalizacji! Wydaj gwiazdki w sklepie w grze, aby otrzymac ekskluzywne kosmetyki i unikalne Cosmicubes. Wszystkie gwiazdki zakupione tutaj nie podlegaja wymianie ani wykorzystaniu na PlayStation (R) lub Nintendo Switch TM.
+	
+Commsdisabled	[KOMUNIKACJA WYLACZONA]
+ErrorQuickChatMode	Nieprawidlowy tryb czatu: Ten Pokój zostal stworzony dla {0}. Twoje ustawienie to {1}.
+	
+ErrorLobbyUsersBlocked	Nie mozna dolaczyc: w lobby znajduje sie uzytkownik na liscie zablokowanych lub uzytkownik, ktory Cie blokuje. Sprobuj innego.
+SteamNotInitialized	Steam nie zostal poprawnie zainicjowany. Uruchom ponownie gre na platformie Steam i sprobuj ponownie.
+LoggedInErrorStarPurchase	Aby kupic Gwiazdki, musisz byc zalogowany na swoim koncie
+ErrorDisconnectPacket	Rozlaczyles sie z serwerem.
+AndroidAssetBundleWarning	"Aby dokonczyc instalacje Among Us nalezy pobrac dodatkowa zawartosc. Nacisnij ""Akceptuj"", aby kontynuowac."
+ItchNoStars	Niestety, zakup gwiazdek nie jest dostepny na itch.io. Jednakze polaczenie Twojego konta itch.io z inna platforma (tj. innymi wersjami na PC) umozliwi ci zakup gwiazdek i dostep do nich! Uwaga: gwiazdki zakupione na Nintendo Switch TM nie sa dostepne na wielu platformach, wiec nie mozna ich wykorzystac na zadnej innej platformie.
+Roles	Role
+RolesSettings	Ustawienia rol
+ScientistRole	Naukowiec
+EngineerRole	Inzynier
+GuardianAngelRole	Aniol stróz
+ShapeshifterRole	Zmiennoksztaltnik
+ScientistBlurb	Masz dostep do najwazniejszych informacji w dowolnym momencie
+EngineerBlurb	Mozesz korzystac z otworow wentylacyjnych
+GuardianAngelBlurb	Chron pozostala zaloge
+ShapeshifterBlurb	Przebierz sie za kogos
+CrewmateBlurb	Wykonuj swoje zadania
+ImpostorBlurb	Zabijaj i sabotuj
+RolesHelp_CrewmateRole	Rola Zaloganta: {0}
+RolesHelp_ImpostorRole	Rola Oszusta: {0}
+RolesHelpIntro_01	Role dodaja zupelnie nowy poziom oszustwa i strategii do klasycznej gry!
+RolesHelpIntro_02	Role zarowno Zalogantom, jak i Oszustom moga zostac przypisane losowo, w zaleznosci od ustawien gry wybranych przez gospodarza.
+RolesHelp_Scientist_01	Naukowiec moze uzyskac dostep do przenosnego panelu parametrow zyciowych w dowolnym miejscu i sprawdzic stan zalogi.
+RolesHelp_Scientist_02	Jednakze panel wymaga naladowania, wiec Naukowiec bedzie musial wykonac zadania, aby napelnic baterie.
+RolesHelp_Engineer_01	Inzynier to Zalogant, ktory moze uzywac otworow wentylacyjnych do szybszego poruszania sie, a takze lapac wentylujacych Oszustów w akcji.
+RolesHelp_Engineer_02	Nie mozesz jednak pozostac tam na zawsze i jest to dosc podejrzane, wiec uwazaj, z kim sie wylewasz...
+RolesHelp_GuardianAngel_01	Aniol Stróz to duch Zaloganta. Moga tymczasowo oslaniac i chronic innych zyjacych Zalogantów.
+RolesHelp_GuardianAngel_02	Odpowiednio wymierz czas, a bedziesz w stanie uniemozliwic Oszustom zabicie ofiary. Majacy szczescie!
+RolesHelp_Shapeshifter_01	Zmiennoksztaltny moze zmienic swoj wyglad i przebrac sie za innych Zalogantów. Zrob to dobrze, wrabiajac innych Zalogantów i wywolujac zamieszanie co do tego, kto jest prawdziwym Oszustem!
+RolesHelp_Shapeshifter_02	Uwazaj jednak - przebranie nie trwa wiecznie i pozostawia slady.
+RolesHelpOutro_01	Role mozna dostosowywac! Gospodarze gry moga wybrac, ile razy Inzynier moze dac upust, czas odnowienia Zmiennoksztaltnego itp. Moga takze wybrac procentowa szanse na wystapienie jednej z tych rol w grze. Zawsze mozesz sprawdzic, czy dana rola jest wlaczona w ustawieniach lobby gry!
+RolesHelpOutro_02	Baw sie ustawieniami, ktore najbardziej Ci odpowiadaja, aby stworzyc najlepsze lobby, lub dolacz do jednego i zobacz, jaki chaos mozesz w nim wywolac. Byc moze do gry dodamy nowe role, wiec zagladaj tutaj, kiedy tylko zajdzie taka potrzeba! Milej zabawy!
+YourRoleIs	Twoja rola to
+ShapeshiftAbility	Zmiana
+VitalsAbility	Parametry
+ProtectAbility	Chron
+VentAbility	Odpowietrznik
+ShapeshiftAbilityUndo	Cofnij zmiane
+RoleChanceAndQuantity	{0} z {1}% szansy
+CheckingPurchasesLabel	Sprawdzanie zakupow...
+ProtectedRecently	Aniol Stróz ostatnio kogos ochronil...
+ScientistBlurbMed	Dostep do najwazniejszych informacji w dowolnym momencie. \n Wykonuj zadania, aby naladowac baterie.
+ScientistBlurbLong	Naukowiec moze uzyskac dostep do przenosnego panelu parametrow zyciowych w dowolnym miejscu i sprawdzic stan zalogi. Jednakze przenosny panel parametrow zyciowych musi zostac naladowany, wiec Naukowiec bedzie musial wykonac zadania, aby napelnic baterie.
+EngineerBlurbMed	Mozna korzystac z otworow wentylacyjnych.
+EngineerBlurbLong	Inzynier to Zalogant, ktory moze uzywac otworow wentylacyjnych do szybszego poruszania sie, a takze lapac wentylujacych Oszustów w akcji. Nie mozesz jednak pozostac tam na zawsze, wiec uwazaj, z kim sie wylewasz...
+GuardianAngelBlurbMed	Rzuc tarcze ochronna na pozostala zaloge.
+GuardianAngelBlurbLong	Aniol Stróz to duch pierwszego martwego Zaloganta. Moga tymczasowo oslaniac i chronic innych zyjacych Zalogantów. Odpowiednio wymierz czas, a bedziesz w stanie uniemozliwic Oszustom zabicie ofiary. Majacy szczescie!
+ShapeshifterBlurbMed	Przebierz sie, przeksztalcajac sie w innych Zalogantów.
+ShapeshifterBlurbLong	Zmiennoksztaltny moze zmienic swoj wyglad i przebrac sie za innych Zalogantów. Zrob to dobrze, wrabiajac innych Zalogantów i wprowadzajac zamieszanie co do tego, kto jest prawdziwym Oszustem. Uwazaj jednak - przebranie nie trwa wiecznie i pozostawia slady.
+RoleHint	Wskazowka
+ScientistBatteryCharge	Czas pracy baterii
+ScientistCooldown	Czas odnowienia wyswietlania wskaznikow witalnych
+ShapeshifterCooldown	Czas odnowienia zmiany ksztaltu
+ShapeshifterDuration	Czas trwania zmiany ksztaltu
+ShapeshifterLeaveSkin	Zostaw dowod zmiany ksztaltu
+EngineerCooldown	Czas odnowienia uzycia wentylacji
+EngineerInVentCooldown	Maksymalny czas w otworach wentylacyjnych
+GuardianAngelCooldown	Chron czas odnowienia
+GuardianAngelDuration	Czas trwania ochrony
+OracleRole	Wyrocznia
+OracleBlurb	Zna jednego Zaloganta, ktory nie jest Oszustem
+OracleBlurbMed	Zna jednego Zaloganta, ktory nie jest Oszustem.
+OracleBlurbLong	Wyrocznia jest Zalogantem, ktory wie na pewno, ze jeden z Zalogantów nie jest Oszustem
+Cosmetic.hat_heim	Wlosy Heimerdingera
+Cosmetic.hat_enforcer	Helm Enforcera
+Cosmetic.hat_caitlin	Czapka Caitlyn
+Cosmetic.hat_clagger	Gogle Claggora
+Cosmetic.hat_vi	Wlosy Vi
+Cosmetic.hat_jinx	Wlosy Jinx
+Cosmetic.hat_jayce	Wlosy Jayce'a
+Cosmetic.hat_comper	Przezuwacz
+Cosmetic.visor_heim	Wasy Heimerdingera
+Cosmetic.visor_jinx	Gogle Jinx
+Cosmetic.skin_heim	Garnitur Heimerdingera
+Cosmetic.skin_jayce	Garnitur Rady Jayce'a
+Cosmetic.skin_enforcer	Zbroja Egzekutora
+Cosmetic.skin_caitlin	Mundur Caitlyn
+Cosmetic.skin_jinx	Ubrania Jinx
+Cosmetic.skin_vi	Ubrania Vi
+Cosmetic.pet_poro	Poro Heimerdingera
+RedeemPurchasedItemsTitle	Zrealizuj zakupione przedmioty
+RedeemPurcahsedItemsExplain	"Mamy zupelnie nowy system ekwipunku, dzieki ktoremu mozesz uzyskac dostep do swoich przedmiotow na roznych platformach! Wszelkie przedmioty zakupione wczesniej na tej platformie mozna przeniesc do naszego nowego systemu zapasow TYLKO RAZ. \n Jesli jest to Twoje glowne konto Among Us (platforma, na ktorej najczesciej grasz w Among Us), mozesz bezpiecznie kliknac ""kontynuuj"" i zrealizowac zakupione DLC w nowym systemie ekwipunku. Jesli jest to konto, ktore zamierzasz polaczyc ze swoim kontem glownym, powinienes je zrealizowac dopiero po polaczeniu! \n \n Identyfikator konta: {0}"
+RedeemProceed	Przystepowac
+RedeemNotYet	Nie teraz
+RedeemNever	Nie pytaj ponownie
+AccountIDDisplay	Identyfikator konta: {0}
+Cosmetic.hat_witch_white	Czarownica Pierwsza - Biala
+Cosmetic.hat_witch_pink	Czarownica Pierwsza - Rozowa
+Cosmetic.hat_witch_murky	Czarownica Pierwsza - Mroczna
+Cosmetic.hat_witch_green	Czarownica Pierwsza - Zielona
+Cosmetic.hat_papermask	Maska, Maska Potwora - Swiatlo
+Cosmetic.hat_mohawk_rainbow	Morawk - Tecza
+Cosmetic.hat_mohawk_purple_green	Morawk - Fioletowozielony
+Cosmetic.hat_mohawk_bumblebee	Morawk - Trzmiel
+Cosmetic.hat_devilhorns_yellow	Imponujace - Zloto
+Cosmetic.hat_devilhorns_white	robi wrazenie - Bialy
+Cosmetic.hat_devilhorns_murky	robi wrazenie - Mroczny
+Cosmetic.hat_devilhorns_green	robi wrazenie - Zielony
+Cosmetic.hat_devilhorns_crewcolor	robi wrazenie - Crewcolor
+Cosmetic.hat_devilhorns_black	robi wrazenie - Czarny
+Cosmetic.hat_cat_grey	Fasola Bat - Szara
+Cosmetic.hat_cat_snow	Batbean - Snieg
+Cosmetic.hat_cat_pink	Fasola Bat - Rozowa
+Cosmetic.hat_cat_orange	Fasola Bat - Pomaranczowa
+Cosmetic.hat_wolf_grey	Wearwolf - szary
+Cosmetic.hat_wolf_murky	Wearwolf - Mroczny
+Cosmetic.hat_bat_ice	Batty - lod
+Cosmetic.hat_bat_green	Batty - zielony
+Cosmetic.hat_bat_crewcolor	Batty - kolor zalogi
+Cosmetic.skin_mummy	Chce mojej mamusi
+Cosmetic.visor_mummy	To jest opakowanie
+Cosmetic.hat_mummy	Nastroj mamy
+Cosmetic.hat_candycorn	Cukierkowy
+Cosmetic.hat_clown_purple	Miasto Klaunow
+Cosmetic.hat_fairywings	Wrozka Trzepocze
+Cosmetic.hat_fishhed	Ryba Hed
+Cosmetic.hat_frankenbolts	Frankenbolty
+Cosmetic.hat_frankenbride	Malzonek Frankena
+Cosmetic.visor_clownnose	Blazen wokol
+Cosmetic.visor_masque_blue	Zamaskowany - niebieska
+Cosmetic.visor_masque_green	Zamaskowany - zielony
+Cosmetic.visor_masque_red	Zamaskowany - czerwony
+Cosmetic.visor_masque_white	Zamaskowany - bialy
+Cosmetic.nameplate_hw_pumpkin	Dynia Jacka
+Cosmetic.nameplate_hw_candy	Czas slodyczy
+Cosmetic.nameplate_hw_woods	Straszny las
+Cosmetic.hat_axe	Rozdzierajacy bol glowy
+Cosmetic.visor_eyeball	Mam na Ciebie oko
+Cosmetic.hat_tombstone	RIP w kawalkach
+Cosmetic.hat_bone	Jestes bez kosci
+Cosmetic.hat_arrowhead	Strzalka
+Cosmetic.hat_glowstick	Cala noc szaleje
+Cosmetic.skin_clown	Crewbo Klaun
+Cosmetic.skin_fairy	Wrozka Godcrewmate
+Cosmetic.skin_fishmonger	Sprzedawca ryb
+Cosmetic.skin_pumpkin	Duze, dyniowe spodnie
+Cosmetic.skin_vampire	Chce Keel
+Cosmetic.skin_witch	Kaprysna wiedzma
+Cosmetic.pet_frankendog	Frankendog
+Cosmetic.hat_mohawk_bubblegum	Morawk - Guma balonowa
+AvailableFor	Dostepne dla \n {0} d {1} h {2} m {3} s
+GuardianAngelImpostorSeeProtect	Chron widocznosc dla Oszustów
+Cosmetic.hat_pkHW01_PlagueHat	Dreczony
+	
+QCAccIsRole	{0} to {1}
+QCAccIsRole_QCCrewMe_ANY	Jestem {0}
+QCAccIsRoleNeg	{0} nie jest {1}
+QCAccIsRoleNeg_QCCrewMe_ANY	Nie jestem {0}
+QCAccIsRoleNeg_QCCrewNoOne_ANY	Nikt nie jest {1}
+QCAccShapeshited	{0} zmieniony w {1}
+QCAccShapeshited_QCCrewMe_ANY	Zmienilem ksztalt w {1}
+QCStaShapeshifterSkin	Skorka zmiennoksztaltnego znaleziona w {0}
+QCResIsBeingFramed	{0} jest w trakcie oprawiania
+QCResIsBeingFramed_QCCrewMe	Jestem wrabiany
+QCResCloseTo	{0} byl bliski {1}
+QCResCloseTo_QCCrewMe_ANY	Bylem blisko {0}
+QCResCloseTo_ANY_QCCrewMe	{0} byl blisko mnie
+QCResIsRoleMaybe	{0} moze byc {1}
+QCResIsRoleMaybe_QCCrewMe_ANY	Moglbym byc {1}
+QCResProtected	{0} chroniony {1}
+QCResProtected_QCCrewMe_ANY	Chronilem {1}
+QCResProtected_ANY_QCCrewMe	{0} mnie chronil
+QCRoles	Role
+GuestProgressionWarning	Jestes zalogowany na koncie goscia!  \n \n Wszystkie zdobyte XP, Pody i Fasola beda mialy zastosowanie wylacznie do tego Konta Goscia. Konta gosci sa powiazane tylko z Twoim urzadzeniem fizycznym i zostana utracone w przypadku zmiany urzadzenia.  \n \n Aby zapewnic sobie dostep do wszystkich zarobionych walut oraz zakupow, prosimy otworzyc zakladke Konto w menu glownym i zalogowac sie na swoje Konto Among Us.
+	
+ErrorFailedToCreateGame	Nie udalo sie utworzyc sesji gry. Sprobuj ponownie pozniej.
+ErrorFailedToJoinCreatedGame	Nie udalo sie dolaczyc do sesji gry po jej utworzeniu. Sprobuj ponownie pozniej.
+ErrorDisconnectBeforeJoining	Rozlaczono przed dolaczeniem do sesji gry.
+	
+PSEULA_SIEA	Zakup i uzytkowanie elementow podlegaja Warunkom swiadczenia uslug sieciowych i Umowie uzytkownika. Firma Sony Interactive Entertainment America udzielila Ci sublicencji na te usluge internetowa.
+PSEULA_SIEE	"Wszelka zawartosc zakupiona w sklepie w grze zostanie zakupiona od Sony Interactive Entertainment Network Europe Limited (""SIENE"") i bedzie podlegac Warunkom swiadczenia uslug sieciowych PlayStation TM oraz Umowie uzytkownika, ktore sa dostepne w sklepie PlayStation TM. Sprawdz prawa uzytkowania dla kazdego zakupu, poniewaz moga sie one roznic w zaleznosci od przedmiotu. O ile nie wskazano inaczej, zawartosc dostepna w dowolnym sklepie w grze ma te sama klasyfikacje wiekowa co gra."
+ErrorCrossPlatformCommunication	Twoje ustawienia komunikacji uniemozliwiaja Ci dolaczenie do gry. Aby dolaczyc do tej gry, wlacz komunikacje typu crossplay.
+ErrorCrossPlat	Pokój, do ktorego dolaczyles, jest wieloplatformowy, ale wylaczyles gre miedzyplatformowa w ustawieniach lokalnych
+ErrorDuplicateConnection	Wykryto zduplikowane logowanie.
+ErrorLobbyFailedGettingBlockedUsers	Nie mozna dolaczyc: wystapil blad serwera podczas pobierania listy zablokowanych
+	
+MaxVentUses	Maks. uzycie wentów
+MaxTimeInVent	Maksymalny czas w wentylacji
+MinCrewmatesForVitals	Minimalna liczba Zalogantów przy zyciu, aby odblokowac pingi
+ShowAccountID	Pokaz identyfikator konta
+HideAccountID	Ukryj identyfikator konta
+HiddenAccountID	[ID konta ukryty]
+AllTasksComplete	Wszystkie zadania ukonczone!
+EscapePrompt	Zaloganci uciekajacy w:
+FlashlightFov	Pole widzenia latarki
+SteamOverlayDisabled	Aby moc kupowac pakiety Star, musisz wlaczyc nakladke Steam. Wlacz nakladke Steam w grze, a nastepnie uruchom ponownie gre.
+Cosmetic.hat_pk05_RHM	Kapelusz prawej reki
+	
+Cosmetic.skin_w21_deer	Deszcz kochany
+Cosmetic.skin_w21_elf	Pomocnik Swietego Mikolaja
+Cosmetic.skin_w21_msclaus	Mikolaj, Pani Mikolajowa
+Cosmetic.skin_w21_nutcracker	Dziadek do orzechow
+Cosmetic.skin_w21_santa	Heeeere, Swiety Mikolaj!
+Cosmetic.skin_w21_snowmate	Snowmate
+Cosmetic.hat_w21_snowman	Ten stary cylinder, ktory znalezlismy
+Cosmetic.hat_w21_gingerbread	Imbir
+Cosmetic.hat_w21_holly	Poklad Sal
+Cosmetic.hat_w21_krampus	Krampus
+Cosmetic.hat_w21_log	Yule Musisz sie zalogowac
+Cosmetic.hat_w21_mistletoe	Pocaluj mnie
+Cosmetic.hat_w21_mittens	Smitten'd i Mitten'd
+Cosmetic.hat_w21_nutcracker	Brakuje cracka
+Cosmetic.hat_w21_pinecone	Tesknie za toba
+Cosmetic.hat_w21_winterpuff	Wygodny pompon
+Cosmetic.hat_w21_snowflake	Platek sniegu
+Cosmetic.visor_w21_carrot	Marchewkowy Nos
+Cosmetic.visor_w21_nutstache	Crack-a-stache
+Cosmetic.visor_w21_santabeard	Broda Swietego Mikolaja
+Cosmetic.nameplate_w21_snow	Snieg lsni
+Cosmetic.nameplate_w21_tree	Gwiazdy jasno swieca
+Cosmetic.nameplate_w21_fireplace	Przy kominie, ostroznie
+Cosmetic.visor_w21_nye	SZCZESLIWEGO NOWEGO ROKU - 2021
+Cosmetic.hat_w21_elf_pink	Kapelusz Pomocnika - Rozowy
+Cosmetic.hat_w21_elf_swe	Kapelusz Pomocnika - Niebieski
+Cosmetic.hat_w21_lights_white	Wakacyjny blask - bialy
+Cosmetic.hat_w21_lights_yellow	Wakacyjny blask - zolty
+Cosmetic.hat_w21_present_evil	Prezent zapakowany - czerwono/czarny
+Cosmetic.hat_w21_present_redwhite	Prezent zapakowany - czerwono-bialy
+Cosmetic.hat_w21_present_whiteblue	Prezent zapakowany - bialo-niebieski
+Cosmetic.hat_w21_santa_evil	Prezentuje kolesia - Niegrzeczny
+Cosmetic.hat_w21_santa_yellow	Prezentuje Koles - Pozlacany
+Cosmetic.hat_w21_santa_green	Prezentuje Koles - Las
+Cosmetic.hat_w21_santa_mint	Prezentuje Koles - Mietowy
+Cosmetic.hat_w21_santa_pink	Prezentuje kolesia - rozowy
+Cosmetic.hat_w21_santa_white	Prezentuje kolesia - Icy
+Cosmetic.hat_w21_snowman_swe	Matowy - niebieski/zolty
+Cosmetic.hat_w21_snowman_evil	Matowe - Niegrzeczne
+Cosmetic.hat_w21_snowman_greenred	Matowe - zielone
+Cosmetic.hat_w21_snowman_redgreen	Matowe - czerwone/zielone
+Cosmetic.hat_w21_present_greenyellow	Prezent zapakowany - zielono/zolty
+Cosmetic.hat_w21_candycane_blue	Can'tdy Cane - Jagoda
+Cosmetic.hat_w21_candycane_bubble	Can'tdy Cane - Guma balonowa
+Cosmetic.hat_w21_candycane_chocolate	Can'tdy Cane - Mietowa Czekolada
+Cosmetic.hat_w21_candycane_mint	Can'tdy Cane - Mieta
+Cosmetic.skin_w21_tree	Twoje konary takie zielone
+StatsRoleWins	{0} Rola wygrywa:\t
+StatsEngineerVents	Inzynierskie otwory wentylacyjne:\t
+StatsScientistChargesGained	Uzyskane oplaty dla naukowcow:\t
+StatsGuardianAngelCrewmatesProtected	Zaloga Aniola Stróza, ktora odniosla sukces:\t
+StatsShapeshifterShiftedKills	Zmiennoksztaltny zabija podczas zmiany:\t
+QCOnlyInfo	Bedziesz mogl korzystac z Szybkiego Czatu tylko podczas gry i bedziesz grac tylko z innymi uzytkownikami Szybkiego Czatu.
+FreeChatInfo	Podczas gry bedziesz mogl korzystac z wolnego czatu i szybkiego czatu i bedziesz grac tylko z innymi uzytkownikami darmowego czatu.
+FreeChatWarning	Aby korzystac z bezplatnego czatu, musisz sie zalogowac. Jesli zalogowales sie na konto niepelnoletniego, przejdz do zakladki Konto i uzyskaj pozwolenie od opiekuna na wlaczenie darmowego czatu.
+FreeChatLinkWarning	Wysylanie adresow URL jest niedozwolone! Twoja wiadomosc nie zostala wyslana.
+ScreenShakeOption	Drzenie ekranu
+StreamingTwitch	Rozpocznij transmisje na Twitchu
+AnnouncementFailFetchData	Nie udalo sie uzyskac ogloszenia.
+AnnouncementFailFetchData_LastKnown	Nie udalo sie uzyskac ogloszenia. Ostatni znany:
+	
+Cosmetic.pet_clank	Brzek
+Cosmetic.pet_GuiltySpark	Winna Iskra
+Cosmetic.hat_halospartan	Spartanski helm
+Cosmetic.hat_ratchet	Czapka Ratcheta
+Cosmetic.skin_halospartan	Spartanska zbroja
+Cosmetic.skin_ratchet	Kombinezon Ratcheta
+Cosmetic.skin_screamghostface	Krzyczace szaty
+Cosmetic.hat_screamghostface	Maska Krzyku
+	
+AmongUsFriends	Przyjaciele z Among Us
+FriendsGuestWarning	Aby moc korzystac z tej funkcji, musisz byc zalogowany.
+PlatformFriends	Przyjaciele z Platformy
+BlockedPlayers	Zablokowani gracze
+RecentPlayers	Ostatnio grano z
+LobbyLabel	Lobby
+FriendCodeExplanation	Among Us ma teraz liste znajomych! Aby wysylac i odbierac zaproszenia do znajomych lub gier, wybierz ponizej unikalny kod znajomego. \n \n Po wybraniu nie mozna go zmienic.
+FriendCodeSuccess	Twoj kod znajomego to {0}
+FriendRequestReceived	Otrzymano prosbe o dodanie do grona znajomych
+FriendRequestSent	Wyslano prosbe o dodanie do grona znajomych
+GameLobbyInviteSent	Zaproszenie do gry wyslane
+GameLobbyInviteReceived	Otrzymano zaproszenie do gry!
+BlockPlayerConfirm	Zablokowac gracza?
+RemoveFriendConfirm	Usunac znajomego?
+InviteToLobbyConfirm	Wyslac zaproszenie do gry?
+FriendCodeLabel	Kod przyjaciela
+FriendCodeCreationTitle	Wybierz kod znajomego
+FriendRequestSentFailed	Nie udalo sie wyslac zaproszenia do znajomych
+ErrorBadUsername	Nieprawidlowy format kodu znajomego. Wprowadz pelny kod znajomego, aby sprobowac ponownie (np. SmallBeans#0001)
+ErrorUserNotFound	Kod znajomego nie istnieje
+ErrorPlatformFriends	Nie udalo sie pozyskac znajomych z platformy
+ErrorThisIsYou	Nie mozna dodac siebie jako znajomego. Przepraszam.
+ErrorFriendRequestExists	Wyslales juz temu uzytkownikowi zaproszenie do znajomych
+ErrorAlreadyFriends	Jestes juz znajomym tego uzytkownika. Hurra!
+GameLobbyInviteSentFailed	Nie udalo sie wyslac zaproszenia do gry
+BlockedPlayerFailed	Nie udalo sie zablokowac gracza
+BlockedPlayer	Gracz zablokowany
+AlreadyBlocked	Ten gracz jest juz zablokowany
+FriendList	Lista znajomych
+NoNewRequests	Brak przychodzacych zaproszen
+AddFriendPrompt	Dodaj znajomego za pomoca kodu
+NewRequests	{0} nowe zadania!
+Requests	Upraszanie
+AddFriend	Dodaj znajomego
+StreamWarning	Nie pokazuj tego publicznie, chyba ze chcesz, aby wszyscy znali Twoj kod znajomego!
+FriendsListPermissionsWarning	Aby korzystac z tej funkcji, potrzebujesz zgody swojego opiekuna.
+AddFriendConfirm	Wyslac zaproszenie do znajomych do {0}?
+UnfriendConfirm	Usunac {0} z grona znajomych?
+UnblockConfirm	Odblokowac {0}?
+SettingsEnableFriendInvites	Zaproszenia do znajomych i lobby
+ErrorTooManyRequests	Zbyt wiele zadan w lobby. Odczekaj kilka minut przed ponowna proba.
+TempDisabled	Tymczasowo wylaczony
+TempDisabledLinkExplain	Konta przechodza zmiany. Tymczasowo ograniczylismy mozliwosc laczenia istniejacych kont. Zostanie to wkrotce naprawione w przyszlej aktualizacji!
+RedeemPopup	Oto prezent od zalogi! \n {0}.
+RedeemButton	Zrealizuj
+ErrorMaxFriends	Twoja lista znajomych jest pelna.
+ErrorPlayerBlockedYou	Blad: uzytkownik znajduje sie na Twojej liscie zablokowanych lub ten uzytkownik Cie zablokowal.
+ErrorRecipientMaxFriendRequests	Blad: uzytkownik ma maksymalna liczbe zaproszen do znajomych i nie moze otrzymac wiecej.
+ErrorSenderMaxFriendRequests	Blad: masz zbyt wiele wychodzacych zaproszen do znajomych.
+ErrorRecipientMaxFriends	Blad: uzytkownik ma pelna liste znajomych.
+ViewRequests	Zobacz zadania
+ParentPortalButton	Popros o pozwolenie
+FriendsListEmailSent	Wlasnie wyslalismy do Twojego rodzica lub opiekuna e-mail z prosba o dodatkowe uprawnienia do Listy znajomych. Prosze, aby sprawdzili poczte e-mail.
+Decontamination3	Nizsza dekontaminacja
+ErrorCommunications	Twoje ustawienia komunikacji uniemozliwiaja Ci dolaczenie do gry. Aby dolaczyc do tej gry, wlacz komunikacje z innymi.
+SettingsColorblind	Tekst dla daltonistow
+MergeGuestAccountText	"Wyglada na to, ze na tym urzadzeniu znajduje sie konto goscia <link=""https://www.innersloth.com/merging-guest-accounts/""></link>! Nie obslugujemy juz kont gosci i polaczymy wszystkie przedmioty, waluty i doswiadczenia z Twojego konta goscia z tym kontem {0}. \n \n Jesli udostepniasz to urzadzenie (komputer, telefon itp.) innym osobom, pamietaj, ze kazdy, kto korzysta z tego urzadzenia, UDOSTEPNIA to konto goscia. Jesli bedziesz kontynuowac, zaden inny uzytkownik tego urzadzenia nie bedzie mogl polaczyc tego konta goscia, a mozesz polaczyc to konto goscia tylko RAZ. NIE bedziesz mogl ponownie przydzielic przedmiotow, walut i doswiadczenia powiazanych z tym kontem goscia. \n \n Potwierdz, ze chcesz polaczyc swoje konto goscia z tym kontem {0}."
+MergeGuestAccountTitle	Polacz konto goscia
+ManageAccountTitle	Zarzadzaj kontem
+ManageAccountText	"Odwiedz <link=""https://accounts.innersloth.com/"">https://accounts.innersloth.com</link>, aby zarzadzac swoim kontem, laczeniem lub w przypadku jakichkolwiek problemow."
+CurrencyBeans	Fasolki
+CurrencyPods	Pody {MapName}
+	
+Cosmetic.visor_BaconVisor	Bardzo sie ciesze, ze cie widze
+Cosmetic.hat_Baguette	Zadnego chleba, tylko bol
+Cosmetic.skin_Bananaskin	Czas na galaretke z maslem orzechowym
+Cosmetic.visor_BananaVisor	Przylapal mnie na poslizgu
+Cosmetic.nameplate_BlimeyPlate	Cholera!
+Cosmetic.skin_BlueApronskin	Przyjmij zamowienie - wygoda
+Cosmetic.skin_BlueSuspskin	Blemon Chlopak
+Cosmetic.hat_BreadLoaf	Zdobadz ten chleb
+Cosmetic.nameplate_BreadPlate	Najlepszy jest chleb.
+Cosmetic.pet_BredPet	Breb
+Cosmetic.visor_BubbleBumVisor	Pyszna Gumka
+Cosmetic.hat_Butter	Posmaruj mnie maslem
+Cosmetic.skin_ChefBlackskin	Co sie gotuje? - Czarny
+Cosmetic.pet_ChewiePet	Gryzaczek
+Cosmetic.visor_CucumberVisor	Piekno snu
+Cosmetic.nameplate_EggPlate	Jajko!
+Cosmetic.pet_HamPet	Szynek
+Cosmetic.skin_Hotdogskin	1,50 dola dola
+Cosmetic.visor_IceCreamChocolateVisor	Smutna miarka - czekolada
+Cosmetic.visor_IceCreamMintVisor	Smutna miarka - mietowa
+Cosmetic.visor_IceCreamStrawberryVisor	Smutna miarka - truskawka
+Cosmetic.visor_IceCreamUbeVisor	Smutna miarka - Ube
+Cosmetic.hat_OrangeHat	Clementine to zapamieta
+Cosmetic.skin_OrangeSuspskin	Mandarynowy sen
+Cosmetic.hat_PancakeStack	Grube stosy
+Cosmetic.hat_Pineapple	Wygladajac jak sosna
+Cosmetic.skin_PinkApronskin	Przyjmij zamówienie - Babeczka
+Cosmetic.nameplate_PinkPlate	Pomysl o rózu
+Cosmetic.nameplate_PizzaPlate	Zdobadz kawalek
+Cosmetic.hat_PizzaSliceHat	Kapelusz do pizzy
+Cosmetic.visor_PizzaVisor	Chcesz kawalek mnie?
+Cosmetic.nameplate_PlatePlate	Tabliczka z talerzem
+Cosmetic.hat_StrawberryLeavesHat	Jagoda Wstydliwa
+Cosmetic.hat_ToastButterHat	Toast za dni masla
+Cosmetic.visor_ToastVisor	Spoznienie do szkoly
+Cosmetic.skin_YellowApronskin	Przyjmij zamówienie - Bar
+Cosmetic.skin_YellowSuspskin	Cytrynowa Dziewczyna
+Cosmetic.skin_PinkSuspskin	Garnitur grejpfrutowy
+	
+Cosmetic.hat_BananaGreen	Obrany - niedojrzale
+Cosmetic.hat_BananaPurple	Obrany - radioaktywny
+Cosmetic.hat_cheeseBleu	Taki Serowany  - Bleu
+Cosmetic.hat_cheeseMoldy	Taki Serowany - Smierdzacy
+Cosmetic.hat_cheeseSwiss	Taki Serowany  - szwajcarski
+Cosmetic.hat_ChefWhiteBlue	Nazywam sie szef kuchni - szef kuchni Whites
+Cosmetic.hat_cherryOrange	Wisnia na szczycie - Rainier
+Cosmetic.hat_cherryPink	Wisnia na górze - rozowy
+Cosmetic.hat_chocolateCandy	Lyzka - guma balonowa
+Cosmetic.hat_chocolateMatcha	Lyzka - Matcha
+Cosmetic.hat_chocolateVanillaStrawb	Miarka - Truskawka Waniliowa
+Cosmetic.hat_croissant	Chrupiacy Croissant
+Cosmetic.hat_eggGreen	Niesjajowicie - Zielony
+Cosmetic.hat_eggYellow	Niesjajowicie - sloneczna strona do góry
+Cosmetic.skin_ApronGreen	Przyjmij zamówienie - latte
+Cosmetic.skin_ChefBlue	Co sie gotuje? - Niebieski
+Cosmetic.skin_ChefRed	Co sie gotuje?
+Cosmetic.hat_IceCreamMatcha	Dwie miarki - Matcha
+Cosmetic.hat_IceCreamMint	Dwie miarki - Minty
+Cosmetic.hat_IceCreamNeo	Dwie miarki - neopolitanskie
+Cosmetic.hat_IceCreamStrawberry	Dwie miarki - truskawka
+Cosmetic.hat_IceCreamUbe	Dwie miarki - Ube
+Cosmetic.hat_IceCreamVanilla	Dwie miarki - wanilia
+Cosmetic.visor_lollipopCrew	Lollipop - kolor zalogi
+Cosmetic.visor_lollipopLemon	Lollipop - Ananas
+Cosmetic.visor_lollipopLime	Lollipop - Kwasne Jablko
+Cosmetic.nameplate_Croissant	Upuscilem moje rogaliki
+Cosmetic.nameplate_Lemon	Kiedy cytryny daja ci zycie
+Cosmetic.nameplate_Orange	Orange, cieszysz sie, ze mnie widzisz?
+Cosmetic.hat_sausage	Zwiazany
+SignInIssueTitle	Blad konta {0}
+SignInIssueText	Nie mozna uzyc Twojego {0} do utworzenia konta Among Us ze wzgledu na ograniczenia wiekowe {0}. \n \n Mozesz kontynuowac gre w Among Us na tym urzadzeniu, ale ze wzgledu na Twoje bezpieczenstwo niektore funkcje beda ograniczone, w tym: laczenie kont, zakupy gwiazdkami i przenoszenie przedmiotow na nowe urzadzenie. Jesli masz jakies pytania, wyslij e-mail na adres support@innersloth.com.
+FriendListUnavailable	Lista znajomych niedostepna
+	
+ErrorSanction	Z powodu {0} Twoje konto zostalo zablokowane {1}.
+SanctionDuration	az do {0}
+SanctionPermanent	na stale
+SanctionConduct	"\r \n Poswiec ten czas na przemyslenie i zapamietanie naszego Kodeksu postepowania <link=""https://www.innersloth.com/code-of-conduct/""></link>!"
+SanctionSexualMisconduct	niewlasciwe zachowanie seksualne
+SanctionDoxing	udostepnianie lub grozba udostepnienia danych osobowych lub dox
+SanctionIllegalActivity	promocji lub wziecia udzialu w nielegalnej dzialalnosci
+SanctionHarassment	wysylanie nienawistnych, dyskryminujacych lub uwlaczajacych wiadomosci na czacie
+SanctionSelfHarmPromotion	promowanie samookaleczenia lub samobojstwa
+SanctionCheatingHacking	oszukiwanie/hakowanie
+SanctionSpamming	spamowanie na czacie
+SanctionUnsportsmanlikeConduct	niesportowe zachowanie
+SanctionInappropriateChatDating	nieodpowiedni czat
+SanctionBullying	zastraszanie
+SanctionInappropriateChatPersonalInfo	nieodpowiedni czat
+SanctionImpersonationDevelopers	podszywanie sie pod programiste
+SanctionImpersonationCeleb	podszywanie sie pod celebrytow
+SanctionWeaponizingRules	uzbrojenie zasad
+SanctionInappropriateNameDerogatory	miec niewlasciwe imie
+SanctionInappropriateNameNsfw	miec niewlasciwe imie
+SanctionInappropriateNameUnsportsmanlike	miec niewlasciwe imie
+SanctionRepeatOffender3	powtarzac przestepstwa
+SanctionRepeatOffender10	powtarzac przestepstwa
+SanctionUnknown	naruszenie naszego Kodeksu postepowania
+	
+FeaturedItems	Polecane przedmioty
+FeaturedBundles	Polecane pakiety
+FeaturedCubes	Polecane Kosmikostki
+	
+AbbreviatedDay	{0}d
+AbbreviatedHour	{0}godz
+AbbreviatedMinute	{0}m
+AbbreviatedSecond	{0}s
+	
+BugReportCategoryGeneral	Pytania ogólne
+BugReportCategoryAccountManagement	Zarzadzanie kontem
+BugReportCategoryGameplayIssue	Problem/blad w grze
+BugReportCategoryServerIssues	Problemy z serwerem
+BugReportCategoryBilling	Pomoc dotyczaca rozliczen i platnosci
+BugReportPopUpSubmittedText	Dziekuje! Twoja opinia zostala pomyslnie przeslana.
+BugReportPopUpSubmissionFailedText	Zbyt niedawno przeslales opinie. Sprobuj ponownie pozniej.
+BugReportPopUpCategoryLabel	Kategoria
+BugReportPopUpDescriptionLabel	Opisz szczegolowo, co robiles, co doprowadzilo do problemu. Jesli potrzebujesz dalszej pomocy, wyslij e-mail na adres support@innersloth.com.
+BugReportPopUpTitle	Och! Cos poszlo nie tak!
+BugReportIssueButton	Przeslij problem
+BugReportPopUpAttachScreenshotLabel	Zrobic zrzut ekranu?
+BugReportPopUpAttachScreenshotDesc	Zostanie wykonany zrzut ekranu biezacego ekranu gry (bez okna Pomocy) i dolaczony do Twojej opinii.
+Email	E-mail
+SettingsHelp	Pomoc
+UserIdTokenError	Uwierzytelnienie uzytkownika wygaslo. Jesli problem bedzie sie powtarzal, uruchom ponownie gre.
+	
+Cosmetic.hat_hl_korone	Kapelusz Inugami Korone
+Cosmetic.hat_hl_okayu	Kapelusz Nekomaty Okoo
+Cosmetic.hat_hl_gura	Kapelusz Gawra Gury
+Cosmetic.hat_hl_mio	Kapelusz Ookami Mio
+Cosmetic.hat_hl_fubuki	Kapelusz Shirakami Fubuki
+Cosmetic.hat_hl_risu	Kapelusz Ayundy Risu
+Cosmetic.hat_hl_moona	Kapelusz Moona Hoshinova
+Cosmetic.hat_hl_pekora	Kapelusz Usada Pekora
+Cosmetic.hat_hl_marine	Kapelusz morski Houshou
+Cosmetic.hat_hl_watson	Kapelusz Watsona Amelii
+Cosmetic.skin_hl_korone	Stroj Inugami Korone
+Cosmetic.skin_hl_okayu	Stroj Nekomaty OKu
+Cosmetic.skin_hl_gura	Stroj Gawra Gury
+Cosmetic.skin_hl_mio	Stroj Ookami Mio
+Cosmetic.skin_hl_fubuki	Stroj Shirakami Fubuki
+Cosmetic.skin_hl_risu	Stroj Ayundy Risu
+Cosmetic.skin_hl_moona	Stroj Moony Hoshinovej
+Cosmetic.skin_hl_pekora	Stroj Usady Pekory
+Cosmetic.skin_hl_marine	Stroj morski Houshou
+Cosmetic.skin_hl_watson	Stroj Watsona Amelii
+Cosmetic.visor_hl_nothoughts	Zadnych mysli
+Cosmetic.visor_hl_sweepy	Sweter
+Cosmetic.visor_hl_smug	Smutna aura
+Cosmetic.visor_hl_ah	Ach.
+Cosmetic.visor_hl_hmph	Hmph!
+Cosmetic.visor_hl_teehee	Teehee!
+Cosmetic.visor_hl_bored	Znudzony teraz
+Cosmetic.visor_hl_nudge	Nudge-Nudge
+Cosmetic.visor_hl_marine	Przepaska na oko Marine
+Cosmetic.visor_hl_wrong	Haha, co moze byc nie tak?
+	
+AccountDeleteHelp	Naciskajac POTWIERDZ, zadasz usuniecia wszystkich danych Among Us. To zadanie zajmie 7-14 dni i spowoduje usuniecie wszystkich gwiazdek, XP, fasoli, strakow i zakupionych kosmetykow. Po calkowitym usunieciu konta nie bedziemy mogli cofnac tej czynnosci. Twoje konto bedzie dzialac normalnie az do zakonczenia procesu usuwania. \n \n W przypadku napotkania jakichkolwiek bledow prosimy o kontakt pod adresem support@innersloth.com.
+DeleteAccount	Usun konto
+DoNotDeleteAccount	Anuluj usuniecie konta
+AccountUnDeleteHelp	Naciskajac POTWIERDZ zatrzymasz proces usuwania konta. Jesli chcesz usunac swoje konto, musisz poprosic o to ponownie. \n \n W przypadku napotkania jakichkolwiek bledow prosimy o kontakt pod adresem support@innersloth.com.
+ConfirmDelete	Wpisz DELETE, aby potwierdzic
+ConfirmDeleteAccounts	Zaznacz to pole, aby potwierdzic, ze rozumiesz, ze spowoduje to usuniecie tego konta i kont powiazanych ({0}).
+ConfirmDeleteAccountsEmpty	Zaznacz to pole, aby potwierdzic, ze rozumiesz, ze spowoduje to usuniecie tego konta i polaczonych kont.
+AccountRequestDelete	Oczekujace usuniecie konta
+	
+UserVersionError	Niepoprawna wersja: ten Pokój zostal ztworzony przy uzyciu Among Us {0}
+Cosmetic.visor_vr_Vr-Black	Wirtualna rzeczywistosc - czarna
+Cosmetic.visor_vr_Vr-White	Wirtualna rzeczywistosc - biala
+	
+GameType	Typ gry
+GameTypeError	Blad!
+GameTypeClassic	Klasyczny
+GameTypeHideAndSeek	Chowanego
+	
+ShowCrewmateNames	Pokaz nazwy
+	
+HideActionButton	Ukryj
+HasBeenKilled	Zostal zabity
+Random	Losowy
+Ghost	Duch
+CurrentlyHaunting	Obecnie nawiedzasz:
+RoundRobin	Tryb okrezny
+RuleOneCrewmates	Przetrwaj, az skonczy sie czas. \n Zadania konczace skracaja czas.
+RuleTwoCrewmates	Uzyj otworow wentylacyjnych i miernika zagrozenia, aby sie ukryc!
+RuleThreeCrewmates	Po uplywie tego czasu Oszust moze Cie wysledzic!
+RuleOneImpostor	Zabij wszystkich Zalogantów w wyznaczonym czasie!
+RuleTwoImpostor	Dzialaj szybko - masz ograniczone pole widzenia i brak dostepu do otworow wentylacyjnych.
+RuleThreeImpostor	W koncowych momentach otrzymasz zwiekszenie predkosci i wskazowki dotyczace sledzenia!
+RuleOneCrewmatesTitle	Wykonuj zadania
+RuleTwoCrewmatesTitle	Ukryj sie
+RuleThreeCrewmatesTitle	Ostateczna kryjowka
+RuleOneImpostorTitle	Zabij szybko
+RuleTwoImpostorTitle	Szukaj
+PetAction	Poglaszcz
+EscapeTime	Czas chowania sie
+FinalEscapeTime	Ostateczny czas chowania sie
+UseFlashlight	Tryb latarki
+CrewmateFlashlightSize	Rozmiar latarki dla Zalogi
+ImpostorFlashlightSize	Rozmiar latarki dla Oszusta
+SeekerFinalSpeed	Przedkosc Oszusta podczas Ostatecznego Ukrywania
+SeekerFinalMap	Mapa podczas ostatniego wyszukiwania w kryjowce
+SeekerPings	Sygnały podczas Ostateczne ukrywania
+MaxPingTime	Czas Pingowania
+TagsTitle	Tagi
+FiltersTitle	Filtry
+TagFiltersTitle	Filtry
+FiltersAppliedSingular	Zastosowano jeden filtr {0}
+FiltersAppliedPlural	Zastosowano filtry: {0}
+TagsFilteredSingular	Wymagany tag {0}
+TagsFilteredPlural	Wymagane tagi {0}
+TagsAppliedSingular	Zastosowano jeden tag {0}
+TagsAppliedPlural	Zastosowano tagi: {0}
+DefaultFilterTag_FirstTime	Poczatkujacy
+DefaultFilterTag_Casual	Zwykly
+DefaultFilterTag_Serious	Powazny
+DefaultFilterTag_Expert	Ekspert
+TagFiltersHelpFindGame	Mozesz filtrowac wyszukiwania gier, wybierajac tagi z listy rozwijanej Filtry. Wybrane filtry beda odpowiadac wynikom wyszukiwania <i>dokladnie</i>. \n \n Przyklad: Jesli wybierzesz <b>Casual</b>i <b>Expert</b>, znajdziesz tylko gry oznaczone zarowno filtrami <b>Casual</b>, jak i <b>Expert</b>.
+TagFiltersHelpCreate	Mozesz oznaczyc swoja gre za pomoca filtrow, aby ulatwic graczom znalezienie Twojej gry. Wybrane filtry beda odpowiadac wynikom wyszukiwania <i>dokladnie</i>. \n \n Przyklad: Jesli wybierzesz <b>Casual</b>i <b>Expert</b>, tylko osoby, ktore wyszukuja oba filtry <b>Casual</b>i <b>Expert</b>zobacza Twoja gre.
+MapFiltersSelected	Wybrano mapy {0}
+FindGameNeedsRefresh	Ustawienia filtra zmienione \n \n Prosze odswiezyc
+CreateLabel	Stwórz
+NewGameMode	Nowy tryb gry!
+NewModeInfo	W tym zapierajacym dech w piersiach trybie gry stawka jest wysoka!  \n <i>Ale czekaj - to nie jest zwykla zabawa w chowanego...</i>
+HideSeekHowToPlayCaptionOne	To proste!
+HideSeekHowToPlayCaptionTwo	Zaloganci!
+HideSeekHowToPlayCaptionThree	Oszusci!
+HideSeekHowToPlayPageOne	<color=#38F25D><b>Zalogant:</b></color>Wykonuj zadania, aby przyspieszyc czas, uniknac Oszusta i pozostac przy zyciu, az skonczy sie czas. \n \n <color=#FF3131><b>Oszust:</b></color>Znajdz Zalogantów i wdaj sie w szal zabijania.
+HideSeekHowToPlaySubtextOne	Nie ma tu zadnych odliczen spolecznych, tylko przerazony krzyk.
+HideSeekHowToPlayCrewmateInfoOne	Opanuj swoje umiejetnosci ukrywania sie i skradania, aby przetrwac.
+HideSeekHowToPlayCrewmateInfoTwo	W tym trybie mozesz korzystac z otworow wentylacyjnych i uzyskac zaawansowany technologicznie miernik zagrozenia, ktory ostrzega cie, gdy Oszust sie zbliza. Oszust ma ograniczony zasieg widzenia, wiec uzywaj sprytu, otworow wentylacyjnych i wizjerow, aby ich unikac!
+HideSeekHowToPlayImpostorInfoOne	W tym trybie Oszusci nie moga dac upustu emocjom, wiec musisz dzialac szybko, aby zlapac swoja ofiare. Tam jest ciemno! Na szczescie masz latarke, ktora pomoze Ci znalezc kolejne ofiary.
+HideSeekHowToPlayFinalHide	To ostatnie odliczaniennn. W ostatnich momentach gry Oszust otrzymuje premie w postaci zwiekszenia mocy - jest szybszy, otrzymuje specjalna mape poszukiwania i sygnal kierunkowy wskazujacy, gdzie znajduja sie pozostali przy zyciu Zaloganci. \n \n Mysl szybko i uciekaj strategicznie, aby wygrac!
+HideSeekHowToPlayFlashlightMobile	Uzyj wirtualnego joysticka Latarka po prawej stronie ekranu, aby skierowac promien i zabic wszystkich Zalogantów, ktorych znajdziesz!
+HideSeekHowToPlayFlashlightDefault	Uzyj myszki, aby skierowac wiazke latarki i zabij wszystkich Zalogantów, jakich znajdziesz!
+HideSeekHowToPlayFlashlightConsoles	Uzyj prawego drazka, aby skierowac promien i zabij wszystkich Zalogantów, jakich znajdziesz!
+HideSeekHowToPlayFlashlightPlayStation	Uzyj prawego drazka, aby skierowac promien i zabij wszystkich Zalogantów, jakich znajdziesz!
+HideSeekHowToPlayFlashlightSwitch	Uzyj prawego drazka, aby skierowac promien i zabij wszystkich Zalogantów, jakich znajdziesz!
+OptionUnavailablePublicLobby	Niedostepne w lobby publicznym
+Cosmetic.nameplate_ballPit	Prosze o dodatkowa godzine
+Cosmetic.nameplate_cafeteria	Czy moge z toba posiedziec?
+Cosmetic.nameplate_deadbodyfound	Zgloszono!
+Cosmetic.nameplate_ejected	Nikt nie uslyszy Twojego krzyku
+Cosmetic.nameplate_flagAce	Flaga dumy Ace
+Cosmetic.nameplate_flagAgend	Flaga dumy Agender
+Cosmetic.nameplate_flagBi	Flaga dumy Bi
+Cosmetic.nameplate_flagGendF	Flaga dumy GenderFluid
+Cosmetic.nameplate_flagGendQ	Flaga dumy GenderQueer
+Cosmetic.nameplate_flagNonbinary	Flaga dumy Niebinarny
+Cosmetic.nameplate_flagPan	Flaga Dumy Pan
+Cosmetic.nameplate_flagPride	Flaga wlaczajaca dumy
+Cosmetic.nameplate_flagLesbian	Flaga dumy lesbijek
+Cosmetic.nameplate_flagRainbow	Flaga dumy gejowskiej
+Cosmetic.nameplate_flagTrans	Flaga dumy trans
+Cosmetic.nameplate_flashlight	Kto tam jest?
+Cosmetic.nameplate_impostor	Nadchodzi sabotaz
+Cosmetic.nameplate_ninjas	Ukrywanie sie w cieniu
+Cosmetic.nameplate_polus	Relaks na Polusie
+Cosmetic.nameplate_reactor	Reakcja Zalogantów
+Cosmetic.nameplate_ripple	Efekt falowania
+Cosmetic.nameplate_seeker	Cien watpliwosci
+Cosmetic.nameplate_shhh	Ciiiiiiiiiiiiiiiiiiiiiiiiiii
+Cosmetic.pet_nuggetPet	Nug
+	
+Cosmetic.visor_Candycane	Zabijanie laski cukierkowej
+Cosmetic.nameplate_candyCanePlate	Swiateczny skarbie
+Cosmetic.pet_coaltonpet	Coalton
+Cosmetic.skin_greedygrampaskin	Chciwy Dziadek
+Cosmetic.visor_IceBeard	Jestem Lodowym Facetem
+Cosmetic.hat_Igloo	Czapka lodowa
+Cosmetic.hat_Present	Prezencik
+Cosmetic.skin_presentskin	Obecna Firma
+Cosmetic.visor_Rudolph	Nos taki jasny
+Cosmetic.skin_scarfskin	Przytulny szalik
+Cosmetic.hat_Scrudge	Ty tam, chlopcze!
+Cosmetic.hat_Snowman	Mrozne przebranie
+Cosmetic.nameplate_SnowmiesPlate	Spedzam czas z moimi Sniezkami
+Cosmetic.hat_StarTopper	Jestem Gwiazda
+Cosmetic.skin_uglysweaterskin	Brzydki sweter lenistwa
+Cosmetic.nameplate_winterForestPlate	Zapach sosnowy
+Cosmetic.nameplate_WrappingPaperPlate	To jest opakowanie
+Cosmetic.hat_crownBean	Baron Fasolowy
+Cosmetic.hat_crownDouble	Podwojna korona
+Cosmetic.hat_crownTall	Dlugie panowanie
+Cosmetic.hat_wigJudge	Pompatyczna Osoba
+Cosmetic.hat_wigTall	Sproszkowana osoba
+Cosmetic.hat_cashHat	100 duzych
+Cosmetic.hat_tinFoil	To spisek, maaannn
+Cosmetic.hat_mareLwyd	Straszny Kon
+Cosmetic.hat_schnapp	Schnapp z tego
+Cosmetic.hat_Sorry	Przepraszam
+Cosmetic.visor_wash	Durta
+Cosmetic.visor_anime	Anime Oko
+Cosmetic.visor_teary	To nie bylem ja
+Cosmetic.visor_tvColorTest	Koniec transmisji
+Cosmetic.visor_beautyMark	Znak piekna
+Cosmetic.visor_Stealthgoggles	Ukryty wizjer
+Cosmetic.visor_Plsno	nie, prosze
+	
+Cosmetic.hat_NewYear2023	Nowy Rok 2023
+Cosmetic.pet_HolidayHamPet	Wakacyjny Szynek
+Cosmetic.pet_YuleGoatPet	BRAnT
+	
+Cosmetic.skin_Box1skin	Pudelko
+Cosmetic.skin_BubbleWrapskin	Babelki
+Cosmetic.skin_Burlapskin	Jutowy szyk
+Cosmetic.skin_BushSign1skin	Po prostu Krzak
+Cosmetic.skin_Horse1skin	Szata Strasznego Konia
+Cosmetic.skin_Sack1skin	Worek Ziemniakow
+Cosmetic.skin_benoit	Benoita Blanca
+Cosmetic.hat_babybean	Fasolowe dziecko
+Cosmetic.skin_Astronaut-Blueskin	Astronauta - niebieski
+Cosmetic.skin_Astronaut-Cyanskin	Astronauta - Jasnoniebieski
+Cosmetic.skin_Astronaut-Orangeskin	Astronauta - pomaranczowy
+HauntAbilityName	Nawiedz
+	
+RestorePurchases	Przywroc zakupy
+StatsHidenSeekGamesCrewmateSurvived	Przetrwane gry w Chowanego:\t
+StatsHidenSeekTimesVented	Otwory wentylacyjne uzyte w trybie Chowanego:\t
+StatsTimesPettedPet	Poglaskania zwierzaka:\t
+StatsImpostorKills_HideAndSeek	 Zabojstwa jako Oszust w Chowanego:\t
+StatsFastestCrewmateWin_HideAndSeek	Najszybsza wygrana Zaloganta w Chowanego:\t
+StatsFastestImpostorWin_HideAndSeek	Najszybsza wygrana Oszusta w Chowanego:\t
+StatsHideAndSeekImpostorVictory	Wygrane Oszusta w Chowanego:\t
+StatsHideAndSeekCrewmateVictory	Wygrane Zalogantów w Chowanego:\t
+SeekButton	Szukaj
+ScrollList	Przewin liste
+ScrollNews	Przewin Wiadomosci
+AmongUsAnnouncements	Ogloszenia Among Us
+Cosmetic.hat_osiris	Helm Ozyrysa
+Cosmetic.hat_maraSov	Mara Sow
+Cosmetic.skin_D2Osiris	Zbroja Ozyrysa
+Cosmetic.hat_saint14	Helm Swietego-14
+Cosmetic.skin_D2Saint14	Zbroja Swietego-14
+Cosmetic.hat_shaxx	Helm Shaxx
+Cosmetic.skin_D2Shaxx	Zbroja Shaxxa
+Cosmetic.hat_titan	Helm Tytana
+Cosmetic.hat_warlock	Helm Czarnoksieznika
+Cosmetic.hat_hunter	Kaptur mysliwski
+Cosmetic.skin_D2Titan	Zbroja Tytana
+Cosmetic.skin_D2Warlock	Zbroja Czarnoksieznika
+Cosmetic.skin_D2Hunter	Zbroja Lowcy
+Cosmetic.hat_starhorse	Gwiezdny Kon
+Cosmetic.hat_savathun	Korona Savathuna
+Cosmetic.visor_savathun	Oczy Savathuna
+Cosmetic.hat_caiatl	Helm Caiatla
+Cosmetic.visor_eliksni	Plyta czolowa Eliksni
+Cosmetic.hat_pyramid	Piramidy
+Cosmetic.visor_erisBandage	Bandaz Eris Morn
+Cosmetic.hat_erisMorn	Eris Morn
+Cosmetic.hat_chalice	Kielich Calusa
+Cosmetic.pet_D2PoukaPet	Pouka
+Cosmetic.pet_D2WormPet	Robak
+Cosmetic.pet_D2GhostPet	Duch
+Cosmetic.nameplate_titan	Duma Tytana
+Cosmetic.nameplate_warlock	Duma Czarnoksieznika
+Cosmetic.nameplate_hunter	Duma mysliwego
+Cosmetic.nameplate_lightfall	Zapadniecie sie swiatla
+AnnouncementErrorSubtitle	Och! Wystapil sabotaz ogloszen!
+AnnouncementErrorText	Wyglada na to, ze cos poszlo nie tak. Upewnij sie, ze Twoja gra jest online i jest zaktualizowana do najnowszej wersji, aby uzyskac wszystkie najnowsze informacje i poprawki dotyczace Among Us. \n \n Jesli problemy nadal wystepuja, wyslij nam zgloszenie do pomocy technicznej na adres support@innersloth.com.
+ReadMoreLabel	aby zobaczyc cale ogloszenie!
+ReturnToList	Wroc do listy
+NavigateLinks	Nawiguj po linkach
+HttpErrorContextNone	Wystapil problem polaczenia sie z serwerem
+HttpErrorContextAuthenticate	Wystapil problem z uwierzytelnieniem
+HttpErrorContextRequestGameCode	Wystapil problem ze znalezieniem kodu gry
+HttpErrorContextFindHostServer	Wystapil problem ze znalezieniem hosta serwera
+HttpErrorContextRequestGamesList	Wystapil problem z poproszeniem o liste gier
+HttpErrorUnknown	Nieznany blad
+HttpErrorBadRequest	Zle Wezwanie. Kod: 400
+HttpErrorUnauthorized	Nieautoryzowane. Kod: 401
+HttpErrorForbidden	Zabronione. Kod: 403
+HttpErrorNotFound	Nie znaleziono. Kod: 404
+HttpErrorMethodNotAllowed	Metoda niedozwolona. Kod: 405
+HttpErrorRequestTimeout	Przekroczono proszenie o Wezwania na czas. Kod: 408
+HttpErrorTooManyRequests	Zbyt wiele Wezwan. Kod: 429
+HttpErrorInternalServerError	Wewnetrzny blad serwera. Kod: 500
+HttpErrorBadGateway	Zla bramka. Kod: 502
+HttpErrorServiceUnavailable	Usluga niedostepna. Kod: 503
+HttpErrorGatewayTimeout	Przekroczono limit czasu bramy. Kod: 504
+AgeVerificationTitle	Weryfikacja wieku
+AgeVerificationInfoTitle	Co to jest weryfikacja wieku?
+AgeVerificationInfo	Aby uzyskac dostep do Among Us, wymagana jest weryfikacja wieku. Nie przechowujemy Twojej daty urodzenia.
+AgeVerificationMoreInfo	"Wiecej informacji na temat naszych praktyk dotyczacych prywatnosci mozna znalezc na stronie: \n <link=""https://www.innersloth.com/privacy-policy/"">https://www.innersloth.com/privacy-policy/</link>"
+EditLabel	Edytuj 
+VerifyAgeText	Czy ta data jest Twoja poprawna data urodzin?
+Cosmetic.nameplate_flagMlm	Flaga dumy MLM
+Cosmetic.nameplate_flagAro	Aromatyczna flaga dumy
+Cosmetic.visor_chimkin	Chimkin
+Cosmetic.hat_rabbitEars	Sezon na Kórliki
+Cosmetic.hat_fishCap	Ryby sie mnie boja
+Cosmetic.hat_bandanaWBY	Zakonczenie rzeczy
+PlayLabel	Graj
+SettingsLabel	Ustawienia
+NewsLabel	Aktualnosci
+AccountLabel	Moje konto
+CreditsLabel	Twórcy
+ShopLabel	Sklep
+InventoryLabel	Inwentarz
+StatsLabel	Statystyki
+FriendsLabel	Przyjaciele
+Cosmetic.hat_starBalloon	Piec z pieciu
+Cosmetic.visor_shuttershadesWhite	Oszalamiajace odcienie - biale
+Cosmetic.visor_shuttershadesPink	Oszalamiajace odcienie - Radman
+Cosmetic.visor_shuttershadesPurple	Oszalamiajace odcienie - fioletowe
+Cosmetic.visor_shuttershadesBlue	Oszalamiajace odcienie - niebieskie
+Cosmetic.visor_shuttershadesLime	Oszalamiajace odcienie - zielone
+Cosmetic.visor_shuttershadesYellow	Oszalamiajace odcienie - zolte
+Cosmetic.hat_glowstickPink	Cala noc szaleje - rozowy
+Cosmetic.hat_glowstickYellow	Cala noc szaleje - zolty
+Cosmetic.hat_glowstickCyan	Cala noc szaleje - Cyjan
+Cosmetic.hat_glowstickOrange	Cala noc szaleje - Pomaranczowy
+Cosmetic.hat_glowstickPurple	Cala noc szaleje - fioletowy
+Cosmetic.pet_Pip	Pypec
+Cosmetic.pet_Pusheen	Pusheen
+Cosmetic.pet_Stormy	Burzliwy
+Cosmetic.nameplate_pusheen_01	Pojedyncza tecza Co to znaczy
+Cosmetic.nameplate_pusheen_02	Pola Truskawkowe
+Cosmetic.nameplate_pusheen_03	Paczek Zadzieraj ze mna
+Cosmetic.nameplate_pusheen_04	Co tam masz?
+Cosmetic.hat_pusheenGreyHat	Pusheen kapelusz
+Cosmetic.hat_PusheenicornHat	Super Pusheenicorn
+Cosmetic.hat_pusheenMintHat	Mietowo-pastelowy Pusheen
+Cosmetic.hat_pusheenPurpleHat	Liliowy pastelowy Pusheen
+Cosmetic.hat_pusheenPinkHat	Rozowy pastelowy Pusheen
+Cosmetic.hat_pusheenSitHat	Jesli pasuje, siadam
+Cosmetic.hat_pusheenSleepHat	Kocia drzemka
+Cosmetic.hat_SlothHat	Lenistwo
+Cosmetic.visor_pusheenGorgeousVisor	Przepiekny!
+Cosmetic.visor_pusheenKissyVisor	Calusy Kotku
+Cosmetic.visor_pusheenKoolKatVisor	Kool Kat
+Cosmetic.visor_pusheenOmNomNomVisor	Om Nom Nom
+Cosmetic.visor_pusheenSmileVisor	Usmiech Pusheena
+Cosmetic.visor_pusheenYaaaaaayVisor	Taaaak
+Cosmetic.skin_PusheenGreyskin	Pusheen
+Cosmetic.skin_Pusheenicornskin	Super Pusheenorozec
+Cosmetic.skin_PusheenMintskin	Mietowo-pastelowy Pusheen
+Cosmetic.skin_PusheenPinkskin	Rozowy pastelowy Pusheen
+Cosmetic.skin_PusheenPurpleskin	Liliowy pastelowy Pusheen
+Cosmetic.skin_Slothskin	Lenistwo
+Cosmetic.hat_bearyCold	Brr-Niedzwiedz-ie
+	
+EosAccountSilentMergeFail	Cos poszlo nie tak podczas finalizowania Twojego konta Among Us. Sprobuj ponownie lub kontynuuj na koncie goscia. Caly postep zostanie zapisany, ale zalecamy zalozenie konta, aby moc w pelni cieszyc sie wszystkimi funkcjami Among Us. \n \n Ponowic probe konfiguracji konta?
+AskForEosAccount	"Czy masz juz konto Among Us? (znane rowniez jako konto Epic Online Services). \n \n Jesli grales juz w Among Us na tym urzadzeniu, wybierz ""Tak""."
+KwsCreateFail	Och! Cos poszlo nie tak podczas wysylania e-maila z prosba o uprawnienia opiekuna. Sprobuj ponownie lub kontynuuj w trybie offline. \n \n Sprobuj ponownie?
+	
+MissingGuardianEmailText	Na Twoim koncie brakuje adresu e-mail opiekuna. Musimy poprosic Twojego opiekuna (e-mailem) o pozwolenie na kontynuacje. Jesli powiedza tak, bedziesz mogl skorzystac z bezplatnego czatu online i zmienic swoja nazwe uzytkownika. Popros osobe dorosla, aby Ci w tym pomogla!
+MiningPit	Kopalnia
+Jungle	Dzungla
+BuildSandcastle	Zbuduj zamek z piasku
+FishingDock	Dok
+CatchFish	Zlap rybe
+CollectShells	Zbieraj muszelki
+LiftWeights	Podnos ciezary
+RoastMarshmallow	Pieczone Marshmallow
+TestFrisbee	Rzuc frisbee
+CollectSamples	Zbieraj probki
+CollectVegetables	Zbieraj warzywa
+HoistSupplies	Materialy do podnoszenia
+MineOres	Kopalnia rud
+ReplaceParts	Wymien czesci
+HelpCritter	Pomoz Critterowi
+RecRoom	Strefa rozpryskow
+Lookout	Punkt widokowy
+Beach	Plaza
+Highlands	Klify
+SleepingQuarters	Akademik
+CrankGenerator	Generator korby
+FixAntenna	Napraw antene
+TuneRadio	Znajdz sygnal
+MushroomMixupSabotage	Aktywowano mieszanie grzybow dla {0}
+MushroomMixupName	Mieszanka grzybow
+CollectStick	Zbierz kije
+MineOresMine	Uzyj kilofa
+PolishGem	Wypoleruj klejnot
+ExtractFuel	Ekstrakcja paliwa
+MonitorMushroom	Monitoruj grzyba
+WipeSand	Wytrzyj piasek
+PlayVideogame	Zagraj w gre wideo
+CookFish	Ugotuj rybe
+PrepVegetables	Przygotuj warzywa
+	
+LobbyTimerExpiringTitle	Wygasniecie lobby
+LobbyTimerExpiringMsg	Rozszerzyc lobby o {0}?
+LobbyTimerExpiringOk	Rozszerzyc
+LobbyTimerExpiringNo	Odrzucac
+LobbyTimerExpiringUnit	S
+LobbyTimerExpiringMsg2	Lobby zostanie zamkniete w {0}.
+LobbyTimerExpiringHud	Lobby wygasa w {0}
+	
+Cosmetic.hat_pickaxe	Przegapiles
+Cosmetic.hat_anchor	Kotwice daleko
+Cosmetic.hat_antenna	Danie Dzokej
+Cosmetic.hat_sharkfin	Rekin ladowy
+Cosmetic.hat_lilShroom	Tylko maly grzyb
+Cosmetic.hat_mushbuns	Slodki jak guzik
+Cosmetic.hat_bucket	Krol Zamku z Piasku
+Cosmetic.hat_mushroomBeret	Beret Pieczarkowy
+Cosmetic.hat_fungleFlower	Ladnie w Smrodku
+Cosmetic.hat_fishingHat	Moglbym zostac Twoim wedkarzem
+Cosmetic.hat_killerplant	To mnie lubi
+Cosmetic.hat_shovel	Kopie to
+Cosmetic.hat_beachball	Chodzi o rownowage
+Cosmetic.hat_bucketHat	To sie nazywa moda
+Cosmetic.hat_mysteryBones	Kosc do wybrania
+Cosmetic.visor_doubleeyepatch	Podwojne Arrgh
+Cosmetic.visor_marshmallow	Tostowe
+Cosmetic.visor_starfish	Utknalem na Tobie
+Cosmetic.visor_fishhook	Uzalezniony od uczucia
+Cosmetic.visor_sunscreenv	SPF zerowy
+Cosmetic.skin_FishSkinskin	Cos tu smierdzi...
+Cosmetic.skin_FishingSkinskin	Lowienie komplementow
+Cosmetic.skin_InnerTubeSkinskin	Nie umiem plywac!
+Cosmetic.skin_LifeVestSkinskin	Wyjscie za burte
+Cosmetic.pet_Creb	Kreb
+Cosmetic.nameplate_zipline	Koniec linii
+Cosmetic.nameplate_grill	Mistrz grillowania
+Cosmetic.nameplate_plant	Na bazie roslin
+Cosmetic.nameplate_sandcastle	Nie moge tego szlifowac
+Cosmetic.nameplate_cliffs	To osadowe
+	
+ReportNotificationHeader	Dziekujemy za pomoc w utrzymaniu Among Us jako bezpieczne i przyjazne miejsce!
+ReportNotificationBody	Nasz zespol moderacyjny sprawdzi zgloszone przez Ciebie informacje i podejmie odpowiednie dzialania w oparciu o nasz Kodeks postepowania.
+ErrorClientTimeout	Rozlaczyles sie z serwerem. Moze to byc spowodowane problemami z serwerem, problemami z siecia lub problemami z urzadzeniem. Sprawdz sile swojej sieci. \n \n Jesli zdarza sie to czesto, Twoje urzadzenie moze byc za stare lub nie spelnia minimalnych wymagan technicznych. Sprobuj zagrac na innym urzadzeniu.
+ErrorClientTimeoutConsole	Rozlaczyles sie z serwerem. Moze to byc spowodowane problemami z serwerem lub problemami z siecia. Sprawdz sile swojej sieci.
+	
+Cosmetic.hat_NewYear2024	Nowy Rok 2024
+	
+Cosmetic.nameplate_Celeste	W góre i dalej
+Cosmetic.nameplate_flyingStrawberry	Zlap mnie szybko
+Cosmetic.hat_madeline	Wlosy Madeline
+Cosmetic.hat_badeline	Wlosy Badeline'a
+Cosmetic.visor_theobeard	Broda Theo
+Cosmetic.hat_theohair	Wlosy Theo
+Cosmetic.hat_bird	Birb
+Cosmetic.skin_Theoskin	Sprzet Theo
+Cosmetic.skin_MadelineSkinskin	Sprzet Madeline
+Cosmetic.skin_BadelineSkinskin	Kurtka Badeline'a
+Cosmetic.pet_Strawb	Latajaca truskawka
+Cosmetic.pet_napstamate	Napstamate
+Cosmetic.hat_undyne	Kucyk Sprawiedliwosci
+Cosmetic.hat_floweyGood	Twoj najlepszy przyjaciel
+Cosmetic.hat_floweyBad	Twoj najgorszy koszmar
+Cosmetic.hat_spear	Wlocznia Sprawiedliwosci
+Cosmetic.hat_boneUndertale	Kosciotrupa
+Cosmetic.hat_duck	Ptak niosacy zaloge
+Cosmetic.nameplate_flowers	Pewnego razu
+Cosmetic.nameplate_fight	Bedziesz sie dobrze bawic
+Cosmetic.skin_Undyneskin	Swobodny stroj Sprawiedliwosci
+Cosmetic.skin_Sanskin	Bluza z kapturem jakiegos faceta
+Cosmetic.skin_Papyrusskin	Fajny szkielet95
+Cosmetic.nameplate_battlefield	Zrobmy bojke
+Cosmetic.nameplate_hominid	ZASTRZELIC!
+Cosmetic.hat_castleCrasher	Helm Crashera
+Cosmetic.hat_hattyHattington	Kapelusz Hatty Hattington
+Cosmetic.hat_alienHominid	Anteny Obcych
+Cosmetic.hat_king	Kingleya Krowna
+Cosmetic.visor_hattyHattington	Pyszne lzy Hatty'ego
+Cosmetic.visor_king	Godnosc Kingleya
+Cosmetic.visor_alienHominid	Ugryzienie obcego
+Cosmetic.pet_Rammy	Rammy
+Cosmetic.skin_KingSkinskin	Szaty Kingleya
+Cosmetic.skin_HattySkinskin	Zachwycajacy garnitur Hatty
+Cosmetic.skin_CrusaderSkinskin	Zbroja Crashera
+Cosmetic.nameplate_hourglass	Nie ma czasu do stracenia
+Cosmetic.nameplate_shadows	Twoja umowa wygasla
+Cosmetic.hat_hatkid	Czapka dziecieca
+Cosmetic.hat_conductor	Czapka dyrygenta
+Cosmetic.hat_mustachegirl	Kaptur dla dziewczynki z wasami
+Cosmetic.hat_bowkid	Luk Dzieciecy luk
+Cosmetic.skin_HatKidSkinskin	Przyladek Dzieciecy
+Cosmetic.skin_MoustacheKidSkinskin	Szaty dla dziewczynek z wasami
+Cosmetic.skin_Conductorskin	Mundur konduktora
+Cosmetic.skin_BowKidskin	Sukienka dziecieca z kokardka
+Cosmetic.pet_Crow	Szalony Kruk
+Cosmetic.visor_mustachegirl	Wasy Wasy dziewczyny
+Cosmetic.nameplate_torch	Rozswietl noc
+Cosmetic.nameplate_dungeonFloor	Tancz az do upadku (Martwy)
+Cosmetic.hat_shopkeeper	Kapelusz Fryderyka
+Cosmetic.hat_cadence	Bandana Cadence
+Cosmetic.hat_nocturna	Kucyk Nocturny
+Cosmetic.hat_skull	W pewnym sensie ich znalem
+Cosmetic.skin_FrederickSkinskin	Stroj Fryderyka
+Cosmetic.skin_CadenceSkinskin	Tabbard Cadence
+Cosmetic.skin_Nocturnaskin	Skrzydla Nocturny
+Cosmetic.visor_shopkeeper	Brodka Fryderyka
+Cosmetic.pet_DancingSkeletonPet	Wytrzasarka do kosci
+Cosmetic.nameplate_honk	TRABIC
+Cosmetic.nameplate_knife	Pokój nigdy nie byl opcja
+Cosmetic.pet_GoosePet	Ges
+Cosmetic.hat_bell	Zloty Dzwon
+Cosmetic.hat_goosefloaty	Bez tytulu Plywajaca ges
+Cosmetic.hat_gardener	Czapka Ogrodnika
+Cosmetic.visor_goose	Gesi Dziob
+Cosmetic.visor_gardenernose	Nos ogrodnika
+Cosmetic.visor_wimpglasses	Okulary Wimpa
+Cosmetic.skin_GardenerSkin1skin	Sprzet ogrodnika
+Cosmetic.skin_Wimpskin	Szafa Wimpa
+Cosmetic.hat_shiitakeHat	X Zaznacza miejsce
+Cosmetic.hat_mushmuffsHat	Lo-Fi Fungle Beats
+Cosmetic.hat_shrapnelHat	Niech podloga uderzy w cialo
+Cosmetic.visor_mushroomeyesVisor	Spore-o-Wizja
+Cosmetic.visor_animesunglassesVisor	Wygladajacy ostro
+Cosmetic.visor_starsunglassesmintVisor	Starry-Eyed - Mieta
+Cosmetic.visor_heartsunglassesgoldVisor	Milo Cie widziec - Zolty
+Cosmetic.nameplate_binocularsNameplate	Fungle Patrol
+Cosmetic.nameplate_DeadSunsetNameplate	Na koniec (dnia)
+Cosmetic.skin_Skins14_5skin	Gotowy 2 Fungle
+	
+Cosmetic.hat_lny_soupSpoon	Dobra zupa
+Cosmetic.hat_lny_lantern	Oswietl Droge
+Cosmetic.hat_lny_dancerHead	Przod linii
+Cosmetic.hat_lny_dancerBody	Utknalem z Toba w srodku
+Cosmetic.hat_lny_dancerTail	Podnoszenie tylu
+Cosmetic.nameplate_lny_monkey	Rok Malpy
+Cosmetic.nameplate_lny_tiger	Rok Tygrysa
+Cosmetic.nameplate_lny_horse	Rok Konia
+Cosmetic.nameplate_lny_goat	Rok Kozla
+Cosmetic.nameplate_lny_rooster	Rok Koguta
+Cosmetic.nameplate_lny_snake	Rok Weza
+Cosmetic.nameplate_lny_dragon	Rok Smoka
+Cosmetic.nameplate_lny_boar	Rok Dzika
+Cosmetic.nameplate_lny_dog	Rok Psa
+Cosmetic.nameplate_lny_rabbit	Rok Krolika
+Cosmetic.nameplate_lny_ox	Rok Wolu
+Cosmetic.nameplate_lny_cat	Rok Kota
+Cosmetic.nameplate_lny_rat	Rok Szczura
+Cosmetic.nameplate_lny_lanterns	Wszystkie Swiatla
+Cosmetic.nameplate_lny_incense	Calkiem wkurzony
+Cosmetic.skin_lny_dragonDancer	Tancz, smoku, tancz
+Cosmetic.nameplate_lny_beanDragon	Legenda o Fasolowym Smoku
+Cosmetic.nameplate_lny_clouds	Dobrobytne wibracje
+Cosmetic.nameplate_lny_redPackets	Spraw, zeby padal deszcz
+	
+Cosmetic.pet_lny_dragon	Spustoszenie Skeld
+Cosmetic.hat_lny_ox	Z glowa byka
+Cosmetic.hat_lny_dog	Szczekanie zlego drzewa
+Cosmetic.hat_lny_horse	Nie bedziesz moim sasiadem
+Cosmetic.hat_lny_pig	Bzdury
+Cosmetic.hat_lny_rat	Skrzypiaco czysto
+Cosmetic.hat_lny_cat	Jak Nyah?
+Cosmetic.hat_lny_monkey	Jestem caly w uszach
+Cosmetic.hat_lny_rooster	Gorace Skrzydlo
+Cosmetic.hat_lny_goat	G.O.A.T.
+Cosmetic.hat_lny_dragon	Nie ma potrzeby wyciagania wnioskow
+Cosmetic.hat_lny_tiger	Ucho Tygrysa
+Cosmetic.hat_lny_rabbit	18 Marchewkowe zloto
+Cosmetic.visor_lny_rat	Kto Kroi Ser
+Cosmetic.visor_lny_snake	Sssssss
+Cosmetic.visor_lny_pig	Ham Radio
+Cosmetic.visor_lny_tiger	Idz, zlap ich, Tygrysie
+Cosmetic.visor_lny_dragon	Ale co by bylo, gdyby smoki, wyobrazcie sobie
+Cosmetic.nameplate_lny_goldCrewmate	Dobre losy
+Cosmetic.nameplate_lny_goldImpostor	Zlote nieszczescia
+	
+AprilFoolsModeToggle	Tryb prima aprilis (ograniczona ilosc kosmetykow)
+ErrorAuthNonceFailure	"Sabotaz! Serwery Among Us napotkaly problem podczas uwierzytelniania Cie. Sprobuj ponownie. \n \n Jesli problem bedzie sie powtarzal, wyslij nam zgloszenie do pomocy technicznej <link=""https://innersloth.zendesk.com/hc/en-us/requests/new""></link>."
+	
+Cosmetic.nameplate_crewmatesBlue	Funky Crew - niebieski
+Cosmetic.nameplate_crewmatesRed	Funky Crew - czerwony
+Cosmetic.nameplate_horseHeaven	Juz sie nie krecimy
+Cosmetic.nameplate_horsemateField	Pastwisko Premier
+Cosmetic.hat_fluffyHat	Wygodny klaunin
+Cosmetic.hat_topHatMinimate	Mini Dappermate
+Cosmetic.hat_triplePartyHat	Trojka to impreza
+Cosmetic.visor_happyMouthNote	Dobrze sie bawie
+Cosmetic.visor_henry	Henryk Smugmin
+Cosmetic.visor_thatFace	CZESC
+	
+Cosmetic.hat_bb1_bucketHatBee	To sie nazywa moda - pszczola
+Cosmetic.hat_bb1_bucketHatBlack	To sie nazywa moda - czern
+Cosmetic.hat_bb1_bucketHatCamo	To sie nazywa moda - Camo
+Cosmetic.hat_bb1_bucketHatFlowers	To sie nazywa moda - kwiatowa
+Cosmetic.hat_bb1_bucketHatWhite	To sie nazywa moda - khaki
+Cosmetic.hat_bb1_bunnyBlack	Sezon na kroliki - czarny
+Cosmetic.hat_bb1_sunHatGreen	Nadchodza sloneczne dni - Mieta
+Cosmetic.hat_bb1_sunHatYellow	Nadchodza sloneczne dni - zolty
+Cosmetic.hat_bb1_lilShroomRed	Tylko maly grzybek - czerwony
+Cosmetic.hat_bb1_lilShroomBlue	Tylko maly grzybek - niebieski
+Cosmetic.hat_bb1_lilShroomGlowing	Tylko maly grzybek - blask
+Cosmetic.skin_bb1_rainbowTube	Nie umiem plywac - tecza
+Cosmetic.skin_bb1_fungleDress	Kwitnienie
+Cosmetic.nameplate_bb1_disco	Wreszcie...piatek
+Cosmetic.nameplate_bb1_hackerman	Wejscie do komputera glownego
+Cosmetic.nameplate_bb1_ram	Powazne RAMifikacje
+Cosmetic.nameplate_bb1_rave	Zachwycajaca recenzja
+Cosmetic.nameplate_bb1_zen	Wszystko w porzadku Zen!
+	
+ViewLabel	Zobacz
+ViewingLabel	Wyswietlanie ustawien gry...
+RoomCodeLabel	Kod pokoju
+RoomCodeCopied	Kod pokoju skopiowany!
+RoomSettingsLabel	Ustawienia pokoju
+ModeLabel	Wstepnie ustawione
+PrivacyLabel	Prywatnosc
+CapacityLabel	Pojemnosc
+GameSettingsLabel	Ustawienia gry
+RoleSettingsLabel	Ustawienia roli
+GamePresetsLabel	Ustawienia nadpisow
+GamePresetsDescription	Zastosuj zalecane ustawienia dla swojego lobby gry.
+GamePresetsPopupTitle	Uwaga!
+GamePresetsPopupText	Zmiany dokonane w ustawieniach gry zostana nadpisane przez wybrane ustawienie wstepne!
+GamePresetsPopupContinue	Kontynuuj mimo to
+GamePresetsPopupBack	Wracac
+StandardRulesPresetDescription	Ustawienie wstepne dla zrownowazonych ustawien gry i braku rol.
+RolesRulesPresetDescription	Zalecane ustawienia lobby z rolami.
+StandardRulesPresetDescriptionHideAndSeek	Gotowe ustawienie idealnych ustawien Hide n Seek przy wylaczonym widzeniu w swietle latarki.
+FlashlightRulesPresetDescription	Ustawienie wstepne dla Zalogantów, ktorzy widza w swietle latarki, wraz ze zrownowazonymi ustawieniami gry.
+GameSettingsDescription	Edytuj indywidualne ustawienia swojego lobby gier.
+RoleSettingsDescription	Edytuj ustawienia rol w lobby gier.
+GameModeStandard	Podstawowe ustawienia
+GameModeStandardRoles	Mnóstwo rol
+GameModeFlashlight	Latarki
+GameModeCustom	Zwyczajny
+GameModeStandardSeek	Ciemno
+ImpostorsCategory	Oszusci
+RolesCategory	Role
+MeetingsCategory	Spotkania
+PlayersCategory	Zaloganci
+TasksCategory	Zadania
+InfoLabel	Informacje
+RoleQuotaLabel	Kwoty rol
+OverviewCategory	Przeglad
+LobbyChangeSettingNotification	{0} ustawione na {1}.
+LobbyChangeSettingNotificationRole	{0} ustawione na {1}, szansa: {2}.
+CrewmateRolesHeader	Role Zalogantów
+ImpostorRolesHeader	Role Oszustów
+LocalLobbyLabel	Lokalne lobby
+NumberRoleHeader	# roli
+ChanceRoleHeader	% Szansa
+WaitingForPlayers	Oczekiwanie na graczy
+FinalHideCategory	Ostateczna kryjowka
+	
+QCLobbyRoleNoisemakers	Halasowcy?
+QCLobbyRoleTrackers	Lokalizatorzy?
+QCLobbyRolePhantoms	Upiory?
+QCSelfWasTracking	Sledzilem {0}
+QCSelfGoingToNoisemaker	Szedlem do Halasownika
+QCSelfSawRoleInLocation	Widzialem {0} w {1}
+	
+NoisemakerRole	Halasownik
+NoisemakerBlurb	Wysylasz powiadomienie w przypadku smierci
+NoisemakerBlurbMed	Powiadom wszystkich Zalogantów w swojej lokalizacji, gdy zostana zabici.
+NoisemakerBlurbLong	Halasownik nie jest zwyczajna rola Zaloganta. Nie maja mozliwosci wykorzystania takich rol jak wszystkie inne. Zamiast tego automatycznie wysylaja ostrzezenie, gdy zostana zabici przez Oszusta. Alarm z latwoscia wprawia Oszusta w panike. Zobacz, jak inni Zaloganci pedza na miejsce zbrodni, aby zlapac zabojce i pomscic twoja smierc!
+NoisemakerImpostorAlert	Oszusci ostrzegaja
+NoisemakerAlertDuration	Czas trwania alertu
+PhantomAbility	Znikac
+PhantomAbilityUndo	Pojawic sie
+PhantomRole	Upiór
+PhantomBlurb	Stan sie niewidzialny
+PhantomBlurbMed	Stan sie niewidzialny, aby sie przekrasc lub uciec przed zabiciem.
+PhantomBlurbLong	Upiór moze stac sie niewidzialny, aby podkrasc sie do Zaloganta lub opuscic miejsce przestepstwa, nie dajac sie zlapac. Nie moga zabijac, bedac niewidzialnymi, ale nadal moga korzystac z drabin i tyrolek. Stanie sie niewidzialnym i odwrotnie tworzy duza chmure dymu, wiec upewnij sie, ze w okolicy nie ma zadnych Zalogantów! Niewidzialnosc rowniez nie trwa wiecznie, wiec upewnij sie, ze uzywasz umiejetnosci w odpowiednim czasie.
+PhantomCooldown	Czas odnowienia znikania
+PhantomDuration	Czas trwania znikniecia
+TrackerRole	Lokalizator
+TrackerAbility	Sciezka
+TrackerAbilityUndo	Niesledzone
+TrackerBlurb	Sledz Zaloganta za pomoca swojej mapy
+TrackerBlurbMed	Umiesc modul sledzacy na czlonku zalogi, aby obserwowac \n jego ruchy na mapie.
+TrackerBlurbLong	Lokalizator moze zobaczyc pozycje Zaloganta na swojej minimapie. Najpierw musza znalezc sie obok innego Zaloganta, aby podlozyc urzadzenie sledzace. Uwazaj, aby nie wygladac zbyt podejrzanie, zblizajac sie do drugiego Zaloganta. Sledzenie trwa tylko kilka sekund, wiec pamietaj o ostroznym wyborze celu. Nie daj sie tez zlapac na wpatrywaniu sie zbyt dlugo w minimape, bo to naraza cie na ataki Oszustów!
+TrackerCooldown	Sledzenie czasu odnowienia
+TrackerDuration	Czas sledzenia
+TrackerDelay	Opoznienie sledzenia
+RolesHelp_Noisemaker_01	Halasownik nie jest zwyczajna rola Zaloganta. Nie maja mozliwosci wykorzystania takich rol jak wszystkie inne. Zamiast tego automatycznie wysylaja ostrzezenie, gdy zostana zabici przez Oszusta.
+RolesHelp_Noisemaker_02	Alarm z latwoscia wprawia Oszusta w panike. Zobacz, jak inni Zaloganci pedza na miejsce zbrodni, aby zlapac zabojce i pomscic twoja smierc!
+RolesHelp_Tracker_01	Lokalizator moze zobaczyc pozycje Zaloganta na swojej minimapie. Najpierw musza znalezc sie obok innego Zaloganta, aby podlozyc urzadzenie sledzace. Uwazaj, aby nie wygladac zbyt podejrzanie, zblizajac sie do drugiego Zaloganta.
+RolesHelp_Tracker_02	Sledzenie trwa tylko kilka sekund, wiec pamietaj o ostroznym wyborze celu. Nie daj sie tez zlapac na wpatrywaniu sie zbyt dlugo w minimape, bo to naraza cie na ataki Oszustów!
+RolesHelp_Phantom_01	Upiór moze stac sie niewidzialny, aby podkrasc sie do Zaloganta lub opuscic miejsce przestepstwa, nie dajac sie zlapac. Nie moga zabijac, bedac niewidzialnymi, ale nadal moga korzystac z drabin i tyrolek.
+RolesHelp_Phantom_02	Stanie sie niewidzialnym i odwrotnie tworzy duza chmure dymu, wiec upewnij sie, ze w okolicy nie ma zadnych Zalogantów! Niewidzialnosc rowniez nie trwa wiecznie, wiec upewnij sie, ze uzywasz umiejetnosci w odpowiednim czasie.
+	
+HostYouLabel	(Ty!)
+HostNounLabel	Gospodarz:
+RoleSettingsAll	WSZYSTKO
+	
+QCCoreSettings	Uzyc gotowych ustawien podstawowych?
+QCRolesGalore	Uzyj gotowego ustawienia Roles Galore?
+QCPitchDark	Uzyj ustawienia wstepnego Pitch Dark?
+QCFlashlight	Uzyc gotowych ustawien latarek?
+QCPleaseWait	Prosze poczekac na rozpoczecie
+QCWaitMinute	Poczekaj minute, aby rozpoczac
+QCLobbyClosing	Hol zostanie wkrotce zamkniety
+QCChangeCosmetics	Musze zmienic kosmetyki
+QCWaitingPlayers	Czekam na wiecej graczy...
+QCLetsWaitPlayers	Poczekamy na wiecej graczy?
+	
+Cosmetic.hat_nott	Kaptur Notta
+Cosmetic.hat_chetney	Opaska Chetneya
+Cosmetic.hat_jester	Rogi blazna
+Cosmetic.hat_laudna	Wlosy Laudny
+Cosmetic.hat_molly	Rogi Mollymauka
+Cosmetic.hat_artagan	Wlosy Artagana
+Cosmetic.hat_fearne	Wlosy Fearne'a
+Cosmetic.hat_vax	Wlosy Vaxa
+Cosmetic.hat_fcg	Noggin z FCG
+Cosmetic.hat_sprinkle	"Posypka jest ""w porzadku"""
+Cosmetic.hat_orthax	Manifestacja Orthaxu
+Cosmetic.hat_scanlan	Reka Scanlana
+Cosmetic.nameplate_eyes	Dziewiec oczu Luciena
+Cosmetic.nameplate_cupcake	Pyl Pysznosci
+Cosmetic.nameplate_moons	Ksiezyce nad Exandria
+Cosmetic.nameplate_tea	Herbata z Kaduceuszem
+Cosmetic.pet_Pate	Leb
+Cosmetic.pet_Mister	Pan
+Cosmetic.skin_Nott	Plaszcz Notta
+Cosmetic.skin_Chetney	Dres Chetneya
+Cosmetic.skin_Jester	Sukienka blazna
+Cosmetic.skin_Laudna	Sukienka Laudny
+Cosmetic.skin_Molly	Stroj Mollymauka
+Cosmetic.skin_artagan	Plaszcz Artagana
+Cosmetic.skin_Fearne	Sukienka Fearne'a
+Cosmetic.skin_Vax	Zbroja Vaxa
+Cosmetic.visor_nott	Maska Notta
+Cosmetic.visor_chetney	Brwi Chetneya
+Cosmetic.visor_artagan	Niesamowite brwi Artagana
+	
+GuardianNewPermissionUpdate	Poczawszy od wersji gry {0}, ze wzgledu na wymagania okreslone przez nowe przepisy dotyczace bezpieczenstwa dzieci, wszystkie Konta Dzieci wymagaja zgody rodzica lub opiekuna na pelny dostep do Among Us. Nie mialo to wplywu na Twoje dane i przedmioty gry, ale Twoje konto musi zostac sprawdzone, zanim bedziesz mogl w pelni uzyskac do niego dostep. \n \n Mozesz kontynuowac gre na koncie z tymczasowymi ograniczeniami, dopoki Twoj rodzic lub opiekun nie wyrazi na to zgody. Jesli do Twojego konta jest juz przypisany adres e-mail rodzica lub opiekuna, pojawi sie on ponizej.
+	
+Cosmetic.skin_Edgeworth	Garnitur Milesa Edgewortha
+Cosmetic.hat_Edgeworth	Czapka Milesa Edgewortha
+	
+Cosmetic.hat_paws_panda	Oszolomiony
+Cosmetic.hat_paws_spaceDog	Zwyciezca
+Cosmetic.hat_paws_fish	Mam ugryzienie na linii
+Cosmetic.hat_paws_raccoon	Chylkiem
+Cosmetic.hat_paws_turtle	Shell w szoku
+Cosmetic.hat_paws_foxGrey	Taniec Foxtrota - szary
+Cosmetic.hat_paws_antlers	Totalna rakieta
+Cosmetic.hat_paws_opossum	Bagienny kot
+Cosmetic.nameplate_paws_fur	Wsciekle przypomnienie
+Cosmetic.nameplate_paws_jaguar	Zostalem zauwazony
+Cosmetic.nameplate_paws_feathers	Stado Razem
+Cosmetic.nameplate_paws_scales	Skalowanie scian
+Cosmetic.skin_paws_opossum	Nurek smieciowy
+Cosmetic.skin_paws_parrot	Kombinezon lotniczy
+Cosmetic.skin_paws_raccoon	Lil Rascal
+Cosmetic.skin_paws_foxGrey	Zestaw i Caboodle - szary
+Cosmetic.visor_paws_sacabambaspis	Opadanie szczeki
+Cosmetic.visor_paws_parrotBeak	Wydajnosc dzioba
+Cosmetic.visor_paws_bone	Apetyt na kosci
+Cosmetic.visor_paws_carrot	Lepiej Cie widziec
+Cosmetic.visor_paws_raccoon	Bandyta ze smietnika
+Cosmetic.hat_claws_spaceDog	Pies na nim
+Cosmetic.hat_claws_frog	Krzyczal
+Cosmetic.hat_claws_moose	Szybki i Los
+Cosmetic.hat_claws_dragonRed	Co za smok - czerwony
+Cosmetic.hat_claws_bullHorns	Niesamowity byk
+Cosmetic.hat_claws_foxOrange	Taniec Foxtrota - Pomaranczowy
+Cosmetic.hat_claws_squid	Kalmary Pro Quo
+Cosmetic.hat_claws_kuduHorns	Kudu, trzymaj to cicho, prosze?
+Cosmetic.hat_claws_buffaloHorns	Bawol Bawol Bawol
+Cosmetic.hat_claws_hippo	Hipokrytyk
+Cosmetic.nameplate_claws_spaceCat	Zespol Kosmiczny Kot
+Cosmetic.nameplate_claws_spaceDog	Zespol Kosmiczny Pies
+Cosmetic.nameplate_claws_tigerPrint	Jestes wspanialy
+Cosmetic.nameplate_claws_lilypad	Lily wiosluje
+Cosmetic.pet_claws_spaceCat	Kosmiczny kot
+Cosmetic.skin_claws_stripes	Straszna symetria
+Cosmetic.skin_claws_squid	Glowonogow
+Cosmetic.skin_claws_dragonRed	Kropla Smoka - czerwona
+Cosmetic.skin_claws_frogSuit	Wskocz do tego
+Cosmetic.skin_claws_hoofed	Odbijam to
+Cosmetic.skin_claws_foxOrange	Zestaw i Caboodle - Pomaranczowy
+Cosmetic.visor_claws_knife	Pozwol mi zobaczyc, co masz
+Cosmetic.visor_claws_smallMuzzle	Wiecej szczekania niz gryzienia
+Cosmetic.visor_claws_whiskers	Miauczenie kota
+Cosmetic.visor_claws_bullRing	Martwy Dzwonek
+	
+Cosmetic.hat_NewYear2025	Nowy Rok 2025
+	
+Cosmetic.visor_slothMask	Dwucyfrowe lenistwo
+	
+LoadingBarGameStart	Ladowanie gry...
+LoadingBarGameStartWaitingPlayers	Czekam na innych graczy...
+	
+ServerLabel	Region
+JoinLobby	Dolacz do gry
+ChatLabel	Czat
+NoneLowercaseLabel	nic
+ToolTipDefault	Dostosuj swoje lobby, korzystajac z ponizszych ustawien.
+ToolTipClassic	Istnieja Oszusci, ktorzy wcielaja sie w Zalogantów! \n Znajdz podejrzane osoby i odrzuc je.
+ToolTipHide	Najlepsza gra w kotka i myszke. \n Nie daj sie zlapac Poszukiwaczowi!
+ToolTipCapacity	Maksymalna liczba graczy, ktorzy moga dolaczyc do lobby.
+ToolTipServer	Region serwera, w ktorym utworzona zostanie gra.
+ToolTipCrossplay	Gracze na dowolnej platformie moga dolaczyc do lobby.
+ToolTipNoCrossplay	Tylko gracze na tej samej platformie, do ktorej Ty, moga dolaczyc.
+ToolTipLanguage	Jezyk uzywany w dyskusjach w grze.
+ToolTipSkeld	Skeld: sredniej wielkosci statek z wieloma pokojami \n i korytarzami. Swietne do nauki lin.
+ToolTipMIRA	Siedziba MIRA: mala mapa z wieloma dlugimi korytarzami \n i w pelni podlaczonym systemem wentylacyjnym.
+ToolTipPolus	Polus: ta placowka planetarna to sredniej wielkosci mapa \n przedstawiajaca obszary wewnetrzne i zewnetrzne.
+ToolTipAirship	Sterowiec: duza mapa z mnostwem roznych pomieszczen, w ktorych mozna ukryc \n lub zostac osaczonym przez Oszusta.
+ToolTipFungle	The Fungle: duza wyspa ze sloneczna plaza, tajemnicza dzungla \n i wzniesionymi wyzynami.
+ConfirmSettings	Potwierdz ustawienia
+ConfirmSettingsTooltip	Tworzysz lobby z nastepujacymi ustawieniami:
+EnterCodeElipsis	Wpisz kod...
+ToolTipChatTab	Dostosuj ustawienia okna czatu w grze.
+DropshipsLabel	Dropshipping w Internecie
+FiltersActive	filtry aktywne
+FiltersActiveAlt	Filtry {0} aktywne
+ClearFilters	Wyczysc filtry
+MoreLabel	Wiecej...
+HostNounEmpty	Host
+FilterLow	Niski
+FilterMed	Sredni
+FilterHigh	Wysoki
+FilterVeryHigh	Bardzo wysoki
+FilterLong	Dlugi
+FilterNone	Nic
+RefreshLabel	Odswiez
+JoinGameLabel	Dolacz do gry
+FilterClearText	Czy na pewno chcesz wyczyscic wszystkie wybrane filtry?
+MatchesFoundLabel	Znaleziono dopasowania!
+MatchesFoundLabelAlt	Znaleziono {0} dopasowan!
+FilterGameTooltip	Filtruj wedlug trybu gry.
+FilterMapTooltip	Filtruj wedlug jednej lub wiekszej liczby map.
+FilterImpostorTooltip	Filtruj wedlug liczby Oszustów.
+FilterRoleTooltip	Filtruj wedlug tego, czy role sa dodawane do lobby, czy nie.
+FilterSpeedTooltip	Filtruj wedlug predkosci ruchu postaci.
+FilterKillCDTooltip	Czas, przez jaki Oszust musi czekac, zanim ponownie zabije.
+FilterVotingTooltip	Jak dlugo gracze musza glosowac podczas spotkan.
+FilterVisualTaskTooltip	Gdy opcja jest wlaczona, wszyscy gracze moga zobaczyc, kiedy okreslone zadania sa wykonywane.
+FilterAnonVotesTooltip	Gdy opcja jest wlaczona, spotkania nie pokazuja, kto na kogo glosowal.
+FilterConfirmEjectTooltip	Po wlaczeniu okazuje sie, czy wyrzucony Zalogant jest Oszustem.
+FilterCrossplayTooltip	Wyswietlaj lobby na wszystkich platformach lub tylko ze swojej platformy.
+FilterDefaultTooltip	Zawez wyszukiwanie za pomoca ponizszych filtrow.
+FilterFlashlightTooltip	Gdy jest wlaczone, gracze maja swiatlo, ktore mozna skierowac w roznych kierunkach.
+FilterHidingTimeTooltip	Dlugosc pierwszej fazy Hide n Seek.
+FilterFinalTimeTooltip	Dlugosc ostatniej fazy Hide n Seek.
+FilterMaxVentTooltip	Ile razy Zaloganci moga sie odpowietrzyc.
+FilterBeginner	Poczatkujacy
+FilterIntermediate	Mediator
+FilterExpert	Ekspert
+FilterTag	Etykietka
+FilterTagTooltip	Filtruj wedlug tagu lobby.
+TooltipTag	Dodaj tag, ktory bedzie atrakcyjny dla graczy o okreslonym poziomie umiejetnosci.
+SelectedLabel	WYBRANY:
+TooltipSpeedInfo	<b>Niski:</b>0,5-0,75x	<b>High:</b> 1.75-2.25x\n<b>Med:</b> 1.0-1.5x	<b>V. High:</b> 2.5-3.0x
+TooltipKillCDInfo	<b>Niski:</b>10-20 s	<b>High:</b> 37.5-47.5s\n<b>Med:</b> 22.5-35s	<b>V. High:</b> 50-60s
+TooltipVotingInfo	<b>Niski:</b>0-60 s	<b>High:</b> 150-210s\n<b>Med:</b> 75-135s	<b>V. High:</b> 225-300s
+TooptipHidingTimeInfo	<b>Niski:</b>160-180s	<b>High:</b> 260-300s\n<b>Med:</b> 200-240s	
+TooltipFinalTimeInfo	<b>Niski:</b>30-45 s	<b>High:</b> 75-95s\n<b>Med:</b> 50-70s	<b>V. High:</b> 100-120s
+FilterNoMaps	Nie wybrano zadnych map.
+	
+Cosmetic.hat_kamurocho_ichiban	Wlosy Ichibana Kasugi
+Cosmetic.hat_kamurocho_ono	Kapelusz Ono Michio
+Cosmetic.hat_kamurocho_cinderella	24-godzinna bandana Kopciuszka
+Cosmetic.hat_kamurocho_helmet	Kask budowlany MAJIMA
+Cosmetic.hat_kamurocho_majima	Wlosy Goro Majimy
+Cosmetic.hat_kamurocho_pirate	Styl Majima Seadog - Kapelusz
+Cosmetic.hat_kamurocho_kazuma	Wlosy Kazumy Kiryu
+Cosmetic.nameplate_kamurocho_dragon	Smok Dojimy
+Cosmetic.nameplate_kamurocho_hero	Bohater Jokohamy
+Cosmetic.nameplate_kamurocho_shimano	Wsciekly Pies Shimano
+Cosmetic.nameplate_kamurocho_welcome	Kamurocho
+Cosmetic.nameplate_kamurocho_neon	Sotenbori
+Cosmetic.nameplate_kamurocho_nights	Noce w Jokohamie
+Cosmetic.pet_kamurocho_nancy	Nancy
+Cosmetic.pet_kamurocho_car	Obwod kieszonkowy
+Cosmetic.skin_kamurocho_tropical	Hawajska koszula Ichibana Kasugi
+Cosmetic.skin_kamurocho_cinderella	Stroj Kopciuszka 24 godziny na dobe
+Cosmetic.skin_kamurocho_majima	Kurtka Goro Majimy
+Cosmetic.skin_kamurocho_ichiban	Kostium Ichibana Kasugi
+Cosmetic.skin_kamurocho_kazuma	Garnitur Kazumy Kiryu
+Cosmetic.skin_kamurocho_saejima	Kurtka Taigi Saejimy
+Cosmetic.skin_kamurocho_zhao	Kurtka Tianyou Zhao
+Cosmetic.skin_kamurocho_pirate	Styl Majima Seadog - Plaszcz
+Cosmetic.skin_kamurocho_akiyama	Kurtka Shuna Akiyamy
+Cosmetic.visor_kamurocho_eyepatch	Przepaska na oko Goro Majimy
+Cosmetic.visor_kamurocho_glasses	Okulary Tianyou Zhao
+	
+MaxFilters	Aktywne maksymalne filtry
+	
+Cosmetic.hat_racing_fungle	Zespol Fungle - Kask
+Cosmetic.skin_racing_fungle	Zespol Fungle - garnitur
+Cosmetic.hat_racing_skeld	Zespol Skeld - Kask
+Cosmetic.skin_racing_skeld	Zespol Skeld - garnitur
+Cosmetic.hat_racing_mira	Zespol Mira - Kask
+Cosmetic.skin_racing_mira	Zespol Mira - garnitur
+Cosmetic.hat_racing_polus	Zespol Polus - Kask
+Cosmetic.skin_racing_polus	Zespol Polus - garnitur
+Cosmetic.hat_racing_airship	Sterowiec zespolu - helm
+Cosmetic.skin_racing_airship	Sterowiec zespolu - garnitur
+Cosmetic.hat_racing_bald	Teraz jestes lysy
+Cosmetic.skin_racing_jim	Jim Gasoline
+Cosmetic.visor_racing_goggles	Gogle wyscigowe
+Cosmetic.pet_racing_beanCar	Samochod Fasolowy
+Cosmetic.nameplate_racing_beanCar	Mit, Legenda
+	
+Cosmetic.nameplate_bsb2_notes	Uwaga dla siebie
+Cosmetic.nameplate_bsb2_error	BLAD BLAD
+Cosmetic.nameplate_bsb2_frame	Zostalem wrobiony!
+Cosmetic.nameplate_bsb2_breach	To male naruszenie
+Cosmetic.skin_bsb2_pompous	Pompatyczny kroj
+Cosmetic.skin_bsb2_powdered	Bella Balu
+Cosmetic.hat_bsb2_watermelon	Wszystko o rownowadze - Arbuz
+Cosmetic.hat_bsb2_beretBlack	Moj Beret albo Autostrada - Czarny
+Cosmetic.hat_bsb2_beretBlue	Moj Beret albo Autostrada - Niebieski
+Cosmetic.hat_bsb2_beretPink	Moj Beret albo Autostrada - Rozowy
+Cosmetic.visor_bsb2_noteSad	Uwaga 2 Jazn - Smutny
+Cosmetic.visor_bsb2_noteSmile	Uwaga 2 Self - Szczesliwy
+Cosmetic.visor_bsb2_bandage	Mam Boo Boo
+Cosmetic.visor_bsb2_starGlassesPurple	Gwiazdziste Oczy - Fioletowy
+Cosmetic.visor_bsb2_heartGlassesRed	Milo Cie widziec - Magenta
+Cosmetic.skin_bsb2_scarfYellowGreen	Przytulny szalik - zolto-zielony
+Cosmetic.skin_bsb2_scarfSepia	Przytulny szalik - Sepia
+Cosmetic.hat_bsb2_bowRed	I masz moja kokardke - czerwona
+Cosmetic.hat_bsb2_bowPink	I masz moja kokardke - rozowa
+	
+Cosmetic.hat_bday_cake	Zaschniety
+	
+XboxCommsMultiplayerError	Twoje konto nie ma uprawnien dostepu do funkcji sieciowych gry.
+XboxCommsUGError	Ustawienia zawartosci generowanej przez uzytkownikow na Twoim koncie blokuja dostep do funkcji sieciowych gry.
+XboxCommsCreateGameError	Ustawienia komunikacji na Twoim koncie blokuja mozliwosc tworzenia gier online.
+XboxCommsSearchError	Ustawienia komunikacji na Twoim koncie blokuja Ci mozliwosc wyszukiwania gier online.
+XboxCommsJoinError	Ustawienia komunikacji na Twoim koncie blokuja Ci mozliwosc dolaczenia do gier online.
+	
+DetectiveRole	Detektyw
+DetectiveAbility	Przesluchaj
+DetectiveAbilityAlt	Przesluchaj
+DetectiveAbilityNotes	Notatki
+DetectiveBlurb	Zbierz informacje. Rozwiazuj morderstwa.
+DetectiveBlurbMed	Dodaj informacje do Notatek. \n Przesluchaj Zalogantów.
+	
+DetectiveNotesEmpty	Gdy tylko dojdzie do morderstwa, moge rozpoczac sledztwo...
+DetectiveNearLocation	W poblizu {0}
+DetectiveNotesKiller	{0}
+RolesHelp_Detective_01	Detektyw to Zalogant, ktory specjalizuje sie w rozwiazywaniu morderstw! Dzieki swoim notatkom moga zapisywac wazne informacje o kazdym zabojstwie.
+RolesHelp_Detective_02	Detektyw moze nastepnie przesluchiwac innych Zalogantów, aby dowiedziec sie, gdzie przebywali w momencie zabojstwa. Polacz kropki i znajdz zabojce!
+StatsDetectiveQuestioned	Przesluchiwani Zaloganci:\t
+StatsDetectiveCasesFilled	Notatki w pelni wypelnione:\t
+DetectiveSuspectLimit	Podejrzani w kazdym przypadku
+ViperRole	Zmija
+ViperBlurb	Zabijaj, aby rozpuscic ciala
+ViperBlurbMed	Kwas powoli rozpuszcza ofiary.
+	
+ViperDissolveTime	Czas rozpuszczania sie cial
+ViperAbility	Kwas
+StatsViperBodiesDissolved	Ciala calkowicie rozpuszczone:\t
+RolesHelp_Viper_01	Zmija uzywa smiercionosnego kwasu, aby zabic Zalogantów. Ciala powoli rozpuszczaja sie w trzech etapach, zanim calkowicie znikna.
+RolesHelp_Viper_02	Sprytna Zmija dba o to, aby wszystkie jej zabojstwa nigdy nie zostaly odnalezione. Wykorzystaj sabotaze dla maksymalnej korzysci!
+	
+QCWhereWasDead	Gdzie zginal {0}?
+QCInterrogateCrew	Przeslucham {0}
+QCInterrogated	Przesluchalem {0}
+QCBodyDissolved	Cialo bylo lekko rozpuszczone
+QCBodyVeryDissolved	Cialo bylo bardzo rozpuszczone
+QCBodyAlmostDissolved	Cialo prawie calkowicie sie rozpuscilo
+QCDetectives	Detektywi?
+QCVipers	Zmije?
+	
+DetectiveNotesTitleVictim	Ofiara
+DetectiveNotesTitleFoundDead	Znaleziono martwego
+DetectiveNotesTitleKiller	Zabójca
+DetectiveNotesTitleSuspects	Podejrzani
+DetectiveNotesTitleLocationsAtTimeOfDeath	Lokalizacja w chwili smierci
+DetectiveNotesPromptPreposition	W/Przy/Moze w?
+DetectiveNotesPromptLocation	Lokalizacja?
+DetectiveNotesPromptImpostor	Oszust?
+DetectiveNotesPromptSuspect	Podejrzany {0}?
+DetectiveNotesPrepositionIn	W
+DetectiveNotesPrepositionBy	Przy
+DetectiveNotesPrepositionMaybe	Moze w
+DetectiveNotesTitlePostIt	Uwaga na Samo-zgloszenia
+DetectiveNotesPostIt	Przesluchaj zaloge!
+DetectiveNotesSuspectNumber	{0}:
+	
+Cosmetic.skin_Genshin_Skin_Paimon	Kostium Paimona
+Cosmetic.hat_Paimon	Peruka Paimona
+Cosmetic.nameplate_paimonstars	Herb Najlepszego Towarzysza Podrozy
+	
+Cosmetic.pet_stardew_krobus	Krobus
+Cosmetic.pet_stardew_junimo	Junimo
+Cosmetic.nameplate_stardew_jellies	"Galaretki ""Taniec ksiezycowego blasku""."
+Cosmetic.nameplate_stardew_night	Koniec dnia
+Cosmetic.nameplate_stardew_title	To Nowy Dzien
+Cosmetic.visor_stardew_grandpa	Broda dziadka
+Cosmetic.hat_stardew_grandpa	Czapka nocna dziadka
+Cosmetic.skin_stardew_mrqi	Garnitur pana Qi
+Cosmetic.visor_stardew_mrqi	Cienie pana Qi
+Cosmetic.hat_stardew_mrqi	Kapelusz pana Qi
+Cosmetic.skin_stardew_overalls	Kombinezony robocze
+Cosmetic.skin_stardew_sebastian	Bluza z kapturem Sebastiana
+Cosmetic.hat_stardew_sebastian	Grzywka Sebastiana
+Cosmetic.hat_stardew_shorts	Szukasz tych?
+Cosmetic.skin_stardew_lewis	Kombinezon Lewisa
+Cosmetic.visor_stardew_lewis	Wasy Lewisa
+Cosmetic.hat_stardew_lewis	Czapka Lewisa
+Cosmetic.hat_stardew_melon	Letni Melon
+Cosmetic.hat_stardew_parsnip	Wiosenny pasternak
+Cosmetic.skin_stardew_abigail	Stroj Abigail
+Cosmetic.hat_stardew_abigail	Zamki Abigail
+Cosmetic.hat_stardew_egg	Puste Jajko
+Cosmetic.hat_stardew_chickenBlue	Pierzasty przyjaciel - niebieski
+Cosmetic.hat_stardew_chickenVoid	Pierzasty Przyjaciel - Pustka
+Cosmetic.hat_stardew_chickenWhite	Pierzasty przyjaciel - bialy
+Cosmetic.hat_stardew_linus	Wlosy Linusa
+Cosmetic.visor_stardew_linus	Broda Linusa
+Cosmetic.skin_stardew_linus	Liscie Linusa
+Cosmetic.hat_stardew_straw	Cenny Slomkowy Kapelusz
+	
+Cosmetic.hat_2026nye	Nowy Rok 2026
+	
+WatchAdTitle	OBEJRZYJ REKLAME I ZDOBADZ GWIAZDKE
+WatchAd	Obejrzyj reklame
+WatchAdBody	Zdobyles dzis gwiazdki {0} / {1}.
+RewardAdTitle	MASZ GWIAZDKE!
+RewardAdBody1	Kolejna nagroda w postaci gwiazdy bedzie dostepna za godzine {0}.
+RewardAdBody2	Kolejna nagroda w postaci gwiazdy bedzie dostepna w godzinach {0}.
+WatchAdErrorBody	Wystapil problem z ladowaniem reklamy. \n Sprobuj ponownie pozniej.
+WatchAdErrorTitle	Uch, och...
+	
+Cosmetic.hat_phoenix_wright	Wlosy Phoenixa Wrighta
+Cosmetic.skin_phoenix_wright	Garnitur Phoenixa Wrighta
+	
+Cosmetic.hat_hanami_dango	Trojka w swoim rodzaju
+Cosmetic.hat_hanami_mochi	Mochi zobowiazany
+Cosmetic.hat_hanami_hachimaki	Troche zwiazany
+Cosmetic.hat_hanami_blossom	W pelnym rozkwicie
+Cosmetic.visor_hanami_petal	Masz cos na twarzy
+Cosmetic.hat_hanami_crown	Moc kwiatow
+Cosmetic.hat_hanami_matcha	Poznaj swoja Matche
+Cosmetic.skin_hanami_kimono	Burzliwa przeszlosc
+Cosmetic.skin_hanami_cardigan	Kwiaty, jakie oryginalne
+Cosmetic.skin_hanami_matsuri	Do mojego wlasnego rytmu
+Cosmetic.hat_hanami_pigtails	Kwitnace uczucia
+Cosmetic.nameplate_hanami_viewing	Jeden wiosenny dzien
+Cosmetic.nameplate_hanami_furoshiki	Zycie to piknik
+	
+AprilFoolsMode	Prima Aprilis
+	
+Cosmetic.pet_cosmic_cat	Kosmiczny kot - obcy
+Cosmetic.skin_cosmic_rocket	Rakietowy Czlowiek
+Cosmetic.visor_cosmic_alien	Rozstawiony
+Cosmetic.hat_cosmic_hood	Zabierz mnie do swojego przywodcy
+Cosmetic.hat_cosmic_lure	Rozswietl swoje zycie
+Cosmetic.hat_cosmic_rocket	Wlasciwie jest to nauka o rakietach
+Cosmetic.hat_cosmic_cosmonaut	Kosmiczny Krzyk
+Cosmetic.hat_cosmic_meteor	Ciezkie uderzenie
+Cosmetic.visor_cosmic_stars	Widze gwiazdy
+Cosmetic.hat_cosmic_telescope	Obserwator gwiazd
+Cosmetic.hat_cosmic_rings	Zaloz na to Pierscien
+Cosmetic.visor_cosmic_threeEyes	Widzialem za duzo
+Cosmetic.visor_cosmic_infinity	Do Nieskonczonosci
+Cosmetic.hat_cosmic_alienAntenna	Poczucie ekstra
+Cosmetic.hat_cosmic_sun	Ostrzezenie dotyczace SPF
+Cosmetic.hat_cosmic_moon	Woskowanie dalej i dalej
+Cosmetic.hat_cosmic_star	JESTES GWIAZDA
+Cosmetic.hat_cosmic_satellite	Na Twojej orbicie
+Cosmetic.hat_cosmic_starAntenna	Gwiezdny pyl
+Cosmetic.visor_cosmic_nebula	Hubble-Bubble
+Cosmetic.visor_cosmic_sunglasses	Doradca Solarny
+Cosmetic.nameplate_cosmic_nebula	Mglisty
+Cosmetic.nameplate_cosmic_launch	Start
+Cosmetic.nameplate_cosmic_rings	Kup Galaktycznego
+Cosmetic.hat_cosmic_crash	Awaryjne ladowanie
+	
+Cosmetic.hat_bday_guard	Szczesliwa liczba 8
+	
+Cosmetic.skin_parasite_Brown	Fartuch Browna
+Cosmetic.hat_parasite_Cook	Liniowy kapelusz kucharza
+Cosmetic.skin_parasite_White	Polo White'a
+Cosmetic.hat_parasite_Lime	Bandana Lime
+Cosmetic.visor_parasite_Lime	Linie Madrosci
+Cosmetic.skin_parasite_Lime	Sprzet roboczy Lime
+Cosmetic.hat_parasite_Blue	Lustro Blue
+Cosmetic.skin_parasite_Blue	Fartuch laboratoryjny Blue
+Cosmetic.hat_parasite_Red	Kapelusz kapitanski Reda
+Cosmetic.skin_parasite_Red	Mundur Reda
+Cosmetic.hat_parasite_Purple	Czapka Fioletowa
+Cosmetic.skin_parasite_Purple	Mundur Fioletowego
+Cosmetic.skin_parasite_Orange	Kurtka Orange
+Cosmetic.visor_parasite_Black	Eyeliner Blacka
+Cosmetic.skin_parasite_Black	Choker Blacka
+Cosmetic.hat_parasite_Cyan	Opaska Cyana
+Cosmetic.skin_parasite_Cyan	Cyan's Tie-dye
+Cosmetic.hat_parasite_Green	Czapka Greena
+Cosmetic.skin_parasite_Green	Bluza z kapturem Greena
+Cosmetic.skin_parasite_Yellow	Fartuch Zolty
+Cosmetic.pet_parasite_Stressball	Zaufaj pilce
+Cosmetic.nameplate_parasite_Impostor	To jest tuz za toba!
